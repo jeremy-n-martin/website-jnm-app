@@ -23,6 +23,30 @@
   },
   "versions": [
     {
+      "version": "1.005",
+      "date": "2026-12-08",
+      "notes": "200 musiques en rotation (menu, carte, villes, taverne, donjons, duels). Carte lue en grand au doigt, série de victoires au Hasard, cinq illustrations refaites. Démarrage presque deux fois plus rapide, moitié moins de mémoire.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "fortelune/1.005/fortelune-v1.005-windows-x64.exe",
+          "size": 207696728,
+          "sha256": "055ee02b1f7ecd29157c10644bacf60d9a503c80abad429a7bb4b1cd17397cf6"
+        },
+        "android": {
+          "file": "fortelune/1.005/fortelune-v1.005-android.apk",
+          "size": 144237523,
+          "sha256": "4cbd2e471a69cc6834cd733309612eddd429fd66b393893bdb5a956b510f9e1e"
+        },
+        "macos": {
+          "file": "fortelune/1.005/fortelune-v1.005-macos.zip",
+          "size": 151129127,
+          "sha256": "841e5d99a8de1acb7b585a635abace9b5c42e913d338f73435a1eb460f34c988"
+        }
+      }
+    },
+    {
       "version": "1.004",
       "date": "2026-11-28",
       "notes": "Plus sûr au doigt et sauvegardes plus solides (un classeur abîmé ne se vide plus, une victoire ne se perd plus à la fermeture). Hauts faits qui restent acquis, rencontres qui ne reviennent plus en boucle, règles de combat aux textes justes. Musique de ville qui reprend où elle en était, aperçu des cartes qui rasent.",
@@ -75,7 +99,7 @@
       "date": "2026-11-22",
       "notes": "Un clic ou un toucher sur une carte la joue aussitôt. Plus de défausse : sans carte jouable, le tour passe (même après une carte Rejoue). Boutons plus épais partout, menu principal refait.",
       "milestone": false,
-      "available": true,
+      "available": false,
       "files": {
         "windows": {
           "file": "fortelune/1.002/fortelune-v1.002-windows-x64.exe",
