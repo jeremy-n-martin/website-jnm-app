@@ -1,0 +1,48 @@
+{
+  "title": "Bordées",
+  "source": "bordees",
+  "tagline": "Duel de galions en pleine mer : chaque carte touche un détail du navire, et il y a cinq façons de gagner.",
+  "summary": "",
+  "controls": "",
+  "genres": [],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Alpha",
+  "pixelArt": false,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": null,
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.001",
+      "date": "2026-12-08",
+      "notes": "Première version en ligne : 200 musiques enregistrées, des chiffres qui suivent l'animation, et trois cartes plus simples (Double charge, Sabotage, Tireurs).",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "bordees/0.001/bordees-v0.001-windows-x64.exe",
+          "size": 317232960,
+          "sha256": "e306135bef5dd80bfeb2da09dbb8144f2c5aee532af2ed9f4d1f624438830ee5"
+        },
+        "android": {
+          "file": "bordees/0.001/bordees-v0.001-android.apk",
+          "size": 227695083,
+          "sha256": "c99377675be3b67d789cdf6f99a0ea42bac0506df7ab64ddeda332bae6ba3fac"
+        },
+        "macos": {
+          "file": "bordees/0.001/bordees-v0.001-macos.zip",
+          "size": 261538686,
+          "sha256": "5a9df2dffe21c2a5c7655a49bf159e613eac25a78553905d04a75970c9720d11"
+        }
+      }
+    }
+  ],
+  "androidCert": "be0c37c14261d6c36199c1e32abdaca8aeba9e72095576f69eeded637bdde2c5"
+}
