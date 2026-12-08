@@ -1,10 +1,13 @@
 {
   "title": "Claude 101 - Le livre de cours",
   "source": "academy",
-  "tagline": "Livre de cours interactif (leçons et QCM) d'après le cours Claude 101 de Claude Academy. Adaptation non officielle.",
-  "summary": "",
-  "controls": "",
-  "genres": [],
+  "tagline": "Un livre de cours interactif pour apprendre à travailler avec Claude, leçon par leçon, avec quiz et examen final. Adaptation non officielle du cours Claude 101 de Claude Academy.",
+  "summary": "Quatorze leçons courtes t'apprennent à te servir de Claude au quotidien : écrire un bon prompt, travailler avec des fichiers et des projets, utiliser les artifacts, la recherche, les connecteurs et les skills, puis l'intégrer à ton travail.\n\nChaque leçon se lit page par page, avec des exemples de prompts, des encadrés « À retenir » et une question pour vérifier que tu as compris. Un quiz de quatre questions la conclut ; tu vois tout de suite pourquoi une réponse est juste ou fausse.\n\nUne leçon est consacrée aux nouveautés de fin 2026 (nouveaux artifacts, Claude Meetings, plugins, modèles) et à l'ingénierie du contexte : balises, exemples, place des documents longs et de la question.\n\n- **Révision** : les questions ratées sont gardées, et tu peux les retravailler depuis l'accueil jusqu'à ne plus en rater.\n- **Examen final** : 12 questions tirées de tout le cours ; 10 bonnes réponses débloquent ton badge.\n- **Progression sauvegardée** : tu reprends à la page où tu t'étais arrêté.",
+  "controls": "- Souris ou toucher : clique sur une réponse ou un bouton des panneaux latéraux.\n- Clavier : flèches pour se déplacer et tourner les pages, Entrée pour valider, Échap pour revenir, Tab pour le sommaire.\n- Manette : croix directionnelle, A valide, B revient, Start ouvre le sommaire.\n- Les réglages permettent d'agrandir le texte (trois tailles).\n- Sur téléphone, en paysage.",
+  "genres": [
+    "Éducatif",
+    "Réflexion"
+  ],
   "players": "Solo",
   "language": "Français",
   "status": "Alpha",
