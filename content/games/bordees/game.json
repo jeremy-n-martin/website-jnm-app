@@ -1,14 +1,17 @@
 {
   "title": "Bordées",
   "source": "bordees",
-  "tagline": "Duel de galions en pleine mer : chaque carte touche un détail du navire, et il y a cinq façons de gagner.",
-  "summary": "",
-  "controls": "",
-  "genres": [],
-  "players": "Solo",
+  "tagline": "Un duel de galions en cartes : coule le navire d'en face, ou remplis ta cale de 50 or avant lui.",
+  "summary": "Deux navires se font face. À chaque tour, tu reçois 2 or et tu joues une carte de ta main : une action, une animation, sans viser. Tu gagnes en **coulant** l'ennemi (sa coque à 0) ou en gardant **50 or** jusqu'à ton tour suivant.\n\nTrois familles de cartes se battent en **pierre-papier-ciseaux** : les **Canons** frappent la coque, l'**Équipage** recrute et pille, l'**Aventure** répare et remplit la cale. Jouer la famille qui bat la dernière carte ennemie donne +2. Tes marins comptent aussi : à 10, tes cartes valent plus ; à 0, tu perds un tour au port. Voies d'eau, incendie, filets, charge double et pavillons s'ajoutent au combat, et chaque élément de l'écran s'explique au survol.\n\n- **Histoire** : La Dernière Marée, vingt chapitres où chaque combat, gagné ou perdu, change la suite.\n- **Campagne** : huit capitaines à vaincre d'escale en escale, avec le navire de ton choix (galion, frégate, goélette ou chébec).\n- **Duel libre et défi du jour** : un duel à ta mesure, ou chaque jour le même départ pour tout le monde, avec sa règle du jour.\n- **À deux** : sur le même écran (un rideau cache ta main), ou sur deux ordinateurs en réseau local.",
+  "controls": "- Clic sur une carte : la jouer. Clic droit : la garder pour le tour suivant.\n- Touches 1 à 8 : jouer une carte. G puis un chiffre : la garder. P deux fois : passer. H : un conseil.\n- Échap : pause. F11 : plein écran.\n- Survole ce que tu ne comprends pas : tout s'explique.",
+  "genres": [
+    "Cartes",
+    "Stratégie"
+  ],
+  "players": "Solo ou à deux",
   "language": "Français",
   "status": "Alpha",
-  "pixelArt": false,
+  "pixelArt": true,
   "media": {
     "cover": "media/shot-01.webp",
     "icon": null,
