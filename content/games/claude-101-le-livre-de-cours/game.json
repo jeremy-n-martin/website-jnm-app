@@ -1,0 +1,48 @@
+{
+  "title": "Claude 101 - Le livre de cours",
+  "source": "academy",
+  "tagline": "Livre de cours interactif (leçons et QCM) d'après le cours Claude 101 de Claude Academy. Adaptation non officielle.",
+  "summary": "",
+  "controls": "",
+  "genres": [],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Alpha",
+  "pixelArt": false,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": null,
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.001",
+      "date": "2026-12-08",
+      "notes": "Première version : 14 leçons, quiz, révision des erreurs et examen final avec badge. Nouvelle leçon sur les nouveautés de fin 2026 et l'ingénierie du contexte.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "claude-101-le-livre-de-cours/0.001/claude-101-le-livre-de-cours-v0.001-windows-x64.exe",
+          "size": 97732128,
+          "sha256": "7603fd15985c6730462ff76d89570944bd206b137ef7caad7e0f40f16888623a"
+        },
+        "android": {
+          "file": "claude-101-le-livre-de-cours/0.001/claude-101-le-livre-de-cours-v0.001-android.apk",
+          "size": 51705113,
+          "sha256": "e2d730696cbd3d018e018d5a7f935c4cf2e39e3822552db1586295cdb47078d3"
+        },
+        "macos": {
+          "file": "claude-101-le-livre-de-cours/0.001/claude-101-le-livre-de-cours-v0.001-macos.zip",
+          "size": 58760926,
+          "sha256": "204059c1a060978c8c3f9b75491284adaac64d9df2d093193688c9a02f7db99c"
+        }
+      }
+    }
+  ],
+  "androidCert": "93dce84dac2f829899198fffc7b8578e68a7ce7b25ab090d93b670942e44b5f3"
+}
