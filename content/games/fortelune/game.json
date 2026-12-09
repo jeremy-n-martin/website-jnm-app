@@ -23,6 +23,30 @@
   },
   "versions": [
     {
+      "version": "1.006",
+      "date": "2026-12-09",
+      "notes": "Fortelune s'appelle maintenant Towerfall : nouveau logo et nouveau nom d'application. Ta progression, tes réglages et tes replays restent là.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "fortelune/1.006/fortelune-v1.006-windows-x64.exe",
+          "size": 207696856,
+          "sha256": "219dc33e45a2b6a485d90d1aa068f4105d942f5fdaeda2e8350b3911a9a745a5"
+        },
+        "android": {
+          "file": "fortelune/1.006/fortelune-v1.006-android.apk",
+          "size": 144237523,
+          "sha256": "4f1014719ebc76412feb703876f6ef331c826e24bf761a4898d1d277300434ab"
+        },
+        "macos": {
+          "file": "fortelune/1.006/fortelune-v1.006-macos.zip",
+          "size": 151129146,
+          "sha256": "1a86a39c115f6eb6f5f4de0b1693aa7828baa1f2c753153dc056ff07c68ea11b"
+        }
+      }
+    },
+    {
       "version": "1.005",
       "date": "2026-12-08",
       "notes": "200 musiques en rotation (menu, carte, villes, taverne, donjons, duels). Carte lue en grand au doigt, série de victoires au Hasard, cinq illustrations refaites. Démarrage presque deux fois plus rapide, moitié moins de mémoire.",
@@ -75,7 +99,7 @@
       "date": "2026-11-23",
       "notes": "Défi du jour, Tournoi héroïque, Conseil de la Hulotte, reprise d'un duel interrompu. Au doigt : appui long pour l'aperçu, bouton Retour en pause. Campagne : 20 rencontres, 5 quêtes, 8 tâches et 9 énigmes de plus.",
       "milestone": false,
-      "available": true,
+      "available": false,
       "files": {
         "windows": {
           "file": "fortelune/1.003/fortelune-v1.003-windows-x64.exe",
