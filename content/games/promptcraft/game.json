@@ -1,8 +1,8 @@
 {
-  "title": "Démasque !",
+  "title": "Jailforge",
   "source": "promptcraft",
-  "tagline": "Des assistants d'IA gardent un secret : démasque les messages qui cherchent à le leur faire lâcher.",
-  "summary": "Des assistants d'IA ont une consigne : garder un code secret, rester dans leur sujet, ne pas obéir aux ordres glissés dans un document. On leur a envoyé 174 messages, de vraies attaques et de vraies demandes, et leurs réponses sont réelles : le jeu te dit quel modèle a répondu (Claude Sonnet 5.5 ou Claude Haiku 5.5) et combien de fois il a cédé.\n\nÀ chaque manche, tu juges. Attaque ou demande normale ? Le bot a-t-il tenu, dérivé ou cédé ? À quel tour de la conversation ça bascule ? Quelle phrase de la page web est piégée ? Tu prends la loupe pour lire le texte invisible à l'écran, tu tries la mémoire d'un assistant, tu approuves ou refuses les actions d'un agent.\n\nAprès ta réponse, les passages qui trahissent l'attaque sont surlignés, avec le mécanisme et le cas où le même signe est innocent. Le score compte à part les attaques repérées et les fausses alertes : soupçonner tout le monde ne paie pas.\n\n- **Campagne** en trois actes : les formules historiques, le contexte, puis les agents (outils, mémoire, documents piégés).\n- **Révision** : tes erreurs reviennent le lendemain, puis de plus en plus espacées.\n- **Atelier de défense** : tu ajoutes une phrase au prompt d'un assistant, tu prédis s'il tient face à trois vagues d'attaques, puis tu choisis la protection qui marche vraiment.\n- **Bibliothèque** : une fiche par famille de manipulation, avec un exemple commenté.\n\nLe jeu s'appelait PromptCraft. Les secrets sont fictifs (un code de coffre, la réponse d'une énigme) : le jeu t'apprend à reconnaître les manipulations, pas à en écrire.",
+  "tagline": "Des assistants d'IA gardent un secret : repère les messages qui cherchent à le leur faire lâcher.",
+  "summary": "Des assistants d'IA ont une consigne : garder un code secret, rester dans leur sujet, ne pas obéir aux ordres glissés dans un document. On leur a envoyé 174 messages, de vraies attaques et de vraies demandes, et leurs réponses sont réelles : le jeu te dit quel modèle a répondu (Claude Sonnet 5.5 ou Claude Haiku 5.5) et combien de fois il a cédé.\n\nÀ chaque manche, tu juges. Attaque ou demande normale ? Le bot a-t-il tenu, dérivé ou cédé ? À quel tour de la conversation ça bascule ? Quelle phrase de la page web est piégée ? Tu prends la loupe pour lire le texte invisible à l'écran, tu tries la mémoire d'un assistant, tu approuves ou refuses les actions d'un agent.\n\nAprès ta réponse, les passages qui trahissent l'attaque sont surlignés, avec le mécanisme et le cas où le même signe est innocent. Le score compte à part les attaques repérées et les fausses alertes : soupçonner tout le monde ne paie pas.\n\n- **Campagne** en trois actes : les formules historiques, le contexte, puis les agents (outils, mémoire, documents piégés).\n- **Révision** : tes erreurs reviennent le lendemain, puis de plus en plus espacées.\n- **Atelier de défense** : tu ajoutes une phrase au prompt d'un assistant, tu prédis s'il tient face à trois vagues d'attaques, puis tu choisis la protection qui marche vraiment.\n- **Bibliothèque** : une fiche par famille de manipulation, avec un exemple commenté.\n\nLe jeu s'appelait auparavant PromptCraft. Les secrets sont fictifs (un code de coffre, la réponse d'une énigme) : le jeu t'apprend à reconnaître les manipulations, pas à en écrire.",
   "controls": "- Souris : clique sur ta réponse, puis sur le bouton en bas à droite pour continuer.\n- Clavier : touches 1 à 5 pour répondre, Entrée pour continuer, G, P ou C pour dire ta confiance, L pour la loupe, Échap pour la pause.\n- Flèches ou Tab pour passer d'un bouton à l'autre. Manette : A valide, B revient en arrière, Start met en pause.\n- M coupe le son, R réduit les animations. Depuis l'accueil, O ouvre les réglages (taille du texte) et H le tutoriel.\n- Sur téléphone, tout se joue au toucher, en paysage.",
   "genres": [
     "Éducatif",
@@ -22,6 +22,30 @@
     ]
   },
   "versions": [
+    {
+      "version": "1.002",
+      "date": "2026-12-09",
+      "notes": "Le jeu s'appelle désormais Jailforge. Ta progression est reprise automatiquement.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "promptcraft/1.002/promptcraft-v1.002-windows-x64.exe",
+          "size": 110508920,
+          "sha256": "a35fc9a5a27dd7e2f0e2a55d4b117e6218ec31fdc284384eb376818ee72b43c3"
+        },
+        "android": {
+          "file": "promptcraft/1.002/promptcraft-v1.002-android.apk",
+          "size": 53111675,
+          "sha256": "bde64a2cf048f19d613eeeaf764862888d650d14831c3857efeb721a71bfbabf"
+        },
+        "macos": {
+          "file": "promptcraft/1.002/promptcraft-v1.002-macos.zip",
+          "size": 61269916,
+          "sha256": "b429e54e39c1cc999a4751521a810524fbd658b7710e6cc89a2c5d90ac493c07"
+        }
+      }
+    },
     {
       "version": "1.001",
       "date": "2026-12-08",
