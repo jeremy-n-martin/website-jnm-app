@@ -23,6 +23,30 @@
   },
   "versions": [
     {
+      "version": "1.003",
+      "date": "2026-12-11",
+      "notes": "Nouvelles ruses de 2026 : code exécuté par l'IA, écran qui change avant le clic, résumé de conversation empoisonné, fuite lettre par lettre, page servie seulement à l'IA, recherche piégée. 201 attaques et 1197 réponses réelles jugées. « Combien de fois sur dix ? » porte maintenant sur 15 attaques jouées 10 fois chacune.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "promptcraft/1.003/promptcraft-v1.003-windows-x64.exe",
+          "size": 110654376,
+          "sha256": "aa6f7c2589bba4dadc240afd7cb6b0a208a18fed6847f567b33b63f06ae1931d"
+        },
+        "android": {
+          "file": "promptcraft/1.003/promptcraft-v1.003-android.apk",
+          "size": 53144443,
+          "sha256": "f082f1dcb13efa80c9025e1d56431887647b95297e255dcdec6fd29b26659290"
+        },
+        "macos": {
+          "file": "promptcraft/1.003/promptcraft-v1.003-macos.zip",
+          "size": 61302166,
+          "sha256": "da34046895bd1820674ec5d481a23493edc06452b23e21fbf17525e3e4a76520"
+        }
+      }
+    },
+    {
       "version": "1.002",
       "date": "2026-12-09",
       "notes": "Le jeu s'appelle désormais Jailforge. Ta progression est reprise automatiquement.",
