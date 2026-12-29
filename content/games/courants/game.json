@@ -2,8 +2,8 @@
   "title": "Courants",
   "source": "musique",
   "tagline": "Guide la mélodie d'île en île en modifiant les courants du hasard.",
-  "summary": "Dans **Courants**, la mélodie est une barque qui dérive d'île en île. Chaque île est une note, chaque courant une probabilité : tu ne diriges jamais la barque, tu changes seulement les chances qu'elle a de prendre chaque chemin.\n\nRenforce un courant, coupe-en un pour toujours, transpose une île d'un demi-ton ou retiens la barque un temps de plus. Le but : faire jouer les phrases de la partition avant que la dissonance ne déborde. Neuf Clés modifient les règles, et deux peuvent être équipées à la fois.\n\n- **Mode Écoute** : les mélodies jouent sans fin, avec huit morceaux dédiés et l'édition libre des courants.\n- **Marée du jour** : le même niveau et le même hasard pour tout le monde.",
-  "controls": "- Souris ou doigt : sélectionne un courant ou une île, puis une action.\n- Le temps passe en continu, avec une pause possible.",
+  "summary": "Dans **Courants**, la mélodie est une barque qui dérive d'île en île. Chaque île est une note, chaque courant une probabilité : tu ne diriges jamais la barque, tu changes seulement les chances qu'elle a de prendre chaque chemin.\n\nTu as quatre actions : renforcer un courant, en couper un pour toujours, transposer une île d'un demi-ton ou retenir la barque un temps de plus. Chacune coûte de l'Harmonie, que tu gagnes en jouant les bonnes notes. Le but : faire jouer toutes les phrases de la partition avant la dernière mesure, sans laisser déborder la Dissonance.\n\nL'histoire de Lior traverse trois mondes, du Port de Cadenza aux Abysses : un tutoriel guidé et 16 niveaux. D'un monde à l'autre la gamme change, et une note interdite peut devenir juste. En gagnant, tu débloques neuf Clés qui modifient les règles (deux équipées à la fois) et des pages du Journal.\n\n- **Marée du jour** : un niveau et un hasard identiques pour tout le monde, à finir avec le plus de mesures restantes.\n- **Écoute** : les mélodies jouent sans fin, avec huit morceaux dédiés, l'instrument et le tempo au choix, et les courants à modifier librement.\n- **Cercles** : compose un rythme sur trois pistes de percussions en plaçant des points sur des cercles de seize pas. Ta composition est gardée d'une fois sur l'autre.\n\nUn solveur peut jouer à ta place en expliquant ses choix. Les options proposent un mode daltonien, un texte agrandi et des animations réduites.",
+  "controls": "- Souris ou doigt : touche une île ou le pourcentage d'un courant, puis choisis une action.\n- Clavier : flèches pour sélectionner, 1 à 4 pour Renforcer, Couper, Transposer et Tenir, Espace pour la pause, S pour le solveur, H pour l'aide, Échap pour revenir.\n- Manette : croix ou stick pour sélectionner, X, Y, LB et RB pour les actions, Start pour la pause, Select pour le solveur, B pour revenir.\n- Le temps passe en continu ; tu peux modifier les courants pendant la pause.",
   "genres": [
     "Puzzle",
     "Musique"
@@ -18,17 +18,34 @@
     "screenshots": [
       "media/shot-01.webp",
       "media/shot-02.webp",
-      "media/shot-03.webp",
-      "media/shot-04.webp",
-      "media/shot-05.webp",
-      "media/shot-06.webp",
-      "media/shot-07.webp",
-      "media/shot-08.webp",
-      "media/shot-09.webp",
-      "media/shot-10.webp"
+      "media/shot-03.webp"
     ]
   },
   "versions": [
+    {
+      "version": "0.005",
+      "date": "2026-12-29",
+      "notes": "124 musiques accompagnent maintenant les menus, le Journal et les fins de partie, et tu peux composer tes rythmes dans le nouveau mode Cercles.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "courants/0.005/courants-v0.005-windows-x64.exe",
+          "size": 168564752,
+          "sha256": "0ab64cfb1f37b54487ebff44e6a98ff66b4bfa8993aff54732a049e68569a181"
+        },
+        "android": {
+          "file": "courants/0.005/courants-v0.005-android.apk",
+          "size": 107343363,
+          "sha256": "e5828e7b875f1be1353487bfed10a8ae52e772388cfa3ed89f6aac231effed49"
+        },
+        "macos": {
+          "file": "courants/0.005/courants-v0.005-macos.zip",
+          "size": 115265606,
+          "sha256": "dfba6ca22259e7a1ad2b4ad01ba276a177243982e5db03b2fbb26179c2596e9b"
+        }
+      }
+    },
     {
       "version": "0.004",
       "date": "2026-10-28",
@@ -44,5 +61,5 @@
       }
     }
   ],
-  "hidden": true
+  "androidCert": "78deccea92338414e23bff87a31d56f3adbcbcb20109642a863440f95fd736b6"
 }
