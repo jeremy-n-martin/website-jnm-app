@@ -23,6 +23,25 @@
   },
   "versions": [
     {
+      "version": "1.002",
+      "date": "2026-12-30",
+      "notes": "L'application a maintenant sa propre icône.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "spirales/1.002/spirales-v1.002-windows-x64.exe",
+          "size": 211795480,
+          "sha256": "351bb1faf6c972af481da74485f8174f0379aa7c5a64380594711998828f8134"
+        },
+        "macos": {
+          "file": "spirales/1.002/spirales-v1.002-macos.zip",
+          "size": 156245313,
+          "sha256": "5e04c2e6e2e0650e53a3c2400988a4bb6ea50e86a792ea4116263acc4311e83d"
+        }
+      }
+    },
+    {
       "version": "1.001",
       "date": "2026-12-29",
       "notes": "Spirales a maintenant sa musique : 216 boucles qui changent selon la courbe, la vitesse et quand tu masques les textes. Règle le volume avec les flèches haut et bas, coupe-la avec M.",
