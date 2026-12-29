@@ -23,6 +23,30 @@
   },
   "versions": [
     {
+      "version": "1.401",
+      "date": "2026-12-29",
+      "notes": "220 nouvelles musiques : chaque rival, chaque météo et chaque étape de la course a les siennes, et la fin d'un duel serré monte en tension. Tu peux régler le volume de la musique dans les options.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "jardins-de-titans/1.401/jardins-de-titans-v1.401-windows-x64.exe",
+          "size": 208747944,
+          "sha256": "e734855a0cc0ed6e39f6ae8d6295178c3da515c3700dbbbe4e52cc7705c39af2"
+        },
+        "android": {
+          "file": "jardins-de-titans/1.401/jardins-de-titans-v1.401-android.apk",
+          "size": 118475969,
+          "sha256": "b183884d007b58ca52f2190688f78db7b8505975e10268140669a7578c20acbd"
+        },
+        "macos": {
+          "file": "jardins-de-titans/1.401/jardins-de-titans-v1.401-macos.zip",
+          "size": 152931418,
+          "sha256": "0ce442cb519a62d5fbe671f4c8c6f8d1424737042ceecf0cd874e4e3537a26ba"
+        }
+      }
+    },
+    {
       "version": "1.400",
       "date": "2026-12-29",
       "notes": "Première version en ligne : duels de cartes entre jardiniers, course à six duels, campagne, défi du jour et partie à deux. Sur Android, garde le doigt sur une carte pour la composter.",
