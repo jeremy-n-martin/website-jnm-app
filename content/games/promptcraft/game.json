@@ -23,6 +23,30 @@
   },
   "versions": [
     {
+      "version": "1.005",
+      "date": "2026-12-30",
+      "notes": "L'icône de l'application porte maintenant les initiales de Jailforge.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "promptcraft/1.005/promptcraft-v1.005-windows-x64.exe",
+          "size": 213412432,
+          "sha256": "6d0e45697e1b90afad8ab9c6fbebf6e14b50146f43e9280ad4bc98304eb2029d"
+        },
+        "android": {
+          "file": "promptcraft/1.005/promptcraft-v1.005-android.apk",
+          "size": 147770561,
+          "sha256": "e69092f55c55d79a65be1804d0762d452aa3baa47435c46023cc41fd8a6f14e0"
+        },
+        "macos": {
+          "file": "promptcraft/1.005/promptcraft-v1.005-macos.zip",
+          "size": 155713473,
+          "sha256": "192d6db1ba013932aea647a800cd46bc0a4d1f02be9c49963860dd0c29121574"
+        }
+      }
+    },
+    {
       "version": "1.004",
       "date": "2026-12-29",
       "notes": "Plus de 200 musiques t'accompagnent : chaque groupe d'assistants a son univers, la dernière manche se tend, et tu règles le volume dans les réglages.",
@@ -75,7 +99,7 @@
       "date": "2026-12-09",
       "notes": "Le jeu s'appelle désormais Jailforge. Ta progression est reprise automatiquement.",
       "milestone": false,
-      "available": true,
+      "available": false,
       "files": {
         "windows": {
           "file": "promptcraft/1.002/promptcraft-v1.002-windows-x64.exe",
