@@ -23,6 +23,25 @@
   },
   "versions": [
     {
+      "version": "0.002",
+      "date": "2026-12-29",
+      "notes": "Chaque scène, chaque chef et chaque écran a maintenant ses musiques : 231 morceaux t'accompagnent, et tu peux les couper dans les réglages.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "en-decoudre/0.002/en-decoudre-v0.002-windows-x64.exe",
+          "size": 217256952,
+          "sha256": "3a5432911aa931a3e1cd38947f6bf40888355733ba48f9db700a167307eb6b2d"
+        },
+        "macos": {
+          "file": "en-decoudre/0.002/en-decoudre-v0.002-macos.zip",
+          "size": 160745309,
+          "sha256": "57361957d54350852d60e2bd0e5071800b13ba76ad336b135abaf5d8908a0a67"
+        }
+      }
+    },
+    {
       "version": "0.001",
       "date": "2026-12-29",
       "notes": "Première version en ligne : douze scènes, trois chefs, vingt-quatre motifs à coudre sur toi, le mode sans fin et la toile du jour.",
