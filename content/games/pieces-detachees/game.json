@@ -1,0 +1,54 @@
+{
+  "title": "Pièces détachées",
+  "source": "starforge",
+  "tagline": "Monte ton vaisseau pièce par pièce, puis affronte les corsaires jusqu'à la Grande Forge.",
+  "summary": "Ton vaisseau est une coque vide, et le reste vient en pièces détachées. Tu la remplis de salles : canons, boucliers, bobines Tesla, labos, radars, casernes. En combat, toutes attaquent seules la salle ennemie que tu cibles. À toi de choisir la bonne, et de lancer ta **salve** quand sa jauge est pleine.\n\nLes salles ont **cinq couleurs**, et chacune fait mal à sa façon : abordage, impact, électricité, toxines, piratage. Une salle collée à la couleur qui la précède frappe plus fort. Tout se joue donc dans le plan : la place, l'énergie du réacteur, et l'équipage que tu postes.\n\n- **Aventure** : trois secteurs à traverser jusqu'à la Grande Forge, l'étoile où naissent les vaisseaux. Un boss au bout de chacun, et trois vies. Tu ne modifies ton vaisseau que dans les **garages** : entre deux, tu voles avec ce que tu as.\n- **Butin** : après chaque victoire, choisis une salle pour ta soute et pose-la au garage suivant, ou prends des quanta à la place.\n- **Tutoriel** : une campagne guidée pas à pas, douze ennemis jusqu'à l'Amiral Noir, avec sa propre sauvegarde.\n\nLa carte montre l'adversaire avant chaque saut. Après le troisième boss, l'aventure est gagnée, et tu peux continuer pour le score.\n\nLe jeu s'appelait auparavant Starforge. Tes parties sauvegardées sont conservées.",
+  "controls": "- Clic sur une salle ennemie : la cibler. Q : lancer la salve. Espace : pause. Tab : vitesse du combat.\n- Touches 1 à 8 : choisir un seul lanceur. Molette : zoom. 0 : recadrer.\n- Au garage : C usine, E équipage, F fonderie, M carte. R ou molette : pivoter la salle à poser.\n- H : aide. S : son. N : musique. F11 : plein écran. Échap : annuler ou revenir.\n- Écran tactile : touche pour choisir, deux touchers pour poser une salle, pince pour zoomer.",
+  "genres": [
+    "Stratégie",
+    "Combat spatial"
+  ],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.002",
+      "date": "2026-12-29",
+      "notes": "Starforge s'appelle maintenant Pièces détachées : nouveau logo, et la station devient la Grande Forge. 220 musiques accompagnent tes combats, tes garages et l'histoire. Tes parties sauvegardées sont conservées.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "pieces-detachees/0.002/pieces-detachees-v0.002-windows-x64.exe",
+          "size": 228613376,
+          "sha256": "e29731dfbd7091863126e90ce9b74896f089e283f84160187357590d1328ae4c"
+        },
+        "android": {
+          "file": "pieces-detachees/0.002/pieces-detachees-v0.002-android.apk",
+          "size": 137587059,
+          "sha256": "30a3281146b7d84579d7317ea208a2801c293b3e006804c1c20d3fe7b58aa2f3"
+        },
+        "macos": {
+          "file": "pieces-detachees/0.002/pieces-detachees-v0.002-macos.zip",
+          "size": 171701952,
+          "sha256": "4199fe78bb7d54be2a6b2f7af4bb9e16fbdf88c6fcd0e4def0008c19e9f79d24"
+        }
+      }
+    }
+  ],
+  "anciensSlugs": [
+    "starforge"
+  ],
+  "androidCert": "273f8fd46a8c2184bb70378be05f55d6aa31759327a2501ffa251d5fc39e387c"
+}
