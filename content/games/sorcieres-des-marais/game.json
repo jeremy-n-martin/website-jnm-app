@@ -23,6 +23,30 @@
   },
   "versions": [
     {
+      "version": "0.002",
+      "date": "2026-12-29",
+      "notes": "220 musiques t'accompagnent : chaque rivale a les siennes, et le ton monte quand le duel se joue.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "sorcieres-des-marais/0.002/sorcieres-des-marais-v0.002-windows-x64.exe",
+          "size": 238802616,
+          "sha256": "9f712ca8a0f7bb7acc60786e7021c22897da39059707c8819f719c067d0e06a9"
+        },
+        "android": {
+          "file": "sorcieres-des-marais/0.002/sorcieres-des-marais-v0.002-android.apk",
+          "size": 147466106,
+          "sha256": "12516454180034465ac6262b4c6ecb4290bcd45b84739637cd4887e5d4ba813c"
+        },
+        "macos": {
+          "file": "sorcieres-des-marais/0.002/sorcieres-des-marais-v0.002-macos.zip",
+          "size": 180952650,
+          "sha256": "1f47557c7823993cafe5a60c8f7373f09f087aa91a1ecd190ddbf8c9825ec7b4"
+        }
+      }
+    },
+    {
       "version": "0.001",
       "date": "2026-12-29",
       "notes": "Première version : traversée de cinq rivales, 51 énigmes, défi du jour, duel à deux et 56 cartes à collectionner.",
