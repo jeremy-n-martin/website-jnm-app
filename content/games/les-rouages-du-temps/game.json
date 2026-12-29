@@ -1,0 +1,45 @@
+{
+  "title": "Les Rouages du Temps",
+  "source": "mecanics",
+  "tagline": "Remets en marche cinq machines anciennes, en trouvant dans quel ordre chaque pièce doit bouger.",
+  "summary": "Dans un atelier de briques et de cuivre, cinq machines des années 1880 à 1920 sont à l'arrêt : une pompe à eau, une horloge de gare, une machine à vapeur, un ascenseur hydraulique et un réfrigérateur. À toi de les relancer.\n\n**Chaque machine est une énigme.** Elle est montrée en coupe, avec quatre ou cinq gestes possibles : fermer une purge, engager un pignon, allumer le foyer. Les numéros repèrent les pièces, ils ne donnent pas l'ordre. Pour le trouver, il faut comprendre à quoi sert chaque pièce.\n\n**Une erreur t'apprend quelque chose.** Un geste fait trop tôt est refusé, et le jeu te dit pourquoi. Tu peux annuler, recommencer, ou demander une piste, puis le geste conseillé.\n\nQuand tout est prêt, la machine part : l'eau monte dans la citerne, le piston pousse la bielle, la cabine rejoint le palier.\n\n- **Cinq machines** en 3D, à faire dans l'ordre que tu veux. Plusieurs ordres de gestes peuvent marcher.\n- **Un journal** garde tes gestes et explique le principe de la machine une fois restaurée.\n- **220 musiques** : chaque machine a les siennes, l'atelier, le journal et la réussite aussi.\n- **Sauvegarde automatique**, machine par machine.\n\nC'est un prototype court. Les machines sont simplifiées pour le jeu. L'éclairage 3D est exigeant : sur un ordinateur modeste, passe l'image en moyenne ou en légère depuis l'écran titre.",
+  "controls": "- Souris : clic sur une pièce, sur son repère ou sur le bouton à droite. Survole une pièce pour lire son rôle.\n- Clavier : 1 à 5 pour les gestes, Tab et Entrée pour naviguer, Z pour annuler, R pour recommencer, H pour un indice, J pour le journal, V pour masquer les repères, Échap pour revenir au titre.",
+  "genres": [
+    "Réflexion",
+    "Logique"
+  ],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Prototype",
+  "pixelArt": false,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.009",
+      "date": "2026-12-29",
+      "notes": "Première version : cinq machines anciennes à remettre en marche, avec 220 musiques, des indices et trois qualités d'image.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "les-rouages-du-temps/0.009/les-rouages-du-temps-v0.009-windows-x64.exe",
+          "size": 216033936,
+          "sha256": "a44240a6cb46a842e0a14b28090e7f8dd94ed46b6ec06d3d4274449a2ea908de"
+        },
+        "macos": {
+          "file": "les-rouages-du-temps/0.009/les-rouages-du-temps-v0.009-macos.zip",
+          "size": 159244920,
+          "sha256": "e7f12709165e1b8136f1adc4ae26c437c4ae9570a4c088178ba49d72ee4c54cc"
+        }
+      }
+    }
+  ]
+}
