@@ -1,0 +1,51 @@
+{
+  "title": "Récits d'horreur",
+  "source": "horreur",
+  "tagline": "Réservé aux adultes : huit livres-jeux d'horreur où chaque choix te coûte un peu de sang, de raison ou de lumière.",
+  "summary": "**Réservé aux adultes (18 ans et plus).** Scènes très violentes : gore, mutilations, horreur corporelle, cannibalisme, folie. Dans certaines histoires, des enfants et des adolescents sont menacés ou meurent. Le jeu utilise aussi des sursauts (cris, visages plein écran), des secousses et des flashs, que tu peux atténuer dès l'avertissement du premier lancement ou dans les options.\n\nHuit histoires à lire et à jouer, comme un livre dont tu choisis la suite : un hospice de montagne en 1911, un cargo minier en 2287, un phare breton en 1887, une station de métro murée en 1944, un village de Beauce en 1958, une base polaire en 1979, une abbaye sous la neige en 1348 et une tour de banlieue en 1987.\n\nQuatre jauges te tiennent en vie : le corps, l'esprit, la lumière et une ressource rare. Chaque choix affiche son prix. Un « ? » annonce un jet de dé ou une fin ; un objet bien choisi, ou une dépense, améliore tes chances. Certains choix sont chronométrés : tu peux les ralentir ou couper le chronomètre.\n\nChaque histoire a **13 fins**, une par trophée, et la dernière ne s'ouvre qu'une fois les autres trouvées. Le Journal garde ton objectif, tes objets et tes indices. Le Repère te montre le chemin parcouru et te laisse revenir en arrière, contre un peu de ta raison. Chaque histoire a ses propres sauvegardes.",
+  "controls": "- Souris ou doigt : touche un choix ou un bouton, glisse pour faire défiler le texte.\n- Clavier : flèches ou ZQSD pour naviguer, Entrée ou Espace pour valider, 1 à 6 pour choisir directement, J pour le Journal, R pour le Repère, Échap pour la pause.\n- Manette : croix ou stick gauche pour naviguer, A pour valider, B pour revenir, Y pour le Journal, X pour le Repère, Start pour la pause, stick droit pour faire défiler.\n- Android : le bouton retour ouvre la pause ou ferme la fenêtre ouverte.",
+  "genres": [
+    "Narratif",
+    "Horreur"
+  ],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.007",
+      "date": "2026-12-30",
+      "notes": "Première version publique : huit livres-jeux d'horreur, 13 fins chacun, et 218 musiques avec de vrais silences entre elles. Réservé aux adultes. Tu joues au clavier, à la souris, à la manette ou au doigt.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "recits-d-horreur/0.007/recits-d-horreur-v0.007-windows-x64.exe",
+          "size": 301546312,
+          "sha256": "ba6058ef07c5810d3d02f24826e9ab2fe92affd28d2be4063236cac58214f7d5"
+        },
+        "android": {
+          "file": "recits-d-horreur/0.007/recits-d-horreur-v0.007-android.apk",
+          "size": 208447120,
+          "sha256": "6a6da0b28bf3261ecfae43cbaf54546dc8148e1c3195a4057d8544acb362a479"
+        },
+        "macos": {
+          "file": "recits-d-horreur/0.007/recits-d-horreur-v0.007-macos.zip",
+          "size": 241634086,
+          "sha256": "8e332b69e00297d6a8affb306c438872196da332eb641915e15723c84c6d481b"
+        }
+      }
+    }
+  ],
+  "androidCert": "15fc4ece9a1a15c74f97529d78da676f0de754cd0015342e9d3404b3a90b3b68"
+}
