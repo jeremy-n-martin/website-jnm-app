@@ -1,0 +1,52 @@
+{
+  "title": "Necromancer",
+  "source": "necromancien",
+  "tagline": "Des puzzles au tour par tour où chaque cadavre peut servir de soldat, de mur ou de bombe.",
+  "summary": "Tu es un nécromancien, seul avec ton molosse sur une grille de 8 cases sur 8. Tu ne sais pas te battre : tes seules armes, ce sont les morts. À chaque tour, tu as **trois actions** à partager entre tes unités.\n\n**Relève** un cadavre et il devient un squelette, prêt à frapper dès ce tour. **Sacrifie-le** et il explose, blesse et repousse les quatre cases voisines, et fait sauter à son tour tout cadavre pris dans le souffle. Si tu n'y touches pas, il barre la route aux vivants et arrête les flèches. Pour ton premier mort, il faudra parfois sacrifier ton molosse.\n\nRien n'est tiré au sort. Les ennemis montrent où ils iront et qui ils frapperont, et survoler une action affiche son résultat exact. Tu peux annuler tes coups tant que tu n'as pas fini le tour.\n\n- **56 missions** en sept chapitres, du Cimetière à l'Abîme : des fosses, des gardes qu'on ne pousse pas, des ogres qui projettent, des prêtres qui effacent tes cadavres.\n- **Trois étoiles** par mission : gagner, finir indemne, et tenir dans le nombre de tours prévu.\n- **Initiation** guidée en dix étapes, et un codex pour revoir les règles.\n- **Solution** : si tu bloques, le jeu te joue une partie à trois étoiles. Elle ne te rapporte rien.\n\nTa bataille est enregistrée à chaque tour : tu la reprends où tu l'as laissée.",
+  "controls": "- Souris : clic sur une de tes unités, puis sur une case ou un ennemi. Pour un cadavre, choisis d'abord Relever ou Sacrifier. Survole une case pour voir le résultat.\n- Doigt : touche pour agir, garde appuyé pour voir le résultat sans agir. Fin du tour demande deux touches.\n- Clavier : flèches pour viser, E pour agir, R pour relever, S pour sacrifier, Z pour annuler, Tab pour changer d'unité, Espace ou Entrée pour finir le tour, I pour la solution, H pour le codex, F pour le plein écran.\n- Manette : croix ou stick pour viser, A pour agir, X pour relever, Y pour sacrifier, LB pour annuler, RB pour changer d'unité, Start pour finir le tour.",
+  "genres": [
+    "Stratégie",
+    "Réflexion",
+    "Puzzle"
+  ],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Alpha",
+  "pixelArt": false,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.004",
+      "date": "2026-12-29",
+      "notes": "Première version en ligne : 56 missions en sept chapitres, et plus de 200 musiques. Chaque chapitre a les siennes.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "necromancer/0.004/necromancer-v0.004-windows-x64.exe",
+          "size": 248674648,
+          "sha256": "28019c0f2e8b4263fba377a5cca2628ab06761f46d707280cac61f0d109fa22e"
+        },
+        "android": {
+          "file": "necromancer/0.004/necromancer-v0.004-android.apk",
+          "size": 181764733,
+          "sha256": "429cbd518eaebab11766efea64ed80a8ab5f926d42c8582bc152cd6b9596cbef"
+        },
+        "macos": {
+          "file": "necromancer/0.004/necromancer-v0.004-macos.zip",
+          "size": 190311023,
+          "sha256": "31259bf4e3178e96ffe024b41e59e52a83fc8e5e229bfbdc687d76db13481d35"
+        }
+      }
+    }
+  ],
+  "androidCert": "968d683dce0ea55a59c3d5aa2510999f440677a55e3824666e119e92d9735502"
+}
