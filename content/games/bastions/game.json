@@ -2,8 +2,8 @@
   "title": "Bastions",
   "source": "chateaux",
   "tagline": "Bâtis ton château sur ta montagne et abats celui d'en face, une carte par tour.",
-  "summary": "Chaque tour, tu touches une carte de ta main et elle se joue ; si aucune n'est jouable, ton tour passe. Tes cartes bâtissent des salles, les peuplent ou lancent des sorts ; puis toutes tes salles agissent : les archers tirent, la catapulte lance ses boulets, la caserne charge, les greniers rapportent de l'or. Tu gagnes en abattant le trône ennemi, en réduisant son château à deux salles pour que son roi s'enfuie, ou en bâtissant le tien jusqu'à **20 cases**.\n\nTes habitants se rangent en quatre classes : les gueux attaquent, les bourgeois font rentrer l'or, les chevaliers défendent, les nobles lancent la magie. La place compte : archers en hauteur, caserne au rez-de-chaussée, greniers à l'arrière, et deux salles voisines s'allient parfois. Un **triangle** récompense la bonne riposte : la protection bat l'attaque, l'attaque bat la construction, la construction bat la protection.\n\n- **Campagne** : « Les Cimes en flammes », sur une carte du monde. Neuf quêtes, des choix qui changent la suite, un héros qui progresse, un domaine à bâtir et un marché, jusqu'au Roi-Dragon.\n- **Énigmes** : des positions toutes prêtes où une seule carte gagne, et d'autres tirées au hasard.\n- **Partie rapide, défi du jour, siège sans fin** contre l'IA à trois niveaux, et **deux joueurs** sur le même écran ou en réseau local.\n\nLes marques au-dessus des salles annoncent ce que chaque camp frappera à la fin du tour, le bouton Conseil te propose un coup et l'explique, et la liste des cartes les montre toutes.",
-  "controls": "- Toucher ou clic sur une carte : elle se joue. Si elle demande une cible, les colonnes ou les salles possibles s'éclairent : touche-en une (une salle tombe au sommet de la colonne choisie). Clic droit, ou glisser hors de la carte avant de lever le doigt : annuler.\n- Appui long sur une carte : son texte complet, sans la jouer. Au téléphone, l'appui long montre aussi l'aide des bandeaux et des boutons, et le bouton Retour revient en arrière.\n- Clavier : 1 à 9 pour choisir une carte, flèches pour la cible, Entrée ou Espace pour jouer, H pour un conseil, Échap pour annuler ou mettre en pause, F11 pour le plein écran.\n- Manette : LB / RB pour désigner une carte, A pour la choisir et confirmer, la croix pour la cible, B pour annuler, Y pour un conseil, Start pour la pause.\n- Survol (ou toucher) d'une salle ou d'une marque de menace : ce qu'elle fait et ce qu'elle va prendre.",
+  "summary": "Chaque tour, tu joues une carte de ta main ; si aucune n'est jouable, ton tour passe. Tes cartes bâtissent des salles, les peuplent ou lancent des sorts ; puis toutes tes salles agissent : les archers tirent, la catapulte lance ses boulets, la caserne charge, les greniers rapportent de l'or. Tu gagnes en abattant le trône ennemi, en réduisant son château à deux salles pour que son roi s'enfuie, ou en bâtissant le tien jusqu'à **16 cases**. À partir du tour 31, il en faut une de moins à chaque tour ; les salles d'attaque ne comptent pas.\n\nQuand le bas d'une tour tombe, les étages du dessus s'écrasent.\n\nTes habitants se rangent en quatre classes : les gueux attaquent, les bourgeois font rentrer l'or, les chevaliers défendent, les nobles lancent la magie. La place compte : archers en hauteur, caserne au rez-de-chaussée, greniers à l'arrière, et deux salles voisines s'allient parfois. Un **triangle** récompense la bonne riposte : la protection bat l'attaque, l'attaque bat la construction, la construction bat la protection.\n\n- **Campagne** en deux actes, sur une carte du monde : « Les Cimes en flammes », neuf quêtes jusqu'au Roi-Dragon, puis la côte et ses îles, huit quêtes jusqu'à la Reine des Marées. Des choix qui changent la suite, un héros qui progresse, un domaine à bâtir et un marché.\n- **Collection** : 88 cartes à trouver dans les boosters que rapportent tes victoires, et ton paquet à composer.\n- **Énigmes** : 92 positions toutes prêtes, à gagner en un à trois tours, une énigme du jour et d'autres tirées au hasard.\n- **Partie rapide** contre l'IA à trois niveaux, **défi du jour**, **siège sans fin** une fois la campagne finie, et **deux joueurs** sur le même écran ou en réseau local.\n\nLes marques au-dessus des salles annoncent ce que chaque camp frappera à la fin du tour, le menu « … » a un bouton Conseil qui te propose un coup et l'explique, et la liste des cartes les montre toutes.",
+  "controls": "- Clic sur une carte : elle se joue. Au doigt, un premier toucher la montre, un second la joue. Si elle demande une cible, les colonnes ou les salles possibles s'éclairent : touche-en une (une salle tombe au sommet de la colonne choisie). Clic droit, ou glisser hors de la carte avant de lever le doigt : annuler.\n- Appui long sur une carte : son texte complet, sans la jouer. Au téléphone, l'appui long montre aussi l'aide des bandeaux et des boutons, et le bouton Retour revient en arrière.\n- Clavier : 1 à 9 pour choisir une carte (0 pour la dixième), flèches pour la cible, Entrée ou Espace pour jouer, H pour un conseil, Tab pour le menu « … », Échap pour annuler ou mettre en pause, F11 pour le plein écran.\n- Manette : LB / RB pour désigner une carte, A pour la choisir et confirmer, la croix pour la cible, B pour annuler, Y pour un conseil, Start pour la pause.\n- Survol (ou toucher) d'une salle ou d'une marque de menace : ce qu'elle fait et ce qu'elle va prendre.",
   "genres": [
     "Cartes",
     "Stratégie"
@@ -22,6 +22,30 @@
     ]
   },
   "versions": [
+    {
+      "version": "1.003",
+      "date": "2026-12-29",
+      "notes": "Salles et cartes redessinées, menus et écran de duel refaits. Un acte II sur la côte (huit quêtes), des boosters et un paquet à composer, 92 énigmes. La victoire se joue à 16 cases, et le siège final commence au tour 31.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "bastions/1.003/bastions-v1.003-windows-x64.exe",
+          "size": 196469080,
+          "sha256": "bef93b77bda69c15c3170229b50d3add0f8d09182e312b129e7fe6b7349d329b"
+        },
+        "android": {
+          "file": "bastions/1.003/bastions-v1.003-android.apk",
+          "size": 133183693,
+          "sha256": "6eeccf03c5c604fcdfd32509c891aaea1b53eeeead9a173b6a5004184ad41622"
+        },
+        "macos": {
+          "file": "bastions/1.003/bastions-v1.003-macos.zip",
+          "size": 141307002,
+          "sha256": "6f06ff118381aa1dd960f066b548a3467cc64fde3baac27187e9dd4dcd77ba73"
+        }
+      }
+    },
     {
       "version": "1.002",
       "date": "2026-11-23",
