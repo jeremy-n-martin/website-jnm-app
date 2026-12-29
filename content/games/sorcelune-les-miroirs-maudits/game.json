@@ -1,0 +1,51 @@
+{
+  "title": "Sorcelune — Les miroirs maudits",
+  "source": "sorcelune",
+  "tagline": "Un duel de cartes entre deux sorcières : fais tomber le cœur de son donjon, mais méfie-toi du miroir qui renvoie tes sorts.",
+  "summary": "Deux sorcières, deux donjons. À chaque tour, tu joues **une seule carte** de ta main de huit, ou tu la recycles pour gagner du mana et de la pierre ; puis la rivale joue. Tu gagnes quand le cœur de son donjon tombe à 0.\n\nDevant chaque donjon se dresse un **miroir maudit**. Chargé d'un reflet, il renvoie ton sort contre toi : tu le sondes avec un petit sort, tu le contournes ou tu le brises. Ton donjon grandit salle par salle, sur neuf emplacements, et deux salles voisines peuvent s'aider. Un **triangle** récompense la bonne riposte : Garde bat Assaut, Assaut bat Bâtisse, Bâtisse bat Garde. Et la lune rougit au tour 18 : aucun duel ne s'éternise.\n\n- **Campagne** : cinq rivales à vaincre une par une, une relique à choisir à chaque première victoire, une épreuve facultative par rivale.\n- **Nuit du sabbat** : cinq duels d'affilée, sans revanche. Ton paquet grandit, tes blessures restent, et une même nuit est proposée chaque semaine.\n- **Défi du jour** : le même tirage pour tous, avec un score à battre.\n- **Duel libre** : la rivale, la difficulté et la règle de ton choix.\n\nTu choisis parmi quatre sorcières et quatre orientations de grimoire, avec 53 cartes différentes. Un tutoriel en douze étapes t'apprend à jouer, et après une défaite, le bilan te dit ce qui t'a coûté le duel. L'écran titre annonce un mode multijoueur, qui n'existe pas encore.",
+  "controls": "- Clic sur une carte : la jouer, puis cliquer la cible si elle en demande une. Clic droit sur une carte : la recycler. Clic droit dans le décor : annuler la cible.\n- Clic sur le ruban en bas à droite d'une carte : la garder pour le tour suivant.\n- Clavier : 1 à 8 pour une carte, flèches pour la cible, Entrée pour confirmer, R pour recycler, G pour garder, C pour un conseil, I pour inspecter, H pour les règles, Échap pour annuler ou ouvrir le menu, F11 pour le plein écran.\n- Manette : A pour valider, B pour annuler, X pour recycler, Y pour garder une carte.\n- Au téléphone : touche une carte pour la jouer, puis sa cible ; appui long sur une carte pour la recycler ; touche son petit ruban pour la garder, un chiffre ou une salle pour l'explication. Le bouton Retour annule la cible, ferme la fenêtre ou ouvre le menu.",
+  "genres": [
+    "Cartes",
+    "Stratégie"
+  ],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.001",
+      "date": "2026-12-29",
+      "notes": "Première version en ligne : cinq rivales en campagne, la Nuit du sabbat, un défi par jour et des duels libres. Plus de 200 musiques, et chaque rivale a les siennes. Commence par le tutoriel.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "sorcelune-les-miroirs-maudits/0.001/sorcelune-les-miroirs-maudits-v0.001-windows-x64.exe",
+          "size": 217160544,
+          "sha256": "ae44941ff9b90372eda612ec70ad4f455ccb7a84e1504a7c6d9c9801daedb6e1"
+        },
+        "android": {
+          "file": "sorcelune-les-miroirs-maudits/0.001/sorcelune-les-miroirs-maudits-v0.001-android.apk",
+          "size": 125926580,
+          "sha256": "0cc87f0f1736a2f6667e5a94f9a099387a21e4509a2758bec5551693c5b0405f"
+        },
+        "macos": {
+          "file": "sorcelune-les-miroirs-maudits/0.001/sorcelune-les-miroirs-maudits-v0.001-macos.zip",
+          "size": 159414266,
+          "sha256": "7d4cb468a65e6fa5ffd3b0201d29ba0d1618ea81f35e3403ce527b9961f18d4e"
+        }
+      }
+    }
+  ],
+  "androidCert": "13ca8d7444d2a1d02bac9418d06d03fecf0dfc93da54695b27b3eea1f70973e0"
+}
