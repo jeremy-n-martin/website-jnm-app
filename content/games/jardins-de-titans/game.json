@@ -1,0 +1,51 @@
+{
+  "title": "Jardins de Titans",
+  "source": "fleur",
+  "tagline": "Un duel de cartes entre jardiniers : fais fleurir ton arbre avant que le rival n'abatte le tien.",
+  "summary": "Dans **Jardins de Titans**, deux jardiniers s'affrontent de part et d'autre d'un ruisseau. Tu gagnes si ton arbre atteint 50, ou si celui du rival tombe à zéro. La haie prend les coups avant l'arbre, la sève paie les cartes.\n\nÀ chaque tour, tu reçois huit cartes neuves et tu en joues une, ou tu la mets au compost pour récolter de la sève. Trois familles se répondent : Arbre bat Plante, Plante bat Attaque, Attaque bat Arbre. Le rival annonce la famille qu'il prépare, mais il bluffe parfois.\n\nLa météo change tous les quatre tours et modifie les cartes. Une jauge se remplit pour déclencher ton pouvoir : battre un rival débloque le sien.\n\n- **Course** : six duels avec un paquet qui grandit, des reliques, des rencontres et des cartes rares.\n- **Campagne, duel libre et défi** : Mimosa, Sauge et Belladone, chacun avec sa façon de jouer.\n- **Défi du jour** : un duel par jour, à gagner en le moins de tours possible.\n- **À deux** : chacun son tour sur le même écran, cartes cachées.\n\nUn tutoriel guidé en quinze étapes explique les règles.",
+  "controls": "- Souris : clic pour jouer une carte, clic droit pour la mettre au compost, clic sur la jauge pour le pouvoir.\n- Clavier : 1 à 8 pour jouer, Maj + 1 à 8 pour composter, P pour le pouvoir, H pour les règles, Échap pour la pause.\n- Android : touche une carte pour la jouer, garde le doigt dessus pour la composter, bouton retour pour la pause.",
+  "genres": [
+    "Cartes",
+    "Stratégie"
+  ],
+  "players": "Solo ou à deux",
+  "language": "Français",
+  "status": "Version 1.4",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "1.400",
+      "date": "2026-12-29",
+      "notes": "Première version en ligne : duels de cartes entre jardiniers, course à six duels, campagne, défi du jour et partie à deux. Sur Android, garde le doigt sur une carte pour la composter.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "jardins-de-titans/1.400/jardins-de-titans-v1.400-windows-x64.exe",
+          "size": 110523064,
+          "sha256": "0fe8b599c087ed7f6d8c7cc061c89fcfd0fd29e9e2f2802fd90a41efd4d8c78a"
+        },
+        "android": {
+          "file": "jardins-de-titans/1.400/jardins-de-titans-v1.400-android.apk",
+          "size": 28149063,
+          "sha256": "f9517bd50040d7ffeb7e4115cc1bceac57f7285b7b094500d1f945fb734c12d0"
+        },
+        "macos": {
+          "file": "jardins-de-titans/1.400/jardins-de-titans-v1.400-macos.zip",
+          "size": 62832349,
+          "sha256": "e4f3ac689b99fbd220b6e96c16096518f0ef22714b116e9019bbc43ce8635728"
+        }
+      }
+    }
+  ],
+  "androidCert": "7c8c0ea7d1b06db714a803976af28bc2f34fcd745321708d5af72b4929b1bbc1"
+}
