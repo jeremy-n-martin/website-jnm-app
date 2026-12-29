@@ -1,0 +1,51 @@
+{
+  "title": "Lumignons",
+  "source": "ultracard",
+  "tagline": "Pose une carte : elle éveille les voisines qu'elle bat, qui attaquent à leur tour, et toute la grille bascule.",
+  "summary": "Pose une carte sur la grille : elle attaque ses quatre voisines adverses. Celles qu'elle bat passent dans ton camp, ôtent chacune 1 lumière à l'adversaire, puis attaquent à leur tour. **La Flamme bat la Ronce, la Ronce bat l'Onde, l'Onde bat la Flamme** ; dans une même famille, la plus forte gagne. Une seule carte bien placée peut en éveiller neuf.\n\nPas de mana ni de coût : une carte par tour, et des flèches te montrent toute la chaîne avant que tu la joues. Quand la grille est pleine, le Carillon sonne : qui tient le plus de cartes inflige l'écart, puis la grille se vide.\n\nLa Reine des Cernes ne dort plus et a enfermé l'aube dans six lanternes, confiées à six gardiens. Tu traverses six régions pour les rallumer.\n\n- **Campagne** : 42 duels, chacun avec ses trois étoiles, puis les mêmes en plus dur dans la Nuit noire.\n- **Collection** : 180 cartes en trois familles et quatre raretés. Les boosters se gagnent en jouant, les doubles renforcent tes cartes, et ton paquet compte 18 cartes différentes.\n- **Nuit sans fin** : des duels à la suite, où tu cumules des talismans pour tenir plus longtemps.\n- **Énigmes, défi du jour, quêtes** : 36 positions à résoudre, et chaque jour le même duel pour tout le monde.\n- **À deux** : un duel sur le même écran, chacun son tour.",
+  "controls": "- Souris : clic sur une carte puis sur une case, ou glisser la carte. Survoler une case montre la chaîne. Clic droit : la fiche d'une carte.\n- Doigt : touche une carte puis une case pour voir la chaîne, touche encore la case pour poser. Appui long : la fiche d'une carte.\n- Clavier : 1 à 9 pour choisir une carte, flèches pour viser, Entrée pour poser, Y pour la fiche, X pour la vitesse, Échap pour la pause, F11 pour le plein écran. Dans une énigme, U annule le coup.\n- Manette : LB / RB pour choisir une carte, croix ou stick pour viser, A pour poser, Y pour la fiche, B pour revenir, Start pour la pause.",
+  "genres": [
+    "Cartes",
+    "Stratégie"
+  ],
+  "players": "Solo ou à deux",
+  "language": "Français et anglais",
+  "status": "Version 1.0",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "1.000",
+      "date": "2026-12-29",
+      "notes": "Première version : 42 duels, 180 cartes à collectionner, Nuit sans fin, 36 énigmes, défi du jour et duel à deux sur le même écran.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "lumignons/1.000/lumignons-v1.000-windows-x64.exe",
+          "size": 164201312,
+          "sha256": "caf9086137e17f9dcc8bf966174b970eb0b7cc520192699caa9c87ba3a72f8e6"
+        },
+        "android": {
+          "file": "lumignons/1.000/lumignons-v1.000-android.apk",
+          "size": 80331311,
+          "sha256": "06d6a8822fce521e2b8e905c09432565c47a677efecb3c07a1386e2e558140aa"
+        },
+        "macos": {
+          "file": "lumignons/1.000/lumignons-v1.000-macos.zip",
+          "size": 113641416,
+          "sha256": "2dfd983c3f49e0278ba1bd5bd16b8f977ef521d04be4198a499a47b924644a48"
+        }
+      }
+    }
+  ],
+  "androidCert": "7aced31ef7ae59599f6df5be99c50c9b01a2654ff28123081390ab0decaba40e"
+}
