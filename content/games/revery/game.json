@@ -1,0 +1,52 @@
+{
+  "title": "Revery",
+  "source": "revery",
+  "tagline": "Nell allume les réverbères d'un pays où s'endormir dehors la nuit te perd pour toujours, et elle n'a jamais dormi de sa vie.",
+  "summary": "La nuit, les rêves des dormeurs s'échappent et forment la Brume. Qui s'y endort devient un Égaré : il respire, il sourit, il ne revient pas. Seule la lumière des réverbères protège les villes, et elle vient de l'opale, un rêve changé en pierre.\n\nTu joues Nell, allumeuse de réverbères à Vaucelle, une ville minière. Une nuit, la ruelle s'éteint. Tu as un peu plus d'une minute pour réveiller tes voisins avant que la Brume monte. La suite t'emmène en train de nuit, dans un port de contrebandiers, un hospice qui sent le tilleul, un désert de sel, jusqu'au Phare de la capitale.\n\nLes combats se jouent avec des jauges de temps, et tu peux souffler pendant que tu choisis :\n\n- **La Brume du combat** : lire une opale lance un sort et épaissit la Brume. Tes sorts frappent plus fort, mais les ennemis du rêve aussi, et ton groupe risque de s'endormir.\n- **Les opales** : chacune a une matière et une émotion. Enchâsse-les par paires pour les combiner.\n- **La Veille** : elle sert à lire les opales et ne revient qu'en dormant à l'abri.\n- **Rendre un rêve** : chaque opale appartient à un dormeur. Le réveiller te coûte le sort, pour toujours.\n\nLe jeu compte dix-sept chapitres en trois actes et onze personnages à jouer.",
+  "controls": "- Clavier : flèches ou ZQSD pour marcher, **Maj à garder appuyée pour courir**, Espace ou Entrée pour parler et valider, Échap pour le menu et pour revenir.\n- Manette : croix ou stick gauche pour marcher, X à garder appuyé pour courir, A pour valider, B pour le menu et pour revenir.\n- Écran tactile : croix à gauche ; à droite, » à garder appuyé pour courir, A pour valider, B pour le menu et pour revenir.\n- Le menu a une ligne « Commandes » pour les revoir. Tu sauvegardes dans les auberges et les cercles de sel.",
+  "genres": [
+    "Jeu de rôle",
+    "Aventure",
+    "Narratif"
+  ],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.013",
+      "date": "2026-12-29",
+      "notes": "Première version en ligne : dix-sept chapitres à explorer. Nell marche deux fois plus vite et peut courir, les commandes sont expliquées dans le menu, et plus de 200 musiques accompagnent les lieux, les combats et les grandes scènes.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "revery/0.013/revery-v0.013-windows-x64.exe",
+          "size": 239536600,
+          "sha256": "8334117de069c498d0909e4bd7b94b359a9c34a8df8dcef79f01421d004171d8"
+        },
+        "android": {
+          "file": "revery/0.013/revery-v0.013-android.apk",
+          "size": 146255683,
+          "sha256": "6f2dfbe31b5ada9b99b509fe7d188ea0c0fec8c4de085b62535aacd9e31b57e8"
+        },
+        "macos": {
+          "file": "revery/0.013/revery-v0.013-macos.zip",
+          "size": 177386799,
+          "sha256": "639ffba84149ced888fa65cd04d21ee448743e3caaba1d9c889f90e47daa5511"
+        }
+      }
+    }
+  ],
+  "androidCert": "be717c3e9834406a4938a33ffa9e18f894be83a867b67485fd997f114d10d368"
+}
