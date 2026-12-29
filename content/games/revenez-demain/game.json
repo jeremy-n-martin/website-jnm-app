@@ -1,0 +1,54 @@
+{
+  "title": "Revenez demain !",
+  "source": "boss",
+  "tagline": "Tu es le boss. Chaque nuit, tu renvoies les mêmes héros au lit, et le lendemain ils esquivent le coup qui les a achevés.",
+  "summary": "« Revenez demain ! » C'est ce que tu cries, toi le boss, aux petits héros têtus que tu viens d'écraser. Le lendemain, ils reviennent, et ils ont pris des notes. Tiens **douze nuits**, tour par tour.\n\nÀ chaque tour, tu choisis un coup et la case où il tombe, puis les héros avancent et frappent. Le coup qui **achève** un héros est écrit dans leur carnet au matin : la nuit suivante, ils l'esquivent. Blesser ne leur apprend rien. À toi de garder tes meilleurs coups pour blesser, d'achever avec les plus vieux, et de coincer ceux qui n'ont plus de place pour sauter.\n\nAu matin, tu prends un nouveau coup parmi trois, ou tu en **fusionnes** deux : la forme de l'un, l'élément de l'autre. Il y a 88 coups, du feu au poison, de la croix au damier, et tu en gardes six au plus.\n\nPendant une nuit, rien n'est tiré au sort. À la souris, au clavier ou à la manette, vise une case et tu vois ce qui va se passer avant de valider.\n\n- **Six boss**, chacun avec son trait : l'hydre se soigne quand elle achève plusieurs héros d'un coup, la foudre de l'orage saute jusqu'à deux cases plus loin. Deux sont ouverts au départ, les autres se débloquent au fil des nuits.\n- **Trois difficultés**, et des nuits en plus si tu tiens les douze.\n- **Défi du jour** : chaque jour, le même boss et la même partie pour tout le monde.\n- **Album** des coups que tu as découverts.\n\nLe jeu s'appelait auparavant *Le Boss, c'est moi*. Tes parties sont conservées.",
+  "controls": "- Souris : clic sur un coup, puis sur une case. Survoler une case montre le résultat. Clic droit : annuler, ou pause.\n- Doigt : touche un coup, puis une case. Le coup part aussitôt.\n- Clavier : 1 à 6 pour choisir un coup, flèches pour viser, Entrée pour valider, Échap pour annuler ou mettre en pause, F11 pour le plein écran.\n- Manette : croix ou stick pour viser, A pour valider, B ou Start pour annuler ou mettre en pause.",
+  "genres": [
+    "Stratégie",
+    "Réflexion"
+  ],
+  "players": "Solo",
+  "language": "Français et anglais",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.102",
+      "date": "2026-12-29",
+      "notes": "« Le Boss, c'est moi » s'appelle maintenant « Revenez demain ! » Nouveau logo, et ton boss le crie aux héros à la fin de chaque nuit, avec un mot à lui. Tes parties sont conservées.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "revenez-demain/0.102/revenez-demain-v0.102-windows-x64.exe",
+          "size": 218187088,
+          "sha256": "88025b85c6573ba1e59196a16dde9bfc94021109a879b866a40ddb9bd56a4a9f"
+        },
+        "android": {
+          "file": "revenez-demain/0.102/revenez-demain-v0.102-android.apk",
+          "size": 127399104,
+          "sha256": "034789d619b51813736df81221b7312757733a246ee27ddb3cf94eb71afc28df"
+        },
+        "macos": {
+          "file": "revenez-demain/0.102/revenez-demain-v0.102-macos.zip",
+          "size": 160976124,
+          "sha256": "794b23685b4f9cfffa3b0438d590354482f8bd25ce8d46f802d8b545374c8a79"
+        }
+      }
+    }
+  ],
+  "androidCert": "fd44c552cd030c6f03c4266a7297ae33d9f6b3b4958677c253d289fbce2d2beb",
+  "anciensSlugs": [
+    "le-boss-c-est-moi"
+  ]
+}
