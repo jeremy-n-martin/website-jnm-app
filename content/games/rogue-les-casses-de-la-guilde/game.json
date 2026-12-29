@@ -1,0 +1,51 @@
+{
+  "title": "Rogue : les casses de la Guilde",
+  "source": "rogue",
+  "tagline": "Un jeu de casse et d'infiltration : étudie le plan, choisis ton équipe et ses runes, vole l'objectif et ressors avant que la cloche ne sonne.",
+  "summary": "Dans le royaume de Valombre, tout feu est taxé. Avec la Guilde des Cendres, tu cambrioles la **Dîme du Feu**, nuit après nuit, des greniers de l'ouest au Beffroi d'Ambre.\n\nChaque casse commence par un **repérage** : tu lis le plan, tu choisis tes voleurs, leur entrée et la nuit. Puis tu entres, case par case. Les gardes suivent leur ronde, voient en cône et entendent le gravier. Tu ne vois que ce que voit ton équipe. Chaque pas et chaque sort font baisser la même jauge d'**alarme** ; à zéro, la cloche sonne et il te reste 25 tics pour fuir. Tu gagnes quand toute l'équipe est dehors avec l'objectif.\n\nTes voleurs n'ont pas de classe : chacun porte deux **runes**, et chaque rune n'existe qu'en un exemplaire. Crochète une serrure, vide les poches d'un garde, éteins une torche, gèle un bassin pour le traverser, attire une sentinelle avec un bruit.\n\n- **48 casses** dans six quartiers. Chacun se joue sur trois nuits, où les rondes changent, et souvent une porte, une clé ou un poste de garde.\n- **La chaleur** : un voleur repéré est mieux connu de la garde, et la cloche sonne plus tôt pour lui. Laisse-le à la planque, ou paie pour qu'on l'oublie.\n- **Contrats** facultatifs, 48 lettres cachées qui racontent l'autre côté de l'histoire, et trois complices à gagner.\n- **Le Souffleur** peut te montrer une solution, en jouant le casse devant toi. Égale son score pour la troisième étoile.\n- **Tutoriel** guidé en huit leçons.",
+  "controls": "- Clavier : flèches ou ZQSD pour avancer et viser, Espace pour attendre, Tab pour changer de voleur, C pour faire suivre, E pour utiliser (porte, poches, fouille), F pour lancer un sort, G pour changer de sort, P pour le Sablier (temps réel), I pour le plan, H pour le Souffleur, R pour recommencer, Échap pour le menu.\n- Manette : croix ou stick gauche pour avancer, A pour attendre, X pour utiliser, Y pour lancer un sort, RB pour changer de voleur, LB pour faire suivre, RT pour changer de sort, LT pour le Sablier.\n- Souris ou doigt : une case voisine pour avancer, une case lointaine deux fois pour y aller, et un bouton à l'écran pour chaque action. Appui long : l'aide d'un élément.",
+  "genres": [
+    "Stratégie",
+    "Réflexion"
+  ],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.009",
+      "date": "2026-12-29",
+      "notes": "Première version en ligne : 48 casses dans six quartiers, trois nuits chacun, un tutoriel en huit leçons et plus de 200 musiques, du repérage à la fuite.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "rogue-les-casses-de-la-guilde/0.009/rogue-les-casses-de-la-guilde-v0.009-windows-x64.exe",
+          "size": 225972776,
+          "sha256": "257a30ab1ab6eb1e206a63b388c6ecee089ebdd81ba39ffeb5d8921c17ede471"
+        },
+        "android": {
+          "file": "rogue-les-casses-de-la-guilde/0.009/rogue-les-casses-de-la-guilde-v0.009-android.apk",
+          "size": 159989712,
+          "sha256": "d1199415c41e11f303e97d9102c110257bdabc9bd8af4addf903491bd6a661bb"
+        },
+        "macos": {
+          "file": "rogue-les-casses-de-la-guilde/0.009/rogue-les-casses-de-la-guilde-v0.009-macos.zip",
+          "size": 167509950,
+          "sha256": "7d1710145008a8b6785e3e32cb91eda7f342ce7284ed4c8c536a25b34a081447"
+        }
+      }
+    }
+  ],
+  "androidCert": "018b90d270e866d3c626d660e34280c5eb65ef7439b0cdeb842f093921a37b26"
+}
