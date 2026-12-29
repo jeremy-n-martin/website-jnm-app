@@ -1,0 +1,51 @@
+{
+  "title": "CityZ",
+  "source": "simcity",
+  "tagline": "Bâtis une ville, revends-la au bon moment, achète un terrain plus grand, jusqu'à la Terre Promise.",
+  "summary": "Tu es maire et promoteur. Avec **200 $** en poche, tu achètes un premier terrain vierge, tu y traces des routes, tu poses des zones d'habitation, de commerce et d'industrie, tu les relies à une centrale, et la ville pousse : pavillons, immeubles, puis tours si le quartier les mérite.\n\nEnsuite, tu vends. Le prix monte avec la population, mais aussi avec l'élan de la ville : les investisseurs paient une prime pour une ville en plein essor et se lassent d'une ville qui stagne. Il faut donc vendre à la fin de l'essor, pas le plus tard possible. La plus-value paie le terrain suivant.\n\nEntre-temps, il faut tenir le budget : pollution, criminalité, incendies, crues du fleuve, dettes. Des dossiers arrivent sur ton bureau, trois porte-parole jugent ta ville, et les villes voisines grandissent avec toi si tu t'y raccordes par la route, le rail ou le tram.\n\n- **Carrière** : sept terrains, de la Clairière du Tuto (guidée pas à pas) à la Terre Promise. Après chaque vente avec plus-value, tu choisis un mandat qui change une règle du terrain suivant.\n- **Missions** : cinq quartiers déjà bâtis d'une mégapole, chacun avec un handicap et un objectif chiffré, plus un défi du jour et des défis au hasard.\n- **Partie libre** : une ville sans objectif, en trois difficultés, sur le terrain de ton choix.\n- **Démonstration** : le maire automatique bâtit une ville sous tes yeux.",
+  "controls": "- Souris : clic gauche pour construire, glisser pour tracer une route ou une zone, clic droit pour quitter l'outil, molette pour zoomer.\n- Déplacer la vue : flèches, ZQSD, clic sur la mini-carte, ou Espace + glisser. Maj + glisser : tracé bien droit.\n- Outils : 1 route, 2 / 3 / 4 zones d'habitation, de commerce et d'industrie, 5 parc, 6 centrale, 7 police, 8 pompiers, 9 démolir, L ligne électrique, R rail, T tram, I informations.\n- Espace : pause. + et − : vitesse. Tab : calques (valeur foncière, pollution, trafic…). B : budget. H : aide.\n- Ctrl+Z : annuler. Ctrl+S : sauvegarder. La carrière se sauvegarde aussi toute seule.\n- Sur Android : un doigt pour construire, deux doigts pour déplacer la vue, pincer pour zoomer, appui long sur un bouton pour lire son aide. L'interface est celle de l'ordinateur : préfère une tablette.",
+  "genres": [
+    "Gestion",
+    "Stratégie"
+  ],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.004",
+      "date": "2026-12-29",
+      "notes": "Première version en ligne : sept terrains en carrière, cinq missions, une partie libre et plus de 230 musiques, du village à la métropole.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "cityz/0.004/cityz-v0.004-windows-x64.exe",
+          "size": 222452720,
+          "sha256": "b354129172476c48be43b0c7a5950bcdf3583da0d4fcafdee93ed9dc5ea7075d"
+        },
+        "android": {
+          "file": "cityz/0.004/cityz-v0.004-android.apk",
+          "size": 131605781,
+          "sha256": "3a2e50a99b81c0ac9b4d0699c6c891c77cf8ca6afbb117e7ceb474c6087deea3"
+        },
+        "macos": {
+          "file": "cityz/0.004/cityz-v0.004-macos.zip",
+          "size": 164981406,
+          "sha256": "48dfb3ad653f5f48703d51af34e6a0183df389cd46ea3977e0a54824ec5a8b98"
+        }
+      }
+    }
+  ],
+  "androidCert": "9f553bb4408447f38a102f74da2094a83f075ee1115a1815b7bcd3f0fa8256ca"
+}
