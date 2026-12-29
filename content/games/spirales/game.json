@@ -1,0 +1,45 @@
+{
+  "title": "Spirales",
+  "source": "spirales",
+  "tagline": "Un visualiseur de courbes : six formules de maths se dessinent en traits de lumière, et tu changes les réglages en direct.",
+  "summary": "Ce n'est pas un jeu : il n'y a ni but, ni score, ni niveau. C'est un visualiseur, que tu lances pour regarder des courbes se dessiner et bouger toutes seules sur fond noir. Les traits laissent des traînées, et la lumière s'accumule là où ils se croisent.\n\nSix courbes au choix : une fleur de boucles, une fleur tracée à partir de la formule F(n,t), une phyllotaxie (la disposition des graines de tournesol), une galaxie en bras spiraux, un spirographe et une rose de Maurer. La formule est écrite en bas de l'écran, avec ses valeurs du moment.\n\n- **Hasard** : une touche tire de nouveaux paramètres (nombre de pétales, de bras, de graines…) et la courbe change de forme.\n- **Couleurs** : six palettes, Néon, Blanc, Arc-en-ciel, Feu, Océan et Aurore.\n- **Rythme** : tu accélères, tu ralentis ou tu mets en pause, avec ou sans traînées.\n- **Capture** : tu enregistres l'image en PNG ; masque d'abord les textes si tu veux la courbe seule.\n\nIl se commande au clavier et à la molette, sur ordinateur seulement. Rien n'est sauvegardé d'une fois sur l'autre, à part tes captures.",
+  "controls": "- Flèches gauche et droite : courbe précédente ou suivante.\n- R : paramètres au hasard. C : couleurs. T : traînées.\n- Espace : pause. + et − : vitesse. Molette : zoom. 0 : vitesse et zoom de départ.\n- H : masquer les textes. F : plein écran.\n- S : enregistrer une capture dans le dossier `captures` des données du programme (sous Windows : `%APPDATA%\\Godot\\app_userdata\\Spirales\\captures`).\n- Échap : quitter.",
+  "genres": [
+    "Visualiseur",
+    "Éducatif"
+  ],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Version 1.0",
+  "pixelArt": false,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": null,
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "1.000",
+      "date": "2026-12-29",
+      "notes": "Première version : six courbes animées, six palettes, paramètres au hasard et captures. Tu la pilotes au clavier et à la molette.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "spirales/1.000/spirales-v1.000-windows-x64.exe",
+          "size": 109147424,
+          "sha256": "9f0186b19c825d833de6881e2f836d6696d021c052f9d18b5a9afdcdab53f40e"
+        },
+        "macos": {
+          "file": "spirales/1.000/spirales-v1.000-macos.zip",
+          "size": 60477826,
+          "sha256": "fa49b46e516cfe1645cff62b26eb3f374d226266ef90039b3c23733fa0118723"
+        }
+      }
+    }
+  ]
+}
