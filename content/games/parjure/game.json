@@ -24,6 +24,30 @@
   },
   "versions": [
     {
+      "version": "1.002",
+      "date": "2026-12-29",
+      "notes": "218 musiques accompagnent tes procès : chaque accusateur a les siennes, et elles changent quand ta défense s'enlise, au contre-interrogatoire et au verdict.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "parjure/1.002/parjure-v1.002-windows-x64.exe",
+          "size": 265631112,
+          "sha256": "803e42cff53da0c5c8c9266680777004e4200b9649ab7dde8033d0241239d829"
+        },
+        "android": {
+          "file": "parjure/1.002/parjure-v1.002-android.apk",
+          "size": 174466519,
+          "sha256": "f729b41f7a8f5414f58b7082120a83a4102e9b73f22e0ded274fbaeae21cee18"
+        },
+        "macos": {
+          "file": "parjure/1.002/parjure-v1.002-macos.zip",
+          "size": 208012141,
+          "sha256": "48b35466b7f6968c70466eb33c07b0e4d017473f6d384f2f609b7613f77fd8a4"
+        }
+      }
+    },
+    {
       "version": "1.001",
       "date": "2026-12-29",
       "notes": "Nouvelle musique en quatre parties, statistiques, fiches des faits rencontrés et onzième objectif. Les 14 derniers jours s'affichent au procès du jour, le tutoriel est plus clair et des pièces ambiguës ont été réécrites.",
@@ -76,7 +100,7 @@
       "date": "2026-10-28",
       "notes": "",
       "milestone": false,
-      "available": true,
+      "available": false,
       "files": {
         "windows": {
           "file": "parjure/0.1.0/parjure-v0.1.0-windows-x64.exe",
