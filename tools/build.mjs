@@ -538,6 +538,15 @@ for (const to of ['/jeux/', ...games.map((g) => `/jeux/${g.slug}/`)]) {
     writeFileSync(join(dir, 'index.html'), redirect(to));
 }
 
+// Jeux renommés : « anciensSlugs » dans game.json garde leurs anciennes adresses vivantes.
+for (const g of games) for (const vieux of g.anciensSlugs ?? []) {
+    if (games.some((x) => x.slug === vieux)) continue;
+    for (const base of [rel, join(DIST, 'releases')]) {
+        mkdirSync(join(base, vieux), { recursive: true });
+        writeFileSync(join(base, vieux, 'index.html'), redirect(`/jeux/${g.slug}/`));
+    }
+}
+
 // Index machine-lisible (pour d'autres outils, ou une future app « launcher »).
 writeFileSync(join(rel, 'games.json'), JSON.stringify(games.map((g) => ({
     slug: g.slug,
