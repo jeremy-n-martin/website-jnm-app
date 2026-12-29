@@ -24,6 +24,30 @@
   },
   "versions": [
     {
+      "version": "0.101",
+      "date": "2026-12-29",
+      "notes": "220 nouvelles musiques : chaque lieu a les siennes quand tu composes, et tes concerts gardent toute la place.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "brouhaha/0.101/brouhaha-v0.101-windows-x64.exe",
+          "size": 248555456,
+          "sha256": "30b34aa3d076846b32cedbcabd25d469010fff32244389738f1ab0eb0ab7630a"
+        },
+        "android": {
+          "file": "brouhaha/0.101/brouhaha-v0.101-android.apk",
+          "size": 158044696,
+          "sha256": "c715a95e6911d43646de61e25ea5986d2ea01c72f1fc110e2a5c1c8e61de8e5e"
+        },
+        "macos": {
+          "file": "brouhaha/0.101/brouhaha-v0.101-macos.zip",
+          "size": 190982991,
+          "sha256": "c3185d1d37457d21b520635b2cc985db955412b6603551dcce8b776e5e5e5cfc"
+        }
+      }
+    },
+    {
       "version": "0.100",
       "date": "2026-12-29",
       "notes": "Première version : compose ta fanfare de monstres, attends le bon moment et lance le concert. 92 cartes, 24 rivaux, la Nuit blanche et un défi chaque jour.",
