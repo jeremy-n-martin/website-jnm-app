@@ -1,0 +1,51 @@
+{
+  "title": "Nécropoles",
+  "source": "necropoles",
+  "tagline": "Deux nécromanciens, deux cimetières : enterre tes morts, relève-les et deviens liche avant l'autre.",
+  "summary": "Ton cimetière fait face à celui d'un autre nécromancien, avec un village au milieu. À chaque tour, le corbillard t'apporte un mort, et tu choisis une action : lancer un sort ou creuser une tombe. Tes morts-vivants frappent dès le tour où tu les relèves. Tu gagnes en achevant les cinq pièces de ton **autel de liche**, en abattant le nécromancien d'en face, ou en gardant sept morts-vivants debout pour mener la **danse macabre**.\n\nAvant chaque duel, tu prépares un **grimoire** de sept sorts parmi 70, auquel s'ajoute le Rite, qui bâtit l'autel. Ils restent sous tes yeux toute la partie, et chaque sort lancé met un à quatre tours à revenir. Le grimoire adverse se lit dans son ciel : tu sais ce qui peut te tomber dessus.\n\nUn mort peut changer dans sa tombe avant de se relever : le zombie devient vampire, le squelette devient chevalier noir. Un **triangle** récompense la bonne riposte : la Horde bat le Cimetière, le Cimetière bat la Malédiction, la Malédiction bat la Horde. Survole un sort, et le jeu t'annonce ce qu'il changera.\n\n- **Apprentissage** : une partie guidée en neuf étapes.\n- **Duel** : contre l'IA à trois niveaux, sous un ciel tiré au hasard qui change une règle, de la brume à l'éclipse.\n- **Concile des morts** : six seigneurs à vaincre, chacun avec son pouvoir et ses répliques. Chaque victoire, sauf la dernière, te donne une relique et un sort.\n- **À deux** : un duel sur le même écran, chacun son grimoire.",
+  "controls": "- Souris : clic sur un sort pour le lancer, puis sur la tombe ou le mort-vivant éclairé s'il demande une cible. Survol : ce que le coup changera, ou qui gît dans une tombe. Clic droit : annuler.\n- Boutons Creuser (une tombe neuve, 1 os), Finir le tour, Journal et Menu.\n- Clavier : 1 à 8 pour choisir un sort, flèches et Entrée pour la cible, D pour creuser, E pour finir le tour, J pour le journal, Échap pour annuler ou ouvrir le menu, F11 pour le plein écran.\n- Doigt : touche un sort puis sa cible. Un sort sans cible se lance en deux touches, la première montre ce qu'il changera.",
+  "genres": [
+    "Cartes",
+    "Stratégie"
+  ],
+  "players": "Solo ou à deux",
+  "language": "Français",
+  "status": "Version 2.0",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": null,
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "2.0.39",
+      "date": "2026-12-29",
+      "notes": "Première version en ligne. Prépare ton grimoire de sept sorts, relève tes morts et deviens liche. Apprentissage, duels contre l'IA ou à deux, et six seigneurs à vaincre au Concile des morts.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "necropoles/2.0.39/necropoles-v2.0.39-windows-x64.exe",
+          "size": 109628456,
+          "sha256": "b81c6bbd1a1c850cea84d0c90dc69c6af05dc042c68b685ec77b339d1ffd6490"
+        },
+        "android": {
+          "file": "necropoles/2.0.39/necropoles-v2.0.39-android.apk",
+          "size": 26917182,
+          "sha256": "28af7e84b307a1531d5e0f9843a9d54992c9b7bb53415775d5eeb98b1925079f"
+        },
+        "macos": {
+          "file": "necropoles/2.0.39/necropoles-v2.0.39-macos.zip",
+          "size": 60995871,
+          "sha256": "45b809d1e8f6c49cba5ed8613446a8b55f0d7ba8d0c79a1b8e0af3f6f8c923b3"
+        }
+      }
+    }
+  ],
+  "androidCert": "50984d4f938bebbb9a1c7646806fe25e010ba8d28fce52d7565a7cfdfbce8604"
+}
