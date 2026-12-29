@@ -2,8 +2,8 @@
   "title": "Towerfall",
   "source": "arcomage",
   "tagline": "Élève ta tour jusqu'à 60, ou abats celle d'en face, sous une lune qui change les règles toutes les deux manches.",
-  "summary": "Chaque manche, tu joues une carte de ta main : un clic ou un toucher suffit. Si aucune n'est jouable, tu passes ton tour. Tes cartes coûtent de la pierre, du mana ou de l'acier ; elles élèvent ta tour et ton rempart, font monter tes productions ou frappent le camp d'en face. Tu gagnes en portant ta tour à **60**, ou en faisant tomber celle de ton adversaire.\n\nLa **lune** change toutes les deux manches et modifie les règles : attaques renforcées, remparts plus solides, tour qui monte plus vite. La suivante est annoncée, à toi d'en profiter. Les **bâtiments** agissent à chaque manche, les **raids** s'installent chez l'ennemi, et un **triangle des avantages** récompense la bonne couleur au bon moment.\n\n- **Tournoi** : cinq adversaires, de Pip le Grillon, très facile, au Roi sans Lune, chacun avec son style et ses répliques.\n- **Campagne** : trois actes dans les Marches de Lune, avec un seul paquet de 40 à 60 cartes. Tes choix changent les combats suivants, trois factions s'en souviennent, et tu bâtis ton Logis, engages des compagnons, affrontes les champions des villes et cherches huit cartes dorées.\n- **Défi du jour, Tournoi héroïque** : chaque jour un duel tiré au sort, le même pour tous ; et, une fois le tournoi remporté, des adversaires plus coriaces et une couronne à gagner contre chacun.\n- **Énigmes, 2 contre 2, Hasard** : une position et une main fixées à résoudre, des duels à plusieurs couloirs, des parties libres sous les règles de ton choix.\n\nLe **Grimoire** montre les 218 cartes et leurs animations, un **tutoriel** guidé t'apprend les bases, et les **replays** gardent tes meilleures parties.",
-  "controls": "- Clic sur une carte : la jouer. Si aucune carte n'est jouable, ton tour passe tout seul.\n- Flèches : choisir une carte. Entrée ou 1 à 8 : jouer. C : conseil de la Hulotte.\n- Échap : pause (vitesse, volumes, journal du duel). M : son. N : musique. F11 : plein écran.\n- Manette : croix ou stick pour choisir, A pour jouer et valider, Y pour un conseil, B ou Start pour revenir ou mettre en pause.\n- Écran tactile : touche une carte pour la jouer, appui long pour voir son aperçu. Le bouton Retour met en pause.",
+  "summary": "Chaque manche, tu joues une carte de ta main : un clic ou un toucher suffit. Si aucune n'est jouable, tu passes ton tour. Tes cartes coûtent de la pierre, du mana ou de l'acier ; elles élèvent ta tour et ton rempart, font monter tes productions ou frappent le camp d'en face. Tu gagnes en portant ta tour à **60**, ou en faisant tomber celle de ton adversaire.\n\nÀ la fin de ta manche, ta main repart au paquet, sauf la **carte gardée** : une seule, que ton adversaire voit, comme tu vois la sienne. Et près de la lune flotte la **carte du ciel**, à qui la prend le premier.\n\nLa **lune** change toutes les deux manches et modifie les règles : attaques renforcées, remparts plus solides, tour qui monte plus vite. La suivante est annoncée, à toi d'en profiter. Les **bâtiments** agissent à chaque manche, les **raids** s'installent chez l'ennemi, et un **triangle des avantages** récompense la bonne couleur au bon moment.\n\n- **Tournoi** : cinq adversaires, de Pip le Grillon, très facile, au Roi sans Lune, chacun avec son style et ses répliques.\n- **Campagne** : trois actes dans les Marches de Lune, avec un paquet de 50 à 60 cartes. Tes choix changent les combats suivants, trois factions s'en souviennent, et tu bâtis ton Logis, engages des compagnons, affrontes les champions des villes et cherches huit cartes dorées.\n- **Défi du jour, Tournoi héroïque** : chaque jour un duel tiré au sort, le même pour tous ; et, une fois le tournoi remporté, des adversaires plus coriaces et une couronne à gagner contre chacun.\n- **Énigmes, Ascension, 2 contre 2, Hasard** : soixante positions à résoudre avec une main fixée, à l'observatoire de la campagne, une montée de sept duels où chaque victoire laisse un bienfait, des duels à plusieurs couloirs, des parties libres sous les règles de ton choix.\n\nTon **Classeur** se remplit des cartes gagnées en campagne, en tournoi et dans les boosters, sur 279 en tout, un **tutoriel** guidé t'apprend les bases, et les **replays** gardent tes meilleures parties.",
+  "controls": "- Clic sur une carte : la jouer. Si aucune carte n'est jouable, ton tour passe tout seul.\n- Clic droit sur une carte : la garder pour la manche suivante, ou la relâcher.\n- Flèches : choisir une carte. Entrée ou 1 à 8 : jouer, 9 : la carte du ciel. Haut : garder, Bas : relâcher. C : conseil de la Hulotte. I : inspecter le terrain.\n- Échap : pause (vitesse, volumes, journal du duel). M : son. N : musique. F11 : plein écran.\n- Manette : croix ou stick pour choisir, A pour jouer et valider, croix vers le haut pour garder, X pour le terrain, Y pour un conseil, B ou Start pour revenir ou mettre en pause.\n- Écran tactile : touche une carte pour la jouer, appui long pour voir son aperçu et le bouton Garder. Le bouton Retour met en pause.",
   "genres": [
     "Cartes",
     "Stratégie"
@@ -22,6 +22,30 @@
     ]
   },
   "versions": [
+    {
+      "version": "1.007",
+      "date": "2026-12-29",
+      "notes": "Garde une carte d'une manche à l'autre, et prends la carte du ciel avant ton adversaire. Douze cartes, six quêtes et des énigmes en plus ; écran titre, lieux, duels et sons refaits. Tu repars d'une partie neuve : tes anciennes sauvegardes sont mises de côté, pas effacées.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "fortelune/1.007/fortelune-v1.007-windows-x64.exe",
+          "size": 213014976,
+          "sha256": "d7db9486e932e364d538492270f5de45479a59f9f8d0823c07aafccc7632c94a"
+        },
+        "android": {
+          "file": "fortelune/1.007/fortelune-v1.007-android.apk",
+          "size": 149764054,
+          "sha256": "3a5cb32e3cd162918f7659acb644df9ab53b2a375396a3f19696325e76eacc42"
+        },
+        "macos": {
+          "file": "fortelune/1.007/fortelune-v1.007-macos.zip",
+          "size": 156321731,
+          "sha256": "be4d23dcf034b9612ca3e97ebad6c77c463b81233f07b2d0e131b8ea396f8106"
+        }
+      }
+    },
     {
       "version": "1.006",
       "date": "2026-12-09",
@@ -75,7 +99,7 @@
       "date": "2026-11-28",
       "notes": "Plus sûr au doigt et sauvegardes plus solides (un classeur abîmé ne se vide plus, une victoire ne se perd plus à la fermeture). Hauts faits qui restent acquis, rencontres qui ne reviennent plus en boucle, règles de combat aux textes justes. Musique de ville qui reprend où elle en était, aperçu des cartes qui rasent.",
       "milestone": false,
-      "available": true,
+      "available": false,
       "files": {
         "windows": {
           "file": "fortelune/1.004/fortelune-v1.004-windows-x64.exe",
