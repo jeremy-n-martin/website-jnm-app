@@ -1,0 +1,51 @@
+{
+  "title": "Le Boss, c'est moi",
+  "source": "boss",
+  "tagline": "Tu es le boss : les mêmes héros reviennent chaque nuit, et le coup qui les a achevés ne les surprendra plus.",
+  "summary": "Chaque nuit, une bande de petits héros têtus entre dans ta salle. Tu les écrases, ils prennent des notes, et ils reviennent. Tiens **douze nuits**, tour par tour.\n\nÀ chaque tour, tu choisis un coup et la case où il tombe, puis les héros avancent et frappent. Le coup qui **achève** un héros est écrit dans leur carnet au matin : la nuit suivante, ils l'esquivent. Blesser ne leur apprend rien. À toi de garder tes meilleurs coups pour blesser, d'achever avec les plus vieux, et de coincer ceux qui n'ont plus de place pour sauter.\n\nAu matin, tu prends un nouveau coup parmi trois, ou tu en **fusionnes** deux : la forme de l'un, l'élément de l'autre. Il y a 88 coups, du feu au poison, de la croix au damier, et tu en gardes six au plus.\n\nPendant une nuit, rien n'est tiré au sort. À la souris, au clavier ou à la manette, vise une case et tu vois ce qui va se passer avant de valider.\n\n- **Six boss**, chacun avec son trait : l'hydre se soigne quand elle achève plusieurs héros d'un coup, la foudre de l'orage saute jusqu'à deux cases plus loin. Deux sont ouverts au départ, les autres se débloquent au fil des nuits.\n- **Trois difficultés**, et des nuits en plus si tu tiens les douze.\n- **Défi du jour** : chaque jour, le même boss et la même partie pour tout le monde.\n- **Album** des coups que tu as découverts.",
+  "controls": "- Souris : clic sur un coup, puis sur une case. Survoler une case montre le résultat. Clic droit : annuler, ou pause.\n- Doigt : touche un coup, puis une case. Le coup part aussitôt.\n- Clavier : 1 à 6 pour choisir un coup, flèches pour viser, Entrée pour valider, Échap pour annuler ou mettre en pause, F11 pour le plein écran.\n- Manette : croix ou stick pour viser, A pour valider, B ou Start pour annuler ou mettre en pause.",
+  "genres": [
+    "Stratégie",
+    "Réflexion"
+  ],
+  "players": "Solo",
+  "language": "Français et anglais",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": null,
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.100",
+      "date": "2026-12-29",
+      "notes": "Première version : tiens douze nuits contre des héros qui retiennent le coup qui les a achevés. Six boss, 88 coups, fusion, défi du jour. En français et en anglais.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "le-boss-c-est-moi/0.100/le-boss-c-est-moi-v0.100-windows-x64.exe",
+          "size": 116834440,
+          "sha256": "9ffa2113e35a2342d7452143982e6525f84363ae4ce123aad2f7411f974583b3"
+        },
+        "android": {
+          "file": "le-boss-c-est-moi/0.100/le-boss-c-est-moi-v0.100-android.apk",
+          "size": 33875805,
+          "sha256": "24f84425d014a34333c842d60b9442011bc9cc96c7570f4688d2dd2cae430b6d"
+        },
+        "macos": {
+          "file": "le-boss-c-est-moi/0.100/le-boss-c-est-moi-v0.100-macos.zip",
+          "size": 67623129,
+          "sha256": "4f5a213e991ecc706f776bf8dae0d278fcab0bfbcd6628595a6d3df3a8049f10"
+        }
+      }
+    }
+  ],
+  "androidCert": "fd44c552cd030c6f03c4266a7297ae33d9f6b3b4958677c253d289fbce2d2beb"
+}
