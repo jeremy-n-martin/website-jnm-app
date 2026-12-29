@@ -14,7 +14,7 @@
   "pixelArt": true,
   "media": {
     "cover": "media/shot-01.webp",
-    "icon": null,
+    "icon": "media/icon.png",
     "screenshots": [
       "media/shot-01.webp",
       "media/shot-02.webp",
@@ -22,6 +22,30 @@
     ]
   },
   "versions": [
+    {
+      "version": "0.101",
+      "date": "2026-12-29",
+      "notes": "Plus de 230 musiques t'accompagnent : chaque boss a les siennes, et elles se tendent au fil des nuits.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "le-boss-c-est-moi/0.101/le-boss-c-est-moi-v0.101-windows-x64.exe",
+          "size": 218183600,
+          "sha256": "c740319ff2fe385f8a20fe6192341cd15b4a86394af1e3b7663095f63c010638"
+        },
+        "android": {
+          "file": "le-boss-c-est-moi/0.101/le-boss-c-est-moi-v0.101-android.apk",
+          "size": 127399104,
+          "sha256": "6a29fa89aa253c8cb7a6ef304cb903429228713a6c363a293613cc987c60ffd5"
+        },
+        "macos": {
+          "file": "le-boss-c-est-moi/0.101/le-boss-c-est-moi-v0.101-macos.zip",
+          "size": 160974006,
+          "sha256": "37e62fde61ae141241c84a8069b6730c75374d97f415d326327865285fb398c8"
+        }
+      }
+    },
     {
       "version": "0.100",
       "date": "2026-12-29",
