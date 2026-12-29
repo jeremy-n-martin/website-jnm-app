@@ -1,0 +1,51 @@
+{
+  "title": "Sorcières des marais",
+  "source": "sorciere",
+  "tagline": "Remplis ton chaudron avant ta rivale, ou fais tomber sa maison sur pilotis, une carte à la fois.",
+  "summary": "Deux sorcières se font face dans la mangrove, chacune sur sa maison à pattes. Ta maison est ta vie, ton chaudron ta victoire : à **60**, ton sort est prêt. Tu peux aussi gagner en faisant tomber la maison d'en face à 0. Tes pilotis portent 90 points en tout : plus ton chaudron se remplit, moins ta maison peut monter.\n\nÀ chaque tour, tu reçois huit cartes et tu en lances une. **Maison bat attaque, attaque bat chaudron, chaudron bat maison** : si ta carte bat la dernière posée, son effet grandit et tu rejoues. Tu peux alors battre ta propre carte, et continuer tant qu'il te reste du feu et les bonnes cartes.\n\nChaque carte verse aussi un ingrédient dans ton mélange. Au troisième, il bout : os, crapaud, champignon et braise ont chacun leur effet, et trois pareils comptent double. Tu peux épingler une carte pour la garder au tour suivant, mais ta rivale la voit.\n\n- **Traversée** : cinq rivales, d'Yselle à Hécate, puis l'Œil du marais. Entre deux duels, tu choisis un talisman, une carte et ton chemin. Sept Lunes durcissent le voyage.\n- **Énigmes** : 51 positions préparées, où il faut abattre, remplir ou parer, et d'autres tirées au hasard.\n- **Défi du jour**, duels libres et **deux joueurs** sur le même écran.\n- **Collection** : 56 cartes, des boosters gagnés en jouant et un atelier pour composer ton paquet.\n\nUn tutoriel t'apprend tout, pas à pas. En duel, la fiche d'une carte donne son résultat exact, et une plaque annonce ce que le prochain tour adverse peut te coûter. Le marais surprend parfois (éclairs, cris, grande face dans le ciel) : l'option « Écran calme » retire les secousses, les éclairs et la grande face.",
+  "controls": "- Clic sur une carte : la lancer (elle coûte du feu).\n- Clic droit, ou Maj + clic : la jeter au chaudron. C'est gratuit, seul son ingrédient compte.\n- Clic sur le coin en haut à gauche d'une carte, ou touche E : l'épingler pour la garder.\n- Survol d'une carte, d'une jauge ou d'une icône : son explication.\n- H : les règles, G : le grimoire, J : le journal du duel, M : couper le son, F11 : plein écran, Échap : retour.\n- Tout se joue aussi au clavier (flèches, Entrée, Suppr pour jeter) et à la manette (A pour lancer, X pour jeter, B pour revenir).\n- Au doigt (téléphone) : touche une carte pour la lancer. Garde le doigt dessus jusqu'à ce qu'elle se remplisse pour la jeter ; glisse pour annuler et lire les fiches. Touche son coin en haut à gauche pour l'épingler. Le bouton Retour revient en arrière.",
+  "genres": [
+    "Cartes",
+    "Stratégie"
+  ],
+  "players": "Solo ou à deux",
+  "language": "Français",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.001",
+      "date": "2026-12-29",
+      "notes": "Première version : traversée de cinq rivales, 51 énigmes, défi du jour, duel à deux et 56 cartes à collectionner.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "sorcieres-des-marais/0.001/sorcieres-des-marais-v0.001-windows-x64.exe",
+          "size": 123844152,
+          "sha256": "d1d1c4f33dfe7caa55691aa11058b2c4ec11d1c5ca744286486fcca08db2cedf"
+        },
+        "android": {
+          "file": "sorcieres-des-marais/0.001/sorcieres-des-marais-v0.001-android.apk",
+          "size": 40668987,
+          "sha256": "4721fed27069b79e01aef55a165cb37e54aefb1374d08ec1a59848add06cf544"
+        },
+        "macos": {
+          "file": "sorcieres-des-marais/0.001/sorcieres-des-marais-v0.001-macos.zip",
+          "size": 74381143,
+          "sha256": "f6970a3451c76bfd0ea8964911d78ecaf823582e1cdab7485d954ec00ebde658"
+        }
+      }
+    }
+  ],
+  "androidCert": "bb438da87553a7eb205e28f0df878dc332067be7af19fbae67b9cc49b3fe00d3"
+}
