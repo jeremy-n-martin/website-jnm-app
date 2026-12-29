@@ -1,0 +1,51 @@
+{
+  "title": "Mèche",
+  "source": "meche",
+  "tagline": "Tu es la flamme d'une bougie : rallume les braseros d'une abbaye noyée de brume et piège les Ombres dans la lumière.",
+  "summary": "Une nuit sans lune, une bougie se rallume toute seule dans une abbaye noyée de brume. Elle s'appelle Mèche, et là-haut, la grande lanterne du clocher s'est éteinte. À toi de la guider, salle après salle.\n\nTu avances d'une case par tour. Cogne-toi contre un brasero pour l'allumer : il éclaire les cases autour de lui. Quand tous brûlent, la lanterne s'ouvre et tu peux sortir. Mais après chacun de tes pas, **les Ombres avancent d'une case vers toi**. Elles n'entrent jamais dans la lumière, et celles qui s'y trouvent quand un brasero s'allume se dissolvent. Rien n'est tiré au hasard : tu peux prévoir chacun de leurs pas.\n\nChaque chapitre ajoute un élément : des pierres à pousser, de l'eau à combler, du sel que les Ombres ne franchissent pas, des lumignons dont la lumière te suit quand tu les pousses. Si une Ombre te souffle, annule le coup et reprends : tu peux revenir en arrière autant que tu veux, et demander un indice.\n\n- **61 salles** : 52 en sept chapitres, puis neuf épreuves sur les toits. Finis une salle dans le nombre minimal de tours pour gagner son étoile de maître.\n- **Salle du jour** : la même pour tout le monde, douce le lundi, corsée le dimanche.\n- **Atelier** : dessine tes salles, le jeu vérifie qu'elles ont une solution, et un code te permet de les partager.\n- **Confort** : police très lisible, contraste élevé, animations réduites.",
+  "controls": "- Clavier : flèches, ZQSD ou WASD pour bouger, Espace pour attendre un tour, Retour arrière pour annuler, R pour recommencer, H pour un indice, Échap pour la pause, F11 pour le plein écran.\n- Maj + une direction : voir où iraient Mèche et les Ombres avant de jouer.\n- Souris ou doigt : clique ou touche une case pour y aller. Au doigt, un appui long montre l'aperçu du coup.\n- Manette : croix ou stick pour bouger, A pour attendre, B pour annuler, X pour un indice, Y pour recommencer, Start pour la pause.",
+  "genres": [
+    "Puzzle",
+    "Réflexion"
+  ],
+  "players": "Solo",
+  "language": "Français, anglais, espagnol, allemand et italien",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.32.10",
+      "date": "2026-12-29",
+      "notes": "Première version : guide Mèche dans 61 salles, retrouve chaque jour une nouvelle salle et dessine les tiennes dans l'atelier.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "meche/0.32.10/meche-v0.32.10-windows-x64.exe",
+          "size": 123243728,
+          "sha256": "34fbfdc00272f48663c58d2f5f0613da3cfbce256927e9fcca858cf062ba110c"
+        },
+        "android": {
+          "file": "meche/0.32.10/meche-v0.32.10-android.apk",
+          "size": 65564022,
+          "sha256": "0eb6a411d3cce4f608afb1d14c48389d87947843986a48aa54595cd50a55cf79"
+        },
+        "macos": {
+          "file": "meche/0.32.10/meche-v0.32.10-macos.zip",
+          "size": 73719740,
+          "sha256": "dd03eb95dc25d09f706618629f0937f5b1503e82034fdc66e0293f109ae36d10"
+        }
+      }
+    }
+  ],
+  "androidCert": "a2fcac017ead7132e89a02b1f4ef052fee26e60ea496a94b32144e2d8554ba12"
+}
