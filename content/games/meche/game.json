@@ -23,6 +23,30 @@
   },
   "versions": [
     {
+      "version": "0.32.11",
+      "date": "2026-12-29",
+      "notes": "Plus de 200 nouvelles musiques calmes : chaque chapitre, la Salle du jour et l'atelier ont les leurs, et tu ne réentends pas un morceau avant d'avoir fait le tour.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "meche/0.32.11/meche-v0.32.11-windows-x64.exe",
+          "size": 239598400,
+          "sha256": "ac9a68d3f703cf6e2c7edc14277ff7c2603c9f38b8dd47b20fc218edc541caec"
+        },
+        "android": {
+          "file": "meche/0.32.11/meche-v0.32.11-android.apk",
+          "size": 171949114,
+          "sha256": "ecc68a8d2fdb267301e18180352755c23786be1ce7e3dede842dbd872f952c14"
+        },
+        "macos": {
+          "file": "meche/0.32.11/meche-v0.32.11-macos.zip",
+          "size": 179884320,
+          "sha256": "017587677adec7e4bb9816cd2785f9b5de274fd411f85f540f5628f03d668edf"
+        }
+      }
+    },
+    {
       "version": "0.32.10",
       "date": "2026-12-29",
       "notes": "Première version : guide Mèche dans 61 salles, retrouve chaque jour une nouvelle salle et dessine les tiennes dans l'atelier.",
