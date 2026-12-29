@@ -23,6 +23,30 @@
   },
   "versions": [
     {
+      "version": "2.0.40",
+      "date": "2026-12-29",
+      "notes": "209 musiques : chaque ciel et chaque seigneur du Concile a les siennes, et tu règles le volume de la musique et des sons.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "necropoles/2.0.40/necropoles-v2.0.40-windows-x64.exe",
+          "size": 211968296,
+          "sha256": "bd44e342043d74eecb3126f03c0169ec6cd2904d0f23ad732f858e9d9f87ac40"
+        },
+        "android": {
+          "file": "necropoles/2.0.40/necropoles-v2.0.40-android.apk",
+          "size": 120674404,
+          "sha256": "23f5c5f3d55e64ab78fcf9e679824a5342de5fdc648fef3fdf7cadf67e7e95af"
+        },
+        "macos": {
+          "file": "necropoles/2.0.40/necropoles-v2.0.40-macos.zip",
+          "size": 154548245,
+          "sha256": "7295be98219bea757197fd8c532d5ccd063cb4a017ee8fcbef01f6422a3b5afa"
+        }
+      }
+    },
+    {
       "version": "2.0.39",
       "date": "2026-12-29",
       "notes": "Première version en ligne. Prépare ton grimoire de sept sorts, relève tes morts et deviens liche. Apprentissage, duels contre l'IA ou à deux, et six seigneurs à vaincre au Concile des morts.",
