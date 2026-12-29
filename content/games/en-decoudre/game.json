@@ -1,0 +1,45 @@
+{
+  "title": "En découdre",
+  "source": "decoudre",
+  "tagline": "Tu es brodée dans la tapisserie d'un roi menteur : pique, enfile, tire, et ses soldats se découdent.",
+  "summary": "Le roi a fait broder sa gloire, et tout ce qui est écrit sur la toile devient vrai. Tu joues Aude, la brodeuse, cousue dans l'ouvrage avec son aiguille pour tout découdre.\n\n**On pique, puis on tire.** Chaque élan enfile les ennemis traversés sur ton fil. Quand tu tires, chacun perd autant de points que la couture en compte : trois soldats enfilés perdent trois points *chacun*. Mais ton fil est aussi ta vie : un coup reçu coupe la couture, et moins tu as de fil, moins tu piques loin.\n\nEn haut de l'écran, la légende ment, et son mot rouge fait loi : tant que **PLUIE** est écrit, il pleut des flèches. Un mot se pique et se découd comme un soldat.\n\n- **La tenture du roi** : douze scènes, trois chefs, vingt-quatre motifs à coudre sur toi, deux fins.\n- **Sans fin** et **toile du jour**, la même pour tout le monde, chaque jour.\n- **Mes tapisseries** : chaque partie devient une tenture que tu relis et que tu enregistres en image.",
+  "controls": "- Souris et clavier : ZQSD (WASD) ou flèches pour marcher, clic gauche ou Espace pour piquer, clic droit ou E pour tirer, Échap pour la pause.\n- Manette : stick gauche pour marcher et viser, A pour piquer, X ou B pour tirer, Start pour la pause.",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "Solo",
+  "language": "Français, anglais",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.001",
+      "date": "2026-12-29",
+      "notes": "Première version en ligne : douze scènes, trois chefs, vingt-quatre motifs à coudre sur toi, le mode sans fin et la toile du jour.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "en-decoudre/0.001/en-decoudre-v0.001-windows-x64.exe",
+          "size": 121872168,
+          "sha256": "902478a0cd73f340a25b156109a7a62c45ed6ffe0c42948f853f032a1ab3552d"
+        },
+        "macos": {
+          "file": "en-decoudre/0.001/en-decoudre-v0.001-macos.zip",
+          "size": 72821179,
+          "sha256": "46e0b69ed845473f430fe2b97ec9a2d61f9db59441798a437ce73d7744734412"
+        }
+      }
+    }
+  ]
+}
