@@ -1,0 +1,51 @@
+{
+  "title": "AETERNA",
+  "source": "evermore",
+  "tagline": "Une horloge sonne treize coups, et te voilà endormi avec ton chien dans quatre rêves dont personne ne se réveille.",
+  "summary": "Saint-Orme, 1958. Alex et son chien Biscuit entrent dans le vieux manoir de l'horloger Halvorsen, disparu depuis trente ans. Un tour de clé, treize coups, et ils tombent dans Aeterna, un pays où l'on dort. Son gardien, **Vesper, le Veilleur**, refuse que quiconque se réveille.\n\nTu traverses quatre rêves : les volcans et les raptors de **Brontide**, les marchés et les pyramides d'**Ambresol**, les brumes de **Sombreroy**, la station spatiale **Zénith-9**. Dans chacun, un ami de l'horloger attend qu'on le sorte de là, et tu fais un choix que l'épilogue n'oublie pas.\n\n- **À deux** : tu frappes, ton chien mord, et tu peux prendre sa place à tout moment. Il change de forme à chaque rêve : renard, chacal, molosse, chien de néon.\n- **Le bon moment** : ta jauge se remplit entre deux coups. Frappe à 100 %, ou maintiens la touche pour charger.\n- **Infusions** : ton chien flaire les plantes cachées, tu les mélanges. Réglisse et rosée te soignent, poivre gris et rosée rongent les carapaces. Il y a seize recettes à apprendre.\n- **À explorer** : une soixantaine de lieux, plus de quarante quêtes, des boss, des énigmes à blocs et à leviers, un marché où l'on troque.\n- **Sauvegarde** : trois emplacements, des statues, et une sauvegarde automatique. Deux difficultés, et une nouvelle partie + après la fin.",
+  "controls": "- Clavier : ZQSD ou flèches pour bouger, Maj pour courir. Espace ou J : attaquer (maintiens pour charger). E : parler, ouvrir. K : infusion rapide. F : ton chien flaire. Tab : diriger le chien. Échap ou I : menu. F11 : plein écran.\n- Manette : stick ou croix pour bouger, RB pour courir, A attaquer et parler, X infusion, Y flairer, LB chien, Start menu.\n- Doigt : joystick à gauche, boutons à droite.\n- Les touches se changent dans les options.",
+  "genres": [
+    "Aventure",
+    "Action"
+  ],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.004",
+      "date": "2026-12-29",
+      "notes": "Première version en ligne : quatre rêves à traverser avec ton chien, et 232 musiques. Chaque région, chaque boss et chaque course a les siennes.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "aeterna/0.004/aeterna-v0.004-windows-x64.exe",
+          "size": 235731768,
+          "sha256": "77d901591a6829c7a79d841f6a0816815069a0d10e65be7d1511ad3a97e08892"
+        },
+        "android": {
+          "file": "aeterna/0.004/aeterna-v0.004-android.apk",
+          "size": 144063590,
+          "sha256": "7c1c7be90f5e1653c56fc4856178f5668f3dfb21921e183da3e46364597325f8"
+        },
+        "macos": {
+          "file": "aeterna/0.004/aeterna-v0.004-macos.zip",
+          "size": 177138281,
+          "sha256": "b7c5c8aa5c7d16a84a56f93217b95fd0388765b593eb27c12be2160749e04bfe"
+        }
+      }
+    }
+  ],
+  "androidCert": "93ffde323df314b87b0e0baac4068be845a3d45a70e1b923e5da10a69d9763f6"
+}
