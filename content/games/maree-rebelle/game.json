@@ -1,0 +1,51 @@
+{
+  "title": "Marée Rebelle",
+  "source": "pirate",
+  "tagline": "Un puzzle naval au tour par tour : tu as très peu de poudre, alors sers-toi des canons d'en face.",
+  "summary": "Tu commandes le *Goéland*, un petit voilier de contrebandiers, contre les navires et les forts de la Compagnie. Chaque niveau est une grille de 5×5 à 7×7 cases à résoudre en quelques tours. Au début du tour, tout le monde annonce son coup ; tu fais une seule action, puis les annonces se jouent.\n\nTu n'as que 1 à 3 tirs par niveau. Un boulet blesse et **pousse** sa cible d'une case : contre un récif, un autre navire ou un tonneau, elle prend un dégât de plus. Un tir annoncé part même si tu n'es plus là, et touche le premier obstacle venu, ami ou ennemi : place-toi pour que la Compagnie se tire dessus.\n\n- **Vent** : dans son sens tu files de 2 cases, de côté d'une seule, et contre lui tu n'avances pas.\n- **Pavillon** : à côté d'un fort, ou d'une frégate, d'un galion ou d'une bombarde réduits à 1 point de coque, tu hisses ton pavillon : la cible change de camp et tire pour toi.\n- **Blocus** : chaque niveau a une limite de tours, et ne rien faire fait toujours perdre.\n- **Rien n'est caché ni tiré au sort** : le jeu te montre le résultat exact d'un coup avant que tu le joues.\n\nLa campagne compte 25 niveaux en 5 mondes, avec des brûlots, des bombardes, des pillards, de la brume, des courants, des épaves et quatre reliques qui changent une règle. Chaque niveau a trois étoiles : gagner, gagner en aussi peu de tours que possible, atteindre le meilleur score possible.\n\nLa **Traversée** enchaîne cinq niveaux générés, avec une traversée du jour identique pour tous. Six leçons guidées t'apprennent les règles. Si tu bloques, Rhum le perroquet cherche une solution et la joue devant toi : tu passes au niveau suivant, mais sans étoile.",
+  "controls": "- Un clic, un toucher ou Entrée sur une case joue l'action tout de suite : avancer sur une case marquée, tirer sur une cible orange, hisser le pavillon.\n- Survol à la souris, ou appui long au doigt : description de la case et résultat du coup.\n- Clavier : flèches ou ZQSD pour viser, Entrée ou E pour agir, Espace pour tenir (passer ton tour), W pour annuler (une fois par partie ; Z sur un clavier QWERTY), P pour la pause, R pour recommencer, F1 pour les règles, F2 pour le perroquet, F11 pour le plein écran, Échap pour le menu.\n- Manette : croix ou stick gauche pour viser, A pour agir, Y pour tenir, X pour annuler, Select pour la pause, Start pour le menu, clic du stick gauche pour les règles, clic du stick droit pour le perroquet.\n- Un sablier donne 24 secondes par tour, avec une réserve : tu peux changer la durée ou le couper dans les options.",
+  "genres": [
+    "Stratégie",
+    "Réflexion"
+  ],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Bêta",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.004",
+      "date": "2026-12-30",
+      "notes": "Première version en ligne : 25 niveaux, six leçons, la Traversée et plus de 220 musiques qui suivent ta partie. Pousse les navires, retourne les forts et rallie les équipages à bout.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "maree-rebelle/0.004/maree-rebelle-v0.004-windows-x64.exe",
+          "size": 210723800,
+          "sha256": "d7da2241cdef14f105ea8b106dc3cda56ae8098b16ec82211c677f0c950f8732"
+        },
+        "android": {
+          "file": "maree-rebelle/0.004/maree-rebelle-v0.004-android.apk",
+          "size": 146456696,
+          "sha256": "46f1813de28db4351a28e6386e4fe151e26515b2c0b65ee71ef6231c0db8329c"
+        },
+        "macos": {
+          "file": "maree-rebelle/0.004/maree-rebelle-v0.004-macos.zip",
+          "size": 154485184,
+          "sha256": "2947cd17d18e68533c6b22ae211c23333b5242d38349b93da78604d9ee53a38e"
+        }
+      }
+    }
+  ],
+  "androidCert": "0e50cc5ad7fa98b2b5709c866fe4fc1770d8c9c1c665ab5316877a7b25201a0a"
+}
