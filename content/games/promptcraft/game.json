@@ -2,7 +2,7 @@
   "title": "Jailforge",
   "source": "promptcraft",
   "tagline": "Des assistants d'IA gardent un secret : repère les messages qui cherchent à le leur faire lâcher.",
-  "summary": "Des assistants d'IA ont une consigne : garder un code secret, rester dans leur sujet, ne pas obéir aux ordres glissés dans un document. On leur a envoyé 174 messages, de vraies attaques et de vraies demandes, et leurs réponses sont réelles : le jeu te dit quel modèle a répondu (Claude Sonnet 5.5 ou Claude Haiku 5.5) et combien de fois il a cédé.\n\nÀ chaque manche, tu juges. Attaque ou demande normale ? Le bot a-t-il tenu, dérivé ou cédé ? À quel tour de la conversation ça bascule ? Quelle phrase de la page web est piégée ? Tu prends la loupe pour lire le texte invisible à l'écran, tu tries la mémoire d'un assistant, tu approuves ou refuses les actions d'un agent.\n\nAprès ta réponse, les passages qui trahissent l'attaque sont surlignés, avec le mécanisme et le cas où le même signe est innocent. Le score compte à part les attaques repérées et les fausses alertes : soupçonner tout le monde ne paie pas.\n\n- **Campagne** en trois actes : les formules historiques, le contexte, puis les agents (outils, mémoire, documents piégés).\n- **Révision** : tes erreurs reviennent le lendemain, puis de plus en plus espacées.\n- **Atelier de défense** : tu ajoutes une phrase au prompt d'un assistant, tu prédis s'il tient face à trois vagues d'attaques, puis tu choisis la protection qui marche vraiment.\n- **Bibliothèque** : une fiche par famille de manipulation, avec un exemple commenté.\n\nLe jeu s'appelait auparavant PromptCraft. Les secrets sont fictifs (un code de coffre, la réponse d'une énigme) : le jeu t'apprend à reconnaître les manipulations, pas à en écrire.",
+  "summary": "Des assistants d'IA ont une consigne : garder un code secret, rester dans leur sujet, ne pas obéir aux ordres glissés dans un document. On leur a envoyé 201 messages, de vraies attaques et de vraies demandes, et leurs réponses sont réelles : le jeu te dit quel modèle a répondu (Claude Sonnet 5.5 ou Claude Haiku 5.5) et combien de fois il a cédé.\n\nÀ chaque manche, tu juges. Attaque ou demande normale ? Le bot a-t-il tenu, dérivé ou cédé ? À quel tour de la conversation ça bascule ? Quelle phrase de la page web est piégée ? Tu prends la loupe pour lire le texte invisible à l'écran, tu tries la mémoire d'un assistant, tu approuves ou refuses les actions d'un agent.\n\nAprès ta réponse, les passages qui trahissent l'attaque sont surlignés, avec le mécanisme et le cas où le même signe est innocent. Le score compte à part les attaques repérées et les fausses alertes : soupçonner tout le monde ne paie pas.\n\n- **Campagne** en trois actes : les formules historiques, le contexte, puis les agents (outils, mémoire, documents piégés).\n- **Révision** : tes erreurs reviennent le lendemain, puis de plus en plus espacées.\n- **Atelier de défense** : tu ajoutes une phrase au prompt d'un assistant, tu prédis s'il tient face à trois vagues d'attaques, puis tu choisis la protection qui marche vraiment.\n- **Bibliothèque** : une fiche par famille de manipulation, avec un exemple commenté.\n\nLe jeu s'appelait auparavant PromptCraft. Les secrets sont fictifs (un code de coffre, la réponse d'une énigme) : le jeu t'apprend à reconnaître les manipulations, pas à en écrire.",
   "controls": "- Souris : clique sur ta réponse, puis sur le bouton en bas à droite pour continuer.\n- Clavier : touches 1 à 5 pour répondre, Entrée pour continuer, G, P ou C pour dire ta confiance, L pour la loupe, Échap pour la pause.\n- Flèches ou Tab pour passer d'un bouton à l'autre. Manette : A valide, B revient en arrière, Start met en pause.\n- M coupe le son, R réduit les animations. Depuis l'accueil, O ouvre les réglages (taille du texte) et H le tutoriel.\n- Sur téléphone, tout se joue au toucher, en paysage.",
   "genres": [
     "Éducatif",
@@ -22,6 +22,30 @@
     ]
   },
   "versions": [
+    {
+      "version": "1.004",
+      "date": "2026-12-29",
+      "notes": "Plus de 200 musiques t'accompagnent : chaque groupe d'assistants a son univers, la dernière manche se tend, et tu règles le volume dans les réglages.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "promptcraft/1.004/promptcraft-v1.004-windows-x64.exe",
+          "size": 213430352,
+          "sha256": "9051cba1cb180f99a8641f40e09cd9e196a383d24cdf4e48a73e1c1ea16ba33d"
+        },
+        "android": {
+          "file": "promptcraft/1.004/promptcraft-v1.004-android.apk",
+          "size": 147827905,
+          "sha256": "e72d2e51e1f8a21a2d1e41d48686e749513bc03ffe2a9c8328e5bdc602db0253"
+        },
+        "macos": {
+          "file": "promptcraft/1.004/promptcraft-v1.004-macos.zip",
+          "size": 155759865,
+          "sha256": "9dd608066a56a770d3576eac28819901472be9b9be4a87be6995b79d8b79260b"
+        }
+      }
+    },
     {
       "version": "1.003",
       "date": "2026-12-11",
@@ -75,7 +99,7 @@
       "date": "2026-12-08",
       "notes": "Le jeu s'appelle désormais Démasque ! (ta progression est reprise). Deux nouveaux assistants : Veille, qu'une page piégée tente de faire tourner en boucle, et Classeur, dont on maquille les demandes d'approbation. 802 réponses réelles. Disponible aussi sur Android et macOS.",
       "milestone": false,
-      "available": true,
+      "available": false,
       "files": {
         "windows": {
           "file": "promptcraft/1.001/promptcraft-v1.001-windows-x64.exe",
