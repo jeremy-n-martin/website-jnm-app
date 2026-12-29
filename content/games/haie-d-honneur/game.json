@@ -1,0 +1,54 @@
+{
+  "title": "Haie d'honneur",
+  "source": "fleur",
+  "tagline": "Un duel de cartes entre deux jardiniers, chacun derrière sa haie : fais fleurir ton arbre avant que le rival n'abatte le tien.",
+  "summary": "Dans **Haie d'honneur**, deux jardiniers s'affrontent de part et d'autre d'un ruisseau, chacun derrière sa haie. Tu gagnes si ton arbre atteint 50, ou si celui du rival tombe à zéro. La haie prend les coups avant l'arbre, la sève paie les cartes.\n\nÀ chaque tour, tu reçois huit cartes neuves et tu en joues une, ou tu la mets au compost pour récolter de la sève. Trois familles se répondent : Arbre bat Plante, Plante bat Attaque, Attaque bat Arbre. Le rival annonce la famille qu'il prépare, mais il bluffe parfois.\n\nLa météo change tous les quatre tours et modifie les cartes. Une jauge se remplit pour déclencher ton pouvoir : battre un rival débloque le sien.\n\n- **Course** : six duels avec un paquet qui grandit, des reliques, des rencontres et des cartes rares.\n- **Campagne, duel libre et défi** : Mimosa, Sauge et Belladone, chacun avec sa façon de jouer.\n- **Défi du jour** : un duel par jour, à gagner en le moins de tours possible.\n- **À deux** : chacun son tour sur le même écran, cartes cachées.\n\nUn tutoriel guidé en quinze étapes explique les règles.\n\nLe jeu s'appelait auparavant **Jardins de Titans**. Tes parties enregistrées sont conservées.",
+  "controls": "- Souris : clic pour jouer une carte, clic droit pour la mettre au compost, clic sur la jauge pour le pouvoir.\n- Clavier : 1 à 8 pour jouer, Maj + 1 à 8 pour composter, P pour le pouvoir, H pour les règles, Échap pour la pause.\n- Android : touche une carte pour la jouer, garde le doigt dessus pour la composter, bouton retour pour la pause.",
+  "genres": [
+    "Cartes",
+    "Stratégie"
+  ],
+  "players": "Solo ou à deux",
+  "language": "Français",
+  "status": "Version 1.4",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "1.401",
+      "date": "2026-12-29",
+      "notes": "« Jardins de Titans » devient « Haie d'honneur » : nouvel écran titre, nouvelle icône, et une haie d'honneur en fleurs quand tu gagnes. Tes parties sont conservées.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "haie-d-honneur/1.401/haie-d-honneur-v1.401-windows-x64.exe",
+          "size": 208760944,
+          "sha256": "ca52ea105b246b5cb47a7f75dd6cf195b3a8747ce2c0dccb010f21628354018f"
+        },
+        "android": {
+          "file": "haie-d-honneur/1.401/haie-d-honneur-v1.401-android.apk",
+          "size": 118599271,
+          "sha256": "cf099468f510a210bd4322d3167be071de2fc89f73f5eac853f9f05f9e3dd077"
+        },
+        "macos": {
+          "file": "haie-d-honneur/1.401/haie-d-honneur-v1.401-macos.zip",
+          "size": 153218743,
+          "sha256": "7f61dceea2b5b939c33e65a77812d697239b747a330df16c806b00787d9e9de0"
+        }
+      }
+    }
+  ],
+  "anciensSlugs": [
+    "jardins-de-titans"
+  ],
+  "androidCert": "7c8c0ea7d1b06db714a803976af28bc2f34fcd745321708d5af72b4929b1bbc1"
+}
