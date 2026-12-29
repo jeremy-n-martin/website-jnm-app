@@ -2,7 +2,7 @@
   "title": "Parjure",
   "source": "parjure",
   "tagline": "Tu es l'accusé : réfute l'accusation avec la bonne pièce… ou mens, et tiens ton mensonge jusqu'au verdict.",
-  "summary": "Dans **Parjure**, tu es l'accusé. Face à toi, l'accusation est tenue par l'un des onze autres personnages, tiré au sort : à chaque manche, il affirme un fait d'histoire des sciences. Parfois c'est vrai, parfois c'est inventé.\n\nSi c'est faux, trouve dans ton dossier la pièce qui le contredit précisément : le jury te suit. Si c'est vrai, à toi de choisir : l'assumer, ce qui coûte du crédit mais rend de la confiance, ou mentir pour gagner du terrain.\n\nChaque mensonge revient au contre-interrogatoire : le maintenir coûte de plus en plus de confiance, l'avouer coûte du crédit. À la fin, les douze jurés votent.\n\nQuatre procès (la Science, la Mémoire, la Terre, les Machines) et 32 faits réels, chacun avec sa source, affichée après chaque manche. Douze accusés jouables, avec les mêmes règles pour tous.\n\nPour commencer, un entraînement guidé de deux manches. Ensuite : le procès en appel, où l'honnêteté seule ne suffit plus, le procès du jour, le même pour tout le monde avec une règle en plus, et un palmarès de dix objectifs.",
+  "summary": "Dans **Parjure**, tu es l'accusé. Face à toi, l'accusation est tenue par l'un des onze autres personnages, tiré au sort : à chaque manche, il affirme un fait d'histoire des sciences. Parfois c'est vrai, parfois c'est inventé.\n\nSi c'est faux, trouve dans ton dossier la pièce qui le contredit précisément : le jury te suit. Si c'est vrai, à toi de choisir : l'assumer, ce qui coûte du crédit mais rend de la confiance, ou mentir pour gagner du terrain.\n\nChaque mensonge revient au contre-interrogatoire : le maintenir coûte de plus en plus de confiance, l'avouer coûte du crédit. À la fin, les douze jurés votent.\n\nQuatre procès (la Science, la Mémoire, la Terre, les Machines) et 32 faits réels, chacun avec sa source, affichée après chaque manche. Douze accusés jouables, avec les mêmes règles pour tous.\n\nPour commencer, un entraînement guidé de deux manches. Ensuite : le procès en appel, où l'honnêteté seule ne suffit plus, le procès du jour, le même pour tout le monde avec une règle en plus, et un palmarès de onze objectifs. Chaque fait rencontré rejoint tes fiches, avec sa source.",
   "controls": "- Souris ou doigt : choisis une pièce, une défense ou un bouton.\n- Clavier : touches 1 à 4 pour choisir, flèches et Entrée pour naviguer, Échap pour la pause.\n- Android : le bouton retour ouvre la pause.",
   "genres": [
     "Narratif",
@@ -23,6 +23,30 @@
     ]
   },
   "versions": [
+    {
+      "version": "1.001",
+      "date": "2026-12-29",
+      "notes": "Nouvelle musique en quatre parties, statistiques, fiches des faits rencontrés et onzième objectif. Les 14 derniers jours s'affichent au procès du jour, le tutoriel est plus clair et des pièces ambiguës ont été réécrites.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "parjure/1.001/parjure-v1.001-windows-x64.exe",
+          "size": 162143168,
+          "sha256": "cb39b6ba44deac83ffe005cbfa2d735f5e39bb2835ae32989dc0d026f7c90fa6"
+        },
+        "android": {
+          "file": "parjure/1.001/parjure-v1.001-android.apk",
+          "size": 79329342,
+          "sha256": "b594e1e7cb1bc1ec51a62aab9f10c859ba6c929c5ceed6c110b2594cf8df95d9"
+        },
+        "macos": {
+          "file": "parjure/1.001/parjure-v1.001-macos.zip",
+          "size": 113096286,
+          "sha256": "f28caf12bdbbeaad10818a6943d627fb7d8332e3c20bba7f11cf9fd9262fecd2"
+        }
+      }
+    },
     {
       "version": "1.000",
       "date": "2026-11-22",
