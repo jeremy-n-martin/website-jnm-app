@@ -1,0 +1,52 @@
+{
+  "title": "Brouhaha",
+  "source": "supercard",
+  "tagline": "Chaque carte est un monstre qui joue sa musique : fais grossir ta fanfare, puis lance le concert au bon moment.",
+  "summary": "Tu poses un castor : il tape. Un canard : il klaxonne. Une grenouille : elle hurle. Chaque monstre ajoute sa boucle de musique, et toutes s'accordent. À chaque tour, tu reçois cinq cartes et trois souffles pour les jouer, puis tu choisis : lancer le **concert** ou **attendre** un tour de plus. Le premier qui atteint le but de bravos gagne.\n\nTrois familles se relancent : les **Tambours** lancent les Cuivres, les **Cuivres** lancent les Chants, les **Chants** relancent les Tambours. Chaque enchaînement fait monter le crescendo, qui multiplie la voix des monstres suivants. Attendre allonge la chaîne, mais le rival peut endormir tes vedettes, bousculer ta scène ou faire huer ton concert. Ce que vaut ta scène est affiché avant d'appuyer.\n\n- **La Tournée** : 6 lieux et 24 rivaux, avec trois médailles à gagner contre chacun, jusqu'à Maître Chut, qui a éteint la musique du monde.\n- **La Nuit blanche** : une petite fanfare, trois bougies, une récompense au choix après chaque victoire, et douze scènes avant l'aube.\n- **Le Défi du jour** : une fanfare prêtée, la même pour tout le monde, nouvelle chaque jour.\n- **Le Duel libre** : invite un rival déjà battu et choisis sa force.\n\nTu réunis 92 cartes et 18 grigris, des objets qui changent une règle. Les pochettes se gagnent en jouant ou s'achètent avec les sous du jeu, sans aucun achat réel ; les doubles allument des étoiles qui renforcent tes cartes. Un tutoriel court t'apprend les bases.",
+  "controls": "- Clic ou toucher sur une carte : la jouer. Les boutons **CONCERT !** et **Attendre** finissent ton tour.\n- Clavier : 1 à 9 pour jouer une carte, Espace pour lancer le concert, W pour attendre.\n- Échap : pause. F11 : plein écran.\n- Dans « Ma fanfare » : clic sur une carte pour l'ajouter, sur une ligne pour la retirer, molette ou doigt pour faire défiler.",
+  "genres": [
+    "Cartes",
+    "Stratégie",
+    "Musique"
+  ],
+  "players": "Solo",
+  "language": "Français, anglais",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.100",
+      "date": "2026-12-29",
+      "notes": "Première version : compose ta fanfare de monstres, attends le bon moment et lance le concert. 92 cartes, 24 rivaux, la Nuit blanche et un défi chaque jour.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "brouhaha/0.100/brouhaha-v0.100-windows-x64.exe",
+          "size": 149654264,
+          "sha256": "2737be9ddd4784d9ae004c37fd73b256a44479d629d14374d9f527f37a213cc7"
+        },
+        "android": {
+          "file": "brouhaha/0.100/brouhaha-v0.100-android.apk",
+          "size": 66730814,
+          "sha256": "0d452e9ff2a1c320a1590c67a09c38a396e253269aa20bdcce5ea9a325469006"
+        },
+        "macos": {
+          "file": "brouhaha/0.100/brouhaha-v0.100-macos.zip",
+          "size": 99899006,
+          "sha256": "dbbe381c6c64fba82b12af8212a1ee6b614928940ef860f55539ad6478b9aac0"
+        }
+      }
+    }
+  ],
+  "androidCert": "613625280bbd9e4cefeade851b55e551b4116eec279b392c88e00444d50304a6"
+}
