@@ -1,0 +1,51 @@
+{
+  "title": "Tréfonds",
+  "source": "trefonds",
+  "tagline": "Tu es le Seigneur enchaîné sous la montagne : avec quelques cartes et un peu de mana, empêche les aventuriers d'atteindre ton trône.",
+  "summary": "Enchaîné mille ans sous la montagne, le Seigneur des Tréfonds se réveille, et les aventuriers du Royaume d'Aubépierre descendent déjà. Chaque niveau est une énigme : un plan, une poignée de cartes, un peu de mana. À chaque tour, tu joues une carte ou tu attends, puis tout le monde bouge d'une case. Rien n'est tiré au hasard.\n\nTu places une Gelée ou un Œil sur leur route, tu creuses un passage, tu poses une porte pour les envoyer faire un détour. Tes créatures **frappent les premières** quand un aventurier arrive à côté d'elles. L'**or** détourne les curieux, la **lave** libérée coule et brûle tout, et un aventurier tué près d'une **tombe** se relève en squelette à ton service.\n\nUne frise annonce qui entre et quand, mais certains restent cachés sous un « ? » jusqu'au dernier moment. Ton score compte l'or, le mana et les cœurs qui te restent, avec une à trois étoiles par niveau.\n\n- **Campagne** : 48 énigmes en six mondes, des Premières Galeries aux Oubliettes, avec Vesperine, ta conseillère, qui ne te dit pas tout.\n- **Défis** : une sélection de cinq énigmes qui change chaque jour.\n- **Tutoriel** : sept chapitres courts pour apprendre les règles pas à pas. Bloqué ? Le solveur te montre une solution, sans te donner d'étoiles.\n- **Créer un donjon** : un autre jeu, en temps réel. Tes diablotins creusent, tes salles attirent des monstres, et tu repousses dix raids, en quatre difficultés.",
+  "controls": "- Souris : clic sur une carte puis sur une case.\n- Doigt : touche une carte puis une case. Appui long sur une carte : son détail.\n- Clavier : A / E ou 1 à 9 pour choisir une carte, ZQSD ou flèches pour viser, Entrée pour jouer, T pour attendre un tour, Espace pour la lecture automatique, R pour recommencer, H pour le solveur, C pour les règles, Échap pour le menu.\n- Manette : LB / RB pour choisir une carte, croix ou stick pour viser, A pour jouer, Y pour attendre, X pour la lecture automatique, Select pour recommencer, R3 pour le solveur, L3 pour les règles, Start pour le menu.\n- Créer un donjon : clic pour utiliser l'outil choisi, glisser pour déplacer la vue, molette pour le zoom, Espace pour la pause, V pour la vitesse.",
+  "genres": [
+    "Réflexion",
+    "Stratégie"
+  ],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.005",
+      "date": "2026-12-30",
+      "notes": "Première version en ligne : 48 énigmes en six mondes, des défis qui changent chaque jour, un tutoriel en sept chapitres, un mode libre où tu bâtis ton donjon, et 220 musiques qui suivent ta partie.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "trefonds/0.005/trefonds-v0.005-windows-x64.exe",
+          "size": 215220872,
+          "sha256": "194115a9c3cfb8000fce3aafa2956c76ade5f383e80a9e5265524f54c16d1df7"
+        },
+        "android": {
+          "file": "trefonds/0.005/trefonds-v0.005-android.apk",
+          "size": 124154992,
+          "sha256": "8999f5da49835c401d43d00b5592a519c947b0399f2ef06f9f4c7c9261744ca7"
+        },
+        "macos": {
+          "file": "trefonds/0.005/trefonds-v0.005-macos.zip",
+          "size": 157765419,
+          "sha256": "eca333e8f3f8bcb0d9cf3ed8b0540fcb741e4c58d787c5a3f050931544cb8acf"
+        }
+      }
+    }
+  ],
+  "androidCert": "e058e0edf6d1bd6c39b973923c2bd832e83d906e34b6ba23874ad822efd7d2e0"
+}
