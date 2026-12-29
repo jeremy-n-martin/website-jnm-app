@@ -1,0 +1,51 @@
+{
+  "title": "L'Épée d'Émeraude",
+  "source": "link",
+  "tagline": "Elian quitte son village, écharpe au vent et lame verte au poing, pour briser le sceau de trois donjons.",
+  "summary": "Tu es Elian. Ce matin, une épée t'attend dans le coffre près de la porte, et des monstres rôdent devant la grotte, au nord du village. Tu avances vue du dessus, salle après salle : tu frappes, tu renvoies les projectiles d'un coup de lame bien placé, tu pousses des blocs, tu allumes des cristaux et tu ouvres des portes.\n\nTrois donjons mènent à la fin : la **Grotte du Gardien**, le **Temple Oublié** et la **Crypte** du Roi des Feux-follets. Entre les trois, le Village de Verdure, la Forêt des Murmures et le Cimetière des Soupirs sont pleins de secrets.\n\n- **Combat** : coup simple, attaque tournoyante à charger, parade de face, dagues et boules de feu à renvoyer. Chaque monstre a son point faible, noté dans le bestiaire.\n- **Objets** : arc, bombes, boomerang, potions et canne à pêche.\n- **Village** : plus de quarante lignes de quêtes. Ramène les poules du fermier, porte une lettre, fais la course avec Pip, tente le concours de pêche ou les primes de la garde.\n- **À part** : les Ruines Moussues et le Sanctuaire d'Émeraude, deux donjons facultatifs, et un mode héroïque après la fin.\n- **À ton rythme** : une aide divise par deux les dégâts reçus, et la partie se sauvegarde toute seule.",
+  "controls": "- Clavier : flèches ou ZQSD pour bouger. Espace ou J : épée (maintiens puis relâche pour l'attaque tournoyante). E ou K : parler, ouvrir, soulever. B : bombe. N : arc. M : boomerang. G : potion. Tab : carte. Échap : pause. F11 : plein écran.\n- Manette : croix ou stick pour bouger, X ou B épée, A action, Y bombe, RB arc, RT boomerang, LB potion, Start pause.\n- Doigt : croix à gauche, boutons à droite (A épée, B action, Bo bombe, Ar arc, Bm boomerang, Po potion), C carte, II pause.",
+  "genres": [
+    "Aventure",
+    "Action"
+  ],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Version 1.0",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "1.000",
+      "date": "2026-12-30",
+      "notes": "Première version : pars avec Elian explorer un village, une forêt et leurs donjons, au son de plus de 200 musiques.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "l-epee-d-emeraude/1.000/l-epee-d-emeraude-v1.000-windows-x64.exe",
+          "size": 213283688,
+          "sha256": "2c030e9b4bca05d52c9283eb66f2587144c64ad88f6fd74b2b478f8f1bd27bec"
+        },
+        "android": {
+          "file": "l-epee-d-emeraude/1.000/l-epee-d-emeraude-v1.000-android.apk",
+          "size": 122278667,
+          "sha256": "8196064d2f4a1d3852366f27e45f5c58172db78dd21927486ecbb29c92b9d3b0"
+        },
+        "macos": {
+          "file": "l-epee-d-emeraude/1.000/l-epee-d-emeraude-v1.000-macos.zip",
+          "size": 156177858,
+          "sha256": "88fd8ce4c3ce23953d18af9af0ccdf32d3f2c8fc863eb085c5fdd546b1bea57a"
+        }
+      }
+    }
+  ],
+  "androidCert": "c2943be37d791b6413300891569910982ce330cc14002cc3bf3011c9bad083c4"
+}
