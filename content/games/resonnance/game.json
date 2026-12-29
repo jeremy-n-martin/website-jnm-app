@@ -1,0 +1,51 @@
+{
+  "title": "Resonnance",
+  "source": "resonnance",
+  "tagline": "Un petit JRPG en pixel art, seul ou à deux sur le même écran : une prairie, deux héros et des sangliers nerveux.",
+  "summary": "La prairie de l'Écho chante faux depuis quelques jours, et les sangliers l'ont senti avant tout le monde. Tu mènes **Lyra**, l'archère, et **Borin**, le costaud à la hachette.\n\nSur la carte, tu parles à l'Ancien, tu ouvres les coffres, tu achètes et tu fais fabriquer chez Tilde. Fonce sur un sanglier et le combat commence : une jauge se remplit pour chaque héros, et quand elle est pleine, il agit. Attaque, Soin, Objet ou Garde. Le temps s'arrête pendant que tu choisis.\n\nLes victoires rapportent de l'expérience, de l'or et des crocs, que Tilde transforme en hache. La pierre de résonance soigne tes héros, sauvegarde ta partie et repeuple la prairie.\n\n- **À deux** : chacun son héros et son menu de combat, au clavier partagé ou à la manette. Tu peux inviter quelqu'un en cours de partie.\n- **Premiers pas** : un tutoriel jouable qui montre un geste à la fois, à passer ou à revoir quand tu veux.\n- **220 musiques** qui suivent ce qui t'arrive : la prairie change d'air quand tu es blessé, quand un sanglier rôde encore ou quand tout est calme.\n- **Vitesse des combats** réglable : Posée, Rapide ou Éclair.\n\nC'est un début : une seule carte et un seul type d'ennemi.",
+  "controls": "- Clavier : flèches ou ZQSD pour marcher, Maj pour courir, Espace ou Entrée pour valider et parler, Échap pour revenir et pour le menu, F11 pour le plein écran.\n- Manette : stick ou croix, A pour valider, B pour revenir et pour courir, Start pour le menu.\n- À deux sur un clavier : ZQSD, Espace et Échap pour l'un, flèches, Entrée et Retour arrière pour l'autre. Ou une manette chacun, ou une manette et le clavier.\n- Souris : tous les menus se cliquent, et en combat tu cliques sur ta cible.\n- Au doigt : le stick apparaît sous ton pouce gauche, pousse-le à fond pour courir. A pour parler, et tout le reste se touche.",
+  "genres": [
+    "Jeu de rôle",
+    "Aventure"
+  ],
+  "players": "Solo ou à deux",
+  "language": "Français",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.001",
+      "date": "2026-12-29",
+      "notes": "Première version : explore la prairie de l'Écho seul ou à deux, au clavier, à la manette ou au doigt, avec un tutoriel jouable, des combats à ton rythme et 220 musiques qui suivent ton aventure.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "resonnance/0.001/resonnance-v0.001-windows-x64.exe",
+          "size": 207994448,
+          "sha256": "4f3e5d2833b5a8ead90ae1d4629c845d9a4601e1fdee1d8c14b5fd8589bfeb80"
+        },
+        "android": {
+          "file": "resonnance/0.001/resonnance-v0.001-android.apk",
+          "size": 117980006,
+          "sha256": "65f56aeb3868e2182e47d807dae583599ee3a1f666db88e6a266c167758da9b0"
+        },
+        "macos": {
+          "file": "resonnance/0.001/resonnance-v0.001-macos.zip",
+          "size": 151464656,
+          "sha256": "7fbbbd407320066cd384e3146b6bb8c23b87bda545a274736ccb63f5b859256d"
+        }
+      }
+    }
+  ],
+  "androidCert": "6561b6e22a3bc2c092cd5ac10706420d18d77841ea5bd564e0830f07e43adbbc"
+}
