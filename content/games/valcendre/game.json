@@ -1,0 +1,51 @@
+{
+  "title": "Valcendre",
+  "source": "tower",
+  "tagline": "Reconstruis une cité en ruines avec l'or du donjon, une équipe de quatre mercenaires à la fois.",
+  "summary": "Valcendre n'a plus de toits, mais elle a une taverne à rebâtir et une crypte juste à côté. À chaque tour de jeu, tu recrutes quatre mercenaires **pour une seule expédition**, tu les équipes, tu choisis l'étage de départ, puis tu reviens au village dépenser l'or rapporté.\n\nLe **combat se déroule tout seul** : tout se décide avant. Qui se place devant, qui reste derrière, et surtout quelles **matérias** ils portent. Ces pierres t'appartiennent pour de bon : elles donnent des sorts, des bonus ou relient deux pouvoirs entre eux, et trois exemplaires identiques fusionnent en un seul de niveau supérieur.\n\nEntre deux étages, tu choisis souvent la salle suivante sur de simples indices : salle gardée mieux payée, passage étrange, alcôve calme pour se soigner. Tous les cinq étages, une halte te laisse continuer ou rentrer. Personne ne meurt : à 0 point de vie, un mercenaire **prend la fuite**, et même si toute l'équipe s'enfuit, tu gardes tout le butin.\n\n- **Village** : huit bâtiments à relever et à améliorer, des habitants qui reviennent peu à peu.\n- **Équipe** : neuf classes, dont cinq avancées à débloquer.\n- **Matérias** : 38 sortes, et huit combos à découvrir en croisant leurs effets.\n- **Donjon** : quatre régions, un boss tous les dix étages, une histoire qui s'achève au trentième, puis des étages sans fin et une Nouvelle partie+.\n\nUn tutoriel t'accompagne au début, et un wiki intégré explique chaque règle. La partie se sauvegarde toute seule.",
+  "controls": "- Souris ou doigt : touche les boutons, les bâtiments et les cartes. Pendant un combat, les boutons de vitesse et de pause sont en haut à droite.\n- Clavier : flèches pour choisir, Entrée pour valider, Échap pour revenir, Espace pour changer la vitesse du combat, Tab pour la pause ou les options, I pour les infos, A et E pour changer d'onglet (Q et E sur un clavier QWERTY).\n- Manette (noms Xbox) : croix pour choisir, A pour valider, B pour revenir, X pour la vitesse, Y pour les infos, Start pour la pause, LB et RB pour les onglets.\n- Touches et boutons se changent dans les options, où tu règles aussi la taille du texte, le contraste et les couleurs pour daltoniens.",
+  "genres": [
+    "Gestion",
+    "Stratégie"
+  ],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "versions": [
+    {
+      "version": "0.002",
+      "date": "2026-12-30",
+      "notes": "Première version publique : relève Valcendre avec l'or du donjon, une équipe de quatre mercenaires à la fois. Plus de 220 musiques t'accompagnent, différentes pour chaque lieu, chaque région et chaque boss.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "valcendre/0.002/valcendre-v0.002-windows-x64.exe",
+          "size": 232629352,
+          "sha256": "f3b70273c94edcd7acbfb652efad48522e15fec55ee319fa90583190c94316ce"
+        },
+        "android": {
+          "file": "valcendre/0.002/valcendre-v0.002-android.apk",
+          "size": 140881430,
+          "sha256": "6121c046bac2d5db1b0a58efa20835d1d44ed97a61ad957a5237a16d4d80e4d1"
+        },
+        "macos": {
+          "file": "valcendre/0.002/valcendre-v0.002-macos.zip",
+          "size": 171943512,
+          "sha256": "b5c314e2a1dc857fa2390afaf6bc69abe51a6e6e883be30167cbb9945a67b2b0"
+        }
+      }
+    }
+  ],
+  "androidCert": "a33c8520e1a54107048dacdf85f06d13b5eba0dadb375d3fa2967f2647f814ae"
+}
