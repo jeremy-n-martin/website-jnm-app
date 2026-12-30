@@ -1,0 +1,55 @@
+{
+  "title": "Immémorial",
+  "source": "overlord",
+  "tagline": "Tu veilles sur ta gemme depuis si longtemps que tu as oublié ton nom. Des héros viennent la voler, et tu ne peux en frapper aucun : fais de leurs désirs leur perte.",
+  "summary": "Sous la colline de Valombre, un Gardien de pierre veille sur la Gemme-Mère. Il veille depuis si longtemps qu'il a oublié son nom. Ce Gardien, c'est toi, et le Duc envoie ses mercenaires voler ta gemme.\n\n**Tu ne peux frapper personne**, mais la crypte t'obéit. À chaque tour, une seule action : fermer une porte, armer une fosse, réveiller un monstre ou sertir une gemme. Puis les héros bougent, puis les monstres.\n\nRien n'est laissé au hasard. Chaque héros a un désir (l'or, la gloire, la foi) et une peur, et des flèches montrent où il ira. Avant d'agir, un aperçu te montre le tour suivant : qui avance, qui tombe, qui s'enfuit. Reste une inconnue : certains cachent un **secret** (lâche, cupide, robuste…), que tu peux sonder sans perdre ton tour.\n\nTu gagnes quand il ne reste plus aucun héros dans la crypte : morts, enfuis, ou repartis avec de l'or. Tu perds si la Gemme-Mère sort, ou si les renforts du Duc arrivent avant la fin.\n\n- **54 niveaux** sur des plateaux de 7 cases sur 7 au plus : 6 mondes de 8 niveaux, et un défi par monde. Trois étoiles par niveau : gagner, gagner vite, gagner avec peu d'interventions.\n- **Quatre gemmes à sertir** : l'Appât attire les avides, l'Effroi fait fuir les peureux, la Fureur enrage un monstre ou une fosse, l'Écho relie deux pièges entre eux.\n- **Six monstres**, du troll à la gelée qui englue, en passant par le coffre qui mord.\n- **Une histoire** racontée avant chaque niveau : Fil, Brune, Aldric et les autres reviennent, et tu retrouves peu à peu ton nom.\n- **221 musiques** : chaque monde a les siennes, et le ton change quand un héros emporte la Gemme-Mère.\n- **Bloqué ?** Le solveur, dans le menu, joue le niveau devant toi. Une partie regardée ne donne pas d'étoiles.\n\nLe jeu s'appelait auparavant « Evil Overlord — le Gardien de la Gemme ».",
+  "controls": "- Souris : clique une case, puis une action à droite. Survole l'action pour voir l'aperçu du tour. PASSER, en bas à gauche, laisse filer un tour.\n- Doigt : touche une case, puis une action. Appui long : une explication.\n- Clavier : flèches, ZQSD ou WASD pour choisir une case, Tab ou 1 à 6 pour choisir une action et voir l'aperçu, Entrée pour la jouer, P pour passer le tour, I pour les explications, O pour le solveur, R pour recommencer, M pour le son, Échap pour le menu, F11 pour le plein écran.\n- Manette : croix ou stick gauche pour choisir une case, LB / RB pour l'action, A pour la jouer, X pour passer le tour, Y pour le solveur, Start pour le menu.",
+  "genres": [
+    "Puzzle",
+    "Réflexion",
+    "Stratégie"
+  ],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "anciensSlugs": [
+    "evil-overlord-le-gardien-de-la-gemme"
+  ],
+  "androidCert": "47ec9088d04d20de22364ddc3584a2aa57904f4f488f3dfe0010a9e35af487b3",
+  "versions": [
+    {
+      "version": "0.003",
+      "date": "2026-12-30",
+      "notes": "Le jeu s'appelle maintenant Immémorial. Un nouvel écran titre t'accueille : le Gardien de pierre veille sur sa gemme. Tes parties sont conservées.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "immemorial/0.003/immemorial-v0.003-windows-x64.exe",
+          "size": 220494336,
+          "sha256": "2921993c325be1273216f647674d9c9620228135b7630e2054094fa61f043d52"
+        },
+        "android": {
+          "file": "immemorial/0.003/immemorial-v0.003-android.apk",
+          "size": 128702181,
+          "sha256": "3f2fefe9a85fa90b1cb5ba4a86c7057a9ff7e53c5797bbb212b42538e8259bd6"
+        },
+        "macos": {
+          "file": "immemorial/0.003/immemorial-v0.003-macos.zip",
+          "size": 162539089,
+          "sha256": "5677fe3f7e89277ee7ba5a8867e88936d7dedbc9e753a9f4d367d00a9a748487"
+        }
+      }
+    }
+  ]
+}
