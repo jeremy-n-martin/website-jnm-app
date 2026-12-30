@@ -1,0 +1,56 @@
+{
+  "title": "Vulcain",
+  "source": "starforge",
+  "tagline": "Bâtis ton vaisseau salle par salle, atteins la Grande Forge et deviens Vulcain, le maître du feu et des étoiles.",
+  "summary": "Un titre attend au bout du voyage : **Vulcain**, le maître du feu et des étoiles. Il revient à qui atteint la Grande Forge, l'étoile où naissent les vaisseaux. Toi, tu pars avec une coque presque vide.\n\nTu remplis ton vaisseau de salles : canons, boucliers, bobines Tesla, labos, radars, casernes. En combat, toutes attaquent seules la salle ennemie que tu cibles. À toi de choisir la bonne, et de lancer ta **salve** quand sa jauge est pleine.\n\nLes salles ont **cinq couleurs**, et chacune fait mal à sa façon : abordage, impact, électricité, toxines, piratage. Une salle collée à la couleur qui la précède frappe plus fort. Tout se joue donc dans le plan : la place, l'énergie du réacteur, et l'équipage que tu postes.\n\n- **Aventure** : trois secteurs à traverser jusqu'à la Grande Forge. Un boss au bout de chacun, et trois vies. Tu ne modifies ton vaisseau que dans les **garages** : entre deux, tu voles avec ce que tu as.\n- **Butin** : après chaque victoire, choisis une salle pour ta soute et pose-la au garage suivant, ou prends des quanta à la place.\n- **Premiers pas** : le jeu te guide depuis ton premier canon rouge, la salle qu'il te faut pour tirer, et t'accompagne étape par étape.\n- **Tutoriel** : une campagne guidée, douze ennemis jusqu'à l'Amiral Noir, avec sa propre sauvegarde.\n\nLa carte montre l'adversaire avant chaque saut. Après le troisième boss, le titre est à toi, et tu peux continuer pour le score.\n\nLe jeu s'appelait auparavant Starforge, Pièces détachées, puis Astrarque. Tes parties sauvegardées sont conservées.",
+  "controls": "- Clic sur une salle ennemie : la cibler. Q : lancer la salve. Espace : pause. Tab : vitesse du combat.\n- Touches 1 à 8 : choisir un seul lanceur. Molette : zoom. 0 : recadrer.\n- Au garage : C usine, E équipage, F fonderie, M carte. R ou molette : pivoter la salle à poser.\n- H : aide. S : son. N : musique. F11 : plein écran. Échap : annuler ou revenir.\n- Écran tactile : touche pour choisir, deux touchers pour poser une salle, pince pour zoomer.",
+  "genres": [
+    "Stratégie",
+    "Combat spatial"
+  ],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "anciensSlugs": [
+    "starforge",
+    "pieces-detachees",
+    "astrarque"
+  ],
+  "androidCert": "273f8fd46a8c2184bb70378be05f55d6aa31759327a2501ffa251d5fc39e387c",
+  "versions": [
+    {
+      "version": "0.004",
+      "date": "2026-12-30",
+      "notes": "Le jeu s'appelle maintenant Vulcain, avec un nouveau logo : un grand V où brûle une étoile en fusion. Tes parties en cours sont conservées.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "vulcain/0.004/vulcain-v0.004-windows-x64.exe",
+          "size": 228645520,
+          "sha256": "ff4de32e58ce5d2f76b9ce42b5cd5421502fd834d3af7b9de5fbe3ffe66c1068"
+        },
+        "android": {
+          "file": "vulcain/0.004/vulcain-v0.004-android.apk",
+          "size": 137615731,
+          "sha256": "3856f7cf90a7b11cc28fd5a9c1b5608d12edf21f0c026f56cb4513b3d60837af"
+        },
+        "macos": {
+          "file": "vulcain/0.004/vulcain-v0.004-macos.zip",
+          "size": 171733749,
+          "sha256": "eb453252fdb37b51482d5bbced3c53227cbc08b7c296024f7e23b15be0de216c"
+        }
+      }
+    }
+  ]
+}
