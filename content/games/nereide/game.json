@@ -1,0 +1,54 @@
+{
+  "title": "Néréide",
+  "source": "metroid",
+  "anciensSlugs": [
+    "nacre-noire"
+  ],
+  "tagline": "Tu te réveilles seule au fond de l'eau, dans un laboratoire englouti. Une voix te parle sur le canal trois, et il faut descendre.",
+  "summary": "Une néréide est une nymphe des profondeurs. Toi, tu sors d'une cuve, sans armure, avec un pistolet. Il te faut retrouver ton casque, ton plastron, ton canon et tes jambières, puis descendre dans une station bâtie autour d'une nacre immense. Une voix inconnue te guide par radio. Elle ne donne aucun nom.\n\nTu explores salle après salle. Une porte t'arrête, un passage est trop étroit, une falaise trop haute : tu reviens quand tu as de quoi passer.\n\n- **Un laboratoire et sept zones**, reliés par des ascenseurs : la station de nacre, les bassins de calcaire, le conservatoire, la fournaise, les jardins de silice, le crépuscule organique et le couloir des horreurs. La carte se remplit à mesure que tu avances.\n- **Des capacités qui ouvrent le chemin** : te mettre en boule, poser des bombes, sauter deux fois, charger ton tir.\n- **Un arsenal de missiles** : quatre tailles et six types, dont la glace, qui change une créature en marchepied.\n- **Des gardiens** à étudier avant de les battre : la Reine de fer, le Ver-roi, la Cantatrice de nacre, et des colosses plus grands que l'écran.\n- **Des journaux** laissés par les équipes d'avant, et un bestiaire à compléter.\n- **Sauvegarde** dans les stations, et trois options de confort dans le menu.\n\nLe jeu s'appelait auparavant « Nacre Noire ».",
+  "controls": "- Clavier : flèches pour bouger et viser, S et D pour viser en diagonale. Espace : sauter. Ctrl : tirer. V : missile. C : se mettre en boule. J et L : type de missile, I et K : taille. N : mettre ou retirer l'armure. Échap : pause et carte. F11 : plein écran.\n- Manette : croix ou stick pour bouger et viser, L et R pour les diagonales, A sauter, X tirer, Y missile, B boule, stick droit pour choisir le missile, Select pour l'armure, Start pour la pause.\n- Doigt : croix à gauche, boutons à droite. Le missile se choisit dans la page Équipement.",
+  "genres": [
+    "Action",
+    "Aventure"
+  ],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "androidCert": "7f4df0061521616777c40b6cba04fdb4a40caa1ab7299d6ff607b4fa44a80ae2",
+  "versions": [
+    {
+      "version": "0.003",
+      "date": "2026-12-30",
+      "notes": "Le jeu s'appelle maintenant Néréide, avec un nouveau logo sur l'écran titre. Tes parties sauvegardées restent en place.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "nereide/0.003/nereide-v0.003-windows-x64.exe",
+          "size": 256040336,
+          "sha256": "c39f4f130ce9d3bc5b0dbce11123d2aa55f02b79ef94f0db7eb79384f61bde2c"
+        },
+        "android": {
+          "file": "nereide/0.003/nereide-v0.003-android.apk",
+          "size": 172850155,
+          "sha256": "843fd7a2a739579c37ba244a25b6404c884be34ad935d72922e391858b337f99"
+        },
+        "macos": {
+          "file": "nereide/0.003/nereide-v0.003-macos.zip",
+          "size": 201446774,
+          "sha256": "5aaea163b9d876217f06881871d6f4635e8a585349766fcddca9a8ca04cfc98c"
+        }
+      }
+    }
+  ]
+}
