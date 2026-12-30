@@ -1,0 +1,55 @@
+{
+  "title": "Florilège",
+  "source": "fleur",
+  "tagline": "Un duel de cartes en fleurs : compose ton florilège, carte après carte, et fais fleurir ton arbre avant que le rival n'abatte le tien.",
+  "summary": "Un florilège, c'est un bouquet de fleurs choisies, et aussi un recueil des plus belles pièces. Dans **Florilège**, c'est le paquet de cartes que tu composes. Deux jardiniers s'affrontent de part et d'autre d'un ruisseau, chacun derrière sa haie. Tu gagnes si ton arbre atteint 50, ou si celui du rival tombe à zéro. La haie prend les coups avant l'arbre, la sève paie les cartes.\n\nÀ chaque tour, tu reçois huit cartes neuves et tu en joues une, ou tu la mets au compost pour récolter de la sève. Trois familles se répondent : Arbre bat Plante, Plante bat Attaque, Attaque bat Arbre. Le rival annonce la famille qu'il prépare, mais il bluffe parfois.\n\nLa météo change tous les quatre tours et modifie les cartes. Une jauge se remplit pour déclencher ton pouvoir : battre un rival débloque le sien.\n\n- **Course** : six duels où tu composes ton florilège. Après chaque victoire, tu ajoutes une carte ou tu en retires une ; des reliques, des rencontres et des cartes rares t'attendent en chemin.\n- **Campagne, duel libre et défi** : Mimosa, Sauge et Belladone, chacun avec sa façon de jouer.\n- **Défi du jour** : un duel par jour, à gagner en le moins de tours possible.\n- **À deux** : chacun son tour sur le même écran, cartes cachées.\n\nUn tutoriel guidé en quinze étapes explique les règles.\n\nLe jeu s'appelait auparavant **Jardins de Titans**, puis **Haie d'honneur**. Tes parties enregistrées sont conservées.",
+  "controls": "- Souris : clic pour jouer une carte, clic droit pour la mettre au compost, clic sur la jauge pour le pouvoir.\n- Clavier : 1 à 8 pour jouer, Maj + 1 à 8 pour composter, P pour le pouvoir, H pour les règles, Échap pour la pause.\n- Android : touche une carte pour la jouer, garde le doigt dessus pour la composter, bouton retour pour la pause.",
+  "genres": [
+    "Cartes",
+    "Stratégie"
+  ],
+  "players": "Solo ou à deux",
+  "language": "Français",
+  "status": "Version 1.4",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "anciensSlugs": [
+    "jardins-de-titans",
+    "haie-d-honneur"
+  ],
+  "androidCert": "7c8c0ea7d1b06db714a803976af28bc2f34fcd745321708d5af72b4929b1bbc1",
+  "versions": [
+    {
+      "version": "1.402",
+      "date": "2026-12-30",
+      "notes": "« Haie d'honneur » devient « Florilège » : nouveau logo enluminé de fleurs, nouvelle icône, et ton paquet de course s'appelle maintenant ton florilège. Tes parties sont conservées.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "florilege/1.402/florilege-v1.402-windows-x64.exe",
+          "size": 208762160,
+          "sha256": "3634b552f162b92cb703dc98b047ca2e677f0f893cec111be1895c55b99db1f5"
+        },
+        "android": {
+          "file": "florilege/1.402/florilege-v1.402-android.apk",
+          "size": 118554647,
+          "sha256": "32ad2c5d7b4e6f798b7afd5e2406cdc0f4b8af8f9488f390347f8d75d0f2a7e9"
+        },
+        "macos": {
+          "file": "florilege/1.402/florilege-v1.402-macos.zip",
+          "size": 153066768,
+          "sha256": "e6422c2df110d956364d5728fa2db4f2a4d9d91e0982b7495fdf3eca597928f7"
+        }
+      }
+    }
+  ]
+}
