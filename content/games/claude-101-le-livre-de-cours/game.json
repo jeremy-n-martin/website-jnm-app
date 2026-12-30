@@ -2,8 +2,8 @@
   "title": "Claude 101 - Le livre de cours",
   "source": "academy",
   "tagline": "Un livre de cours interactif pour apprendre à travailler avec Claude, leçon par leçon, avec quiz et examen final. Adaptation non officielle du cours Claude 101 de Claude Academy.",
-  "summary": "Quatorze leçons courtes t'apprennent à te servir de Claude au quotidien : écrire un bon prompt, travailler avec des fichiers et des projets, utiliser les artifacts, la recherche, les connecteurs et les skills, puis l'intégrer à ton travail.\n\nChaque leçon se lit page par page, avec des exemples de prompts, des encadrés « À retenir » et une question pour vérifier que tu as compris. Un quiz de quatre questions la conclut ; tu vois tout de suite pourquoi une réponse est juste ou fausse.\n\nUne leçon est consacrée aux nouveautés de fin 2026 (nouveaux artifacts, Claude Meetings, plugins, modèles) et à l'ingénierie du contexte : balises, exemples, place des documents longs et de la question.\n\n- **Révision** : les questions ratées sont gardées, et tu peux les retravailler depuis l'accueil jusqu'à ne plus en rater.\n- **Examen final** : 12 questions tirées de tout le cours ; 10 bonnes réponses débloquent ton badge.\n- **Progression sauvegardée** : tu reprends à la page où tu t'étais arrêté.",
-  "controls": "- Souris ou toucher : clique sur une réponse ou un bouton des panneaux latéraux.\n- Clavier : flèches pour se déplacer et tourner les pages, Entrée pour valider, Échap pour revenir, Tab pour le sommaire.\n- Manette : croix directionnelle, A valide, B revient, Start ouvre le sommaire.\n- Les réglages permettent d'agrandir le texte (trois tailles).\n- Sur téléphone, en paysage.",
+  "summary": "Quatorze leçons courtes t'apprennent à te servir de Claude au quotidien : écrire un bon prompt, travailler avec des fichiers et des projets, utiliser les artifacts, la recherche, les connecteurs et les skills, puis l'intégrer à ton travail.\n\nChaque leçon se lit page par page, avec des exemples de prompts, des encadrés « À retenir » et une question pour vérifier que tu as compris. Un quiz de quatre questions la conclut ; tu vois tout de suite pourquoi une réponse est juste ou fausse.\n\nUne leçon est consacrée aux nouveautés de fin 2026 (nouveaux artifacts, Claude Meetings, plugins, modèles) et à l'ingénierie du contexte : balises, exemples, place des documents longs et de la question.\n\n- **Révision** : les questions ratées sont gardées, et tu peux les retravailler depuis l'accueil jusqu'à ne plus en rater.\n- **Examen final** : 12 questions tirées de tout le cours ; 10 bonnes réponses débloquent ton badge.\n- **Progression sauvegardée** : tu reprends à la page où tu t'étais arrêté.\n- **Musique** : chaque leçon a ses propres morceaux calmes ; les quiz, l'examen et le badge ont les leurs.",
+  "controls": "- Souris ou toucher : clique sur une réponse ou un bouton des panneaux latéraux.\n- Clavier : flèches pour se déplacer et tourner les pages, Entrée pour valider, Échap pour revenir, Tab pour le sommaire.\n- Manette : croix directionnelle, A valide, B revient, Start ouvre le sommaire.\n- Les réglages permettent d'agrandir le texte (trois tailles) et de choisir le volume de la musique, ou de la couper.\n- Sur téléphone, en paysage.",
   "genres": [
     "Éducatif",
     "Réflexion"
@@ -22,6 +22,30 @@
     ]
   },
   "versions": [
+    {
+      "version": "0.002",
+      "date": "2026-12-30",
+      "notes": "De la musique dans tout le livre : 228 morceaux, avec les leurs pour chaque leçon, les quiz, l'examen, les résultats et le badge. Le volume se règle, ou se coupe, dans les réglages.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "claude-101-le-livre-de-cours/0.002/claude-101-le-livre-de-cours-v0.002-windows-x64.exe",
+          "size": 212880552,
+          "sha256": "ec918c3dab9e66a75cb9276f67ee0201084d19ef818e85c5c62ed6918d8dc179"
+        },
+        "android": {
+          "file": "claude-101-le-livre-de-cours/0.002/claude-101-le-livre-de-cours-v0.002-android.apk",
+          "size": 148110946,
+          "sha256": "c0e0910a4b30cb8f09178cc910af99cfb9305cfb07c14478957f4651c8011b2f"
+        },
+        "macos": {
+          "file": "claude-101-le-livre-de-cours/0.002/claude-101-le-livre-de-cours-v0.002-macos.zip",
+          "size": 156169512,
+          "sha256": "e07fef7511767e9f63dc287156733c82a2372db40b00c7d6a030a8273c1ce093"
+        }
+      }
+    },
     {
       "version": "0.001",
       "date": "2026-12-08",
