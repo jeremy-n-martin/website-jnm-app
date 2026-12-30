@@ -1,0 +1,55 @@
+{
+  "title": "Invaincu",
+  "source": "boss",
+  "tagline": "Tu es le boss. Reste invaincu douze nuits, face à des héros qui reviennent chaque soir et n'oublient jamais ce qui les a achevés.",
+  "summary": "Tu es le boss, celui que personne n'a encore battu. Chaque nuit, une bande de petits héros têtus pousse ta porte. Tu les écrases, tu leur cries « Revenez demain ! », et le lendemain ils sont là, avec des notes. Reste **invaincu douze nuits**, tour par tour.\n\nÀ chaque tour, tu choisis un coup et la case où il tombe, puis les héros avancent et frappent. Le coup qui **achève** un héros est écrit dans leur carnet au matin : la nuit suivante, ils l'esquivent. Blesser ne leur apprend rien. À toi de garder tes meilleurs coups pour blesser, d'achever avec les plus vieux, et de coincer ceux qui n'ont plus de place pour sauter.\n\nAu matin, tu prends un nouveau coup parmi trois, ou tu en **fusionnes** deux : la forme de l'un, l'élément de l'autre. Il y a 88 coups, du feu au poison, de la croix au damier, et tu en gardes six au plus.\n\nPendant une nuit, rien n'est tiré au sort. À la souris, au clavier ou à la manette, vise une case et tu vois ce qui va se passer avant de valider.\n\n- **Six boss**, chacun avec son trait : l'hydre se soigne quand elle achève plusieurs héros d'un coup, la foudre de l'orage saute jusqu'à deux cases plus loin. Deux sont ouverts au départ, les autres se débloquent au fil des nuits.\n- **Trois difficultés**, et des nuits en plus si tu tiens les douze.\n- **Défi du jour** : chaque jour, le même boss et la même partie pour tout le monde.\n- **Album** des coups que tu as découverts.\n\nLe jeu s'appelait auparavant *Revenez demain !*, et avant cela *Le Boss, c'est moi*. Tes parties sont conservées.",
+  "controls": "- Souris : clic sur un coup, puis sur une case. Survoler une case montre le résultat. Clic droit : annuler, ou pause.\n- Doigt : touche un coup, puis une case. Le coup part aussitôt.\n- Clavier : 1 à 6 pour choisir un coup, flèches pour viser, Entrée pour valider, Échap pour annuler ou mettre en pause, F11 pour le plein écran.\n- Manette : croix ou stick pour viser, A pour valider, B ou Start pour annuler ou mettre en pause.",
+  "genres": [
+    "Stratégie",
+    "Réflexion"
+  ],
+  "players": "Solo",
+  "language": "Français et anglais",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "androidCert": "fd44c552cd030c6f03c4266a7297ae33d9f6b3b4958677c253d289fbce2d2beb",
+  "anciensSlugs": [
+    "le-boss-c-est-moi",
+    "revenez-demain"
+  ],
+  "versions": [
+    {
+      "version": "0.103",
+      "date": "2026-12-30",
+      "notes": "« Revenez demain ! » s'appelle maintenant « Invaincu » : nouveau logo, et un écran de victoire qui fête tes douze nuits. Tes parties sont conservées.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "invaincu/0.103/invaincu-v0.103-windows-x64.exe",
+          "size": 218180000,
+          "sha256": "cf5093e05503c43d0a1e1111a5fea009062b8d45d91a9a8fcd57c861630c4e0d"
+        },
+        "android": {
+          "file": "invaincu/0.103/invaincu-v0.103-android.apk",
+          "size": 127390912,
+          "sha256": "0fc3c12e214dc4f1fef6198853b3a18c9bfe4c071e27033d10709af2984abba9"
+        },
+        "macos": {
+          "file": "invaincu/0.103/invaincu-v0.103-macos.zip",
+          "size": 160969775,
+          "sha256": "b55f9183a65279e92582a5e5656c457dc2f24c6de5a2224af2cacf039a8c805c"
+        }
+      }
+    }
+  ]
+}
