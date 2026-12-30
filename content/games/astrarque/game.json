@@ -1,0 +1,55 @@
+{
+  "title": "Astrarque",
+  "source": "starforge",
+  "tagline": "Bâtis ton vaisseau salle par salle, atteins la Grande Forge et deviens l'Astrarque, celui qui règne sur les astres.",
+  "summary": "Un titre attend au bout du voyage : **Astrarque**, celui qui règne sur les astres. Il revient à qui atteint la Grande Forge, l'étoile où naissent les vaisseaux. Toi, tu pars avec une coque presque vide.\n\nTu remplis ton vaisseau de salles : canons, boucliers, bobines Tesla, labos, radars, casernes. En combat, toutes attaquent seules la salle ennemie que tu cibles. À toi de choisir la bonne, et de lancer ta **salve** quand sa jauge est pleine.\n\nLes salles ont **cinq couleurs**, et chacune fait mal à sa façon : abordage, impact, électricité, toxines, piratage. Une salle collée à la couleur qui la précède frappe plus fort. Tout se joue donc dans le plan : la place, l'énergie du réacteur, et l'équipage que tu postes.\n\n- **Aventure** : trois secteurs à traverser jusqu'à la Grande Forge. Un boss au bout de chacun, et trois vies. Tu ne modifies ton vaisseau que dans les **garages** : entre deux, tu voles avec ce que tu as.\n- **Butin** : après chaque victoire, choisis une salle pour ta soute et pose-la au garage suivant, ou prends des quanta à la place.\n- **Premiers pas** : le jeu te guide depuis ton premier canon rouge, la salle qu'il te faut pour tirer, et t'accompagne étape par étape.\n- **Tutoriel** : une campagne guidée, douze ennemis jusqu'à l'Amiral Noir, avec sa propre sauvegarde.\n\nLa carte montre l'adversaire avant chaque saut. Après le troisième boss, le titre est à toi, et tu peux continuer pour le score.\n\nLe jeu s'appelait auparavant Starforge, puis Pièces détachées. Tes parties sauvegardées sont conservées.",
+  "controls": "- Clic sur une salle ennemie : la cibler. Q : lancer la salve. Espace : pause. Tab : vitesse du combat.\n- Touches 1 à 8 : choisir un seul lanceur. Molette : zoom. 0 : recadrer.\n- Au garage : C usine, E équipage, F fonderie, M carte. R ou molette : pivoter la salle à poser.\n- H : aide. S : son. N : musique. F11 : plein écran. Échap : annuler ou revenir.\n- Écran tactile : touche pour choisir, deux touchers pour poser une salle, pince pour zoomer.",
+  "genres": [
+    "Stratégie",
+    "Combat spatial"
+  ],
+  "players": "Solo",
+  "language": "Français",
+  "status": "Alpha",
+  "pixelArt": true,
+  "media": {
+    "cover": "media/shot-01.webp",
+    "icon": "media/icon.png",
+    "screenshots": [
+      "media/shot-01.webp",
+      "media/shot-02.webp",
+      "media/shot-03.webp"
+    ]
+  },
+  "anciensSlugs": [
+    "starforge",
+    "pieces-detachees"
+  ],
+  "androidCert": "273f8fd46a8c2184bb70378be05f55d6aa31759327a2501ffa251d5fc39e387c",
+  "versions": [
+    {
+      "version": "0.003",
+      "date": "2026-12-30",
+      "notes": "Le jeu s'appelle maintenant Astrarque. Tu débutes avec 60 quanta, juste de quoi poser ton canon rouge, et le jeu te guide clic par clic jusqu'à ta troisième victoire, dans les deux modes. Il t'empêche de partir au combat sans canon. L'équipage, les ouvriers et les pirates sont redessinés en pixel art : de petits astronautes fins, avec une tenue par métier. Tes parties en cours sont conservées.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "astrarque/0.003/astrarque-v0.003-windows-x64.exe",
+          "size": 228645328,
+          "sha256": "4af12ef5b6d31cf96dab8147aa9e9c84106d9a341705f4c9ea7d2d859e9baa1c"
+        },
+        "android": {
+          "file": "astrarque/0.003/astrarque-v0.003-android.apk",
+          "size": 137615731,
+          "sha256": "e8f171c69970efb2f5b69a7e1d75121a1e0095b70379246cbe4dca6f893b386c"
+        },
+        "macos": {
+          "file": "astrarque/0.003/astrarque-v0.003-macos.zip",
+          "size": 171733619,
+          "sha256": "384fb815485327272dd5f4e78747584dbc31fdc21594703fe78393b3ef462bb1"
+        }
+      }
+    }
+  ]
+}
