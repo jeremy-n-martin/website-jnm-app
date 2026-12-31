@@ -24,6 +24,30 @@
   },
   "versions": [
     {
+      "version": "0.103",
+      "date": "2026-12-31",
+      "notes": "La musique des duels est un peu plus forte.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "brouhaha/0.103/brouhaha-v0.103-windows-x64.exe",
+          "size": 247167824,
+          "sha256": "8c66e0267dc55db1e1d8ea638464c724bf10c5a9eb665f8d36ff3df272507df3"
+        },
+        "android": {
+          "file": "brouhaha/0.103/brouhaha-v0.103-android.apk",
+          "size": 156770136,
+          "sha256": "e3fbc9e7047fcaed661dd5035c398d9d23d62e8bc34a4df1e1b1af2fe0d8ea9e"
+        },
+        "macos": {
+          "file": "brouhaha/0.103/brouhaha-v0.103-macos.zip",
+          "size": 189714157,
+          "sha256": "0dca0f9417454118961307a109d1941edee03dbf760f57e7079e39dc94687c7f"
+        }
+      }
+    },
+    {
       "version": "0.102",
       "date": "2026-12-31",
       "notes": "En duel, la même musique joue du début à la fin : elle ne baisse plus et ne change plus quand vient ton tour. Les monstres jouent maintenant à son tempo.\nLes musiques de la Mare, le premier lieu, reviennent dans toute la Tournée et dans la Nuit blanche.",
@@ -76,7 +100,7 @@
       "date": "2026-12-29",
       "notes": "Première version : compose ta fanfare de monstres, attends le bon moment et lance le concert. 92 cartes, 24 rivaux, la Nuit blanche et un défi chaque jour.",
       "milestone": false,
-      "available": true,
+      "available": false,
       "files": {
         "windows": {
           "file": "brouhaha/0.100/brouhaha-v0.100-windows-x64.exe",
