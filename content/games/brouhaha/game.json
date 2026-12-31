@@ -24,6 +24,30 @@
   },
   "versions": [
     {
+      "version": "0.102",
+      "date": "2026-12-31",
+      "notes": "En duel, la même musique joue du début à la fin : elle ne baisse plus et ne change plus quand vient ton tour. Les monstres jouent maintenant à son tempo.\nLes musiques de la Mare, le premier lieu, reviennent dans toute la Tournée et dans la Nuit blanche.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "brouhaha/0.102/brouhaha-v0.102-windows-x64.exe",
+          "size": 247167824,
+          "sha256": "5d861f419c5973ac17e25beea036e074a88b465ad1e99ec7ac756a89b144be33"
+        },
+        "android": {
+          "file": "brouhaha/0.102/brouhaha-v0.102-android.apk",
+          "size": 156770136,
+          "sha256": "d801bf854ff1731d848a8ca1199b067526e6e40e220c1e3338b8e43c45fa5672"
+        },
+        "macos": {
+          "file": "brouhaha/0.102/brouhaha-v0.102-macos.zip",
+          "size": 189714161,
+          "sha256": "9a9198daf6d56cac648fe6abc42fb2ac76dee74d0ea10a4c9380f88cbc494b7c"
+        }
+      }
+    },
+    {
       "version": "0.101",
       "date": "2026-12-29",
       "notes": "220 nouvelles musiques : chaque lieu a les siennes quand tu composes, et tes concerts gardent toute la place.",
