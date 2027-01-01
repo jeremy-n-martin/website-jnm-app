@@ -1,6 +1,9 @@
 // Alètheia, fil partagé. Tout texte venu du fil passe par textContent, jamais par innerHTML.
+// Téléphones dont le navigateur n'a plus été mis à jour (Android 11 d'origine, iPhone avant iOS 14).
+if (!Element.prototype.replaceChildren) Element.prototype.replaceChildren = function (...n) { while (this.lastChild) this.lastChild.remove(); this.append(...n); };
 const $ = (s, r = document) => r.querySelector(s);
-const FIL = 'https://dl.jnm.app/aletheia-fil/fil.js';
+const APPLI = window.Natif || null;      // la même page sert dans l'appli Android, qui va chercher et garde le fil elle-même
+const FIL = APPLI ? 'fil.js' : 'https://dl.jnm.app/aletheia-fil/fil.js';
 const TRACES = {
   une: 'M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z', direct: 'M13 2 4 14h7l-1 8 9-12h-7z', gardes: 'M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1z',
   cherche: 'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4', reglages: 'M4 7h9M19 7h1M4 17h1M11 17h9M16 4v6M8 14v6', sortir: 'M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5',
@@ -89,6 +92,7 @@ function carte(x) {
 }
 async function partager(x) {
   const d = x ? { title: x.t, text: x.t, url: x.u } : { title: 'Alètheia', text: "L'information du monde entier, en français.", url: 'https://jnm.app/aletheia/' };
+  if (APPLI) return APPLI.partager(d.title, x ? `${x.t}\n${x.u}` : `${d.text}\n${d.url}`);
   try { if (navigator.share) await navigator.share(d); else { await navigator.clipboard.writeText(x ? `${x.t}\n${x.u}` : d.url); dire('Lien copié.'); } } catch (e) { if (e.name !== 'AbortError') dire("Le partage n'a pas marché."); }
 }
 const vide = (t, p, ...b) => h('div', { class: 'vide' }, h('h2', {}, t), h('p', {}, p), b);
@@ -131,24 +135,25 @@ function remplir(zone) {
   else if (vue === 'cherche') zone.append(mot.trim().length > 1 ? vide('Aucun résultat', 'La recherche porte sur les deux derniers jours.') : vide('Cherche dans le fil', 'La recherche porte sur les titres des deux derniers jours.'));
   else zone.append(vide('Rien ici', 'Aucune nouvelle avec ces tags ces deux derniers jours.'));
 }
-async function actualiser() { const b = $('.rond[aria-label=Actualiser]'); b?.classList.add('tourne'); const avant = fil?.fait; await charger(); rendre(); if (souci) dire(souci); else if (fil.fait === avant) dire('Rien de nouveau depuis ' + depuis(fil.fait).replace("à l'instant", "l'instant") + '.'); }
+async function actualiser() { const b = $('.rond[aria-label=Actualiser]'); b?.classList.add('tourne'); const avant = fil?.fait; await charger(); rendre(); if (souci) dire(souci); else if (window.filGarde) dire('Pas de connexion. Voici le dernier fil gardé.'); else if (fil.fait === avant) dire('Rien de nouveau depuis ' + depuis(fil.fait).replace("à l'instant", "l'instant") + '.'); }
 
 function reglages() {
   const ligne = (k) => h('div', { class: 'poids f-' + famille(k) }, h('div', {}, h('b', {}, nomTag(k)), h('small', {}, TAGS[k][1])), h('div', { class: 'segments', role: 'group', 'aria-label': nomTag(k) },
     [['plus', 'Plus'], ['normal', 'Normal'], ['moins', 'Moins'], ['jamais', 'Jamais']].map(([v, n]) => h('button', { 'aria-pressed': String((poids[k] || 'normal') === v), onclick: (e) => { poids = { ...poids, [k]: v }; ecrire('poids', poids); for (const b of e.currentTarget.parentElement.children) b.setAttribute('aria-pressed', String(b === e.currentTarget)); } }, n))));
-  const theme = document.documentElement.dataset.theme || '';
+  let theme = ''; try { theme = localStorage.getItem('aletheia.theme') || ''; } catch {}
   const apparence = h('div', { class: 'segments', role: 'group', 'aria-label': 'Apparence' }, [['', "Comme l'appareil"], ['clair', 'Claire'], ['sombre', 'Sombre']].map(([v, n]) => h('button', { 'aria-pressed': String(theme === v), onclick: () => {
-    try { v ? localStorage.setItem('aletheia.theme', v) : localStorage.removeItem('aletheia.theme'); } catch {} if (v) document.documentElement.dataset.theme = v; else delete document.documentElement.dataset.theme; rendre(); } }, n)));
+    try { v ? localStorage.setItem('aletheia.theme', v) : localStorage.removeItem('aletheia.theme'); } catch {} habiller(); rendre(); } }, n)));
   const iphone = /iPhone|iPad/.test(navigator.userAgent);
   return [
-    !matchMedia('(display-mode: standalone)').matches && !navigator.standalone && h('section', { class: 'bloc' }, h('h2', {}, 'En faire une appli'), h('p', {}, iphone ? 'Dans Safari, touche le bouton Partager, puis « Sur l\'écran d\'accueil ».' : 'Sur Android, ouvre le menu ⋮ de Chrome, puis « Ajouter à l\'écran d\'accueil ». Sur iPhone, dans Safari, touche Partager, puis « Sur l\'écran d\'accueil ».')),
+    !APPLI && !matchMedia('(display-mode: standalone)').matches && !navigator.standalone && h('section', { class: 'bloc' }, h('h2', {}, 'En faire une appli'), h('p', {}, iphone ? 'Dans Safari, touche le bouton Partager, puis « Sur l\'écran d\'accueil ».' : 'Sur Android, ouvre le menu ⋮ de Chrome, puis « Ajouter à l\'écran d\'accueil ». Sur iPhone, dans Safari, touche Partager, puis « Sur l\'écran d\'accueil ».')),
     h('section', { class: 'bloc' }, h('h2', {}, 'Ma balance'), h('p', { class: 'note' }, 'Ce qui pèse dans « À la une ». Au départ, les sciences et l\'IA passent devant. « Jamais » retire le tag.'), h('div', { class: 'balance' }, Object.keys(TAGS).map(ligne))),
     h('section', { class: 'bloc' }, h('h2', {}, 'Apparence'), apparence),
+    APPLI && h('section', { class: 'bloc' }, h('h2', {}, 'Alètheia sur ton PC'), h('p', {}, APPLI.associe() ? 'Ce téléphone est associé à ton PC.' : "Facultatif. Si tu as installé la version Windows, associe ce téléphone pour lire aussi ses articles complets."), h('a', { class: 'bouton clair', href: '/index.html' }, APPLI.associe() ? 'Ouvrir le fil de mon PC' : 'Associer mon PC')),
     h('section', { class: 'bloc' }, h('h2', {}, 'À savoir'),
       h('p', {}, "Les titres étrangers sont traduits et les phrases sont écrites par une IA. Elle peut se tromper : pour une information qui compte, ouvre l'original."),
       h('p', {}, 'Les articles appartiennent à leurs journaux. Alètheia affiche un titre, une phrase et le lien.'),
       h('p', {}, 'Tes tags, tes réglages et tes articles enregistrés restent sur cet appareil. Aucun compte, aucune pub, aucun suivi.'),
-      h('p', {}, h('a', { class: 'souligne', href: '/jeux/ameliorations/?jeu=aletheia#proposer' }, 'Signaler une erreur ou demander un retrait')))].filter(Boolean);
+      h('p', {}, h('a', { class: 'souligne', href: 'https://jnm.app/jeux/ameliorations/?jeu=aletheia#proposer' }, 'Signaler une erreur ou demander un retrait')))].filter(Boolean);
 }
 
 function aller() { const v = location.hash.slice(1); vue = VUES.some((x) => x[0] === v) ? v : 'une'; montrees = 30; rendre(); scrollTo(0, 0); }
@@ -156,5 +161,5 @@ addEventListener('hashchange', aller);
 // Retour sur la page après un moment : on reprend le fil, sans bouger ce qui est en train d'être lu.
 let vuLe = Date.now();
 document.addEventListener('visibilitychange', async () => { if (document.hidden) { vuLe = Date.now(); return; } if (Date.now() - vuLe > 600000) { await charger(); if (scrollY < 300) rendre(); } });
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+if (!APPLI && 'serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 aller(); charger().then(rendre);
