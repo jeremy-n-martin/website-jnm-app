@@ -3,7 +3,7 @@
   "type": "application",
   "source": "aletheia",
   "tagline": "Un fil d'information en français : 105 sources du monde entier, à lire sur ton téléphone ou sur ton PC.",
-  "summary": "Alètheia relève 105 sources : presse française et étrangère, revues scientifiques, laboratoires d'IA, comptes Bluesky et Mastodon. Tout arrive dans **un seul fil, traduit en français**, et chaque article garde son lien vers l'original.\n\nChaque nouvelle porte un tag. L'IA en a cinq, les maths et la physique sont dans *Principia*, la biologie et la médecine dans *Vivant*, l'espace dans *Cosmos*. Au départ, **les sciences et l'IA passent devant**. Tu règles ensuite le poids de chaque tag, ou tu en retires un.\n\n**Sur Android, installe et lis.** L'appli ouvre le fil en ligne : pas de compte, pas de code, pas de PC à brancher. Chaque sujet a un titre, une phrase et le lien vers l'article d'origine. Les comptes Bluesky et Mastodon n'y sont pas. Le fil est relevé et traduit par l'ordinateur de l'auteur : quand il est éteint, tu lis le dernier fil envoyé, et l'appli dit de quand il date. Sans réseau, elle montre le dernier fil téléchargé. La traduction est faite par une IA, qui peut se tromper.\n\n**Sur Windows, tu as ton propre fil**, relevé et traduit par ton PC, avec plus de fonctions :\n\n- **Regroupement** : quand plusieurs rédactions parlent du même fait, tu vois un seul sujet, avec toutes ses versions.\n- **Faire le point** : un résumé du sujet où chaque phrase renvoie à sa source.\n- **Peu repris** : les nouvelles importantes que les rédactions françaises suivies ont peu traitées.\n- **Tes sources** : ajoute un site, un flux ou un compte, masque ceux que tu ne veux plus.\n\nLa traduction se fait sur ton PC, sans compte ni abonnement. Au premier lancement, Alètheia te propose de télécharger son IA, Gemma 4 de Google : 5,3 Go, une seule fois. Une carte graphique avec au moins 4 Go de mémoire libre est conseillée. Sans elle, compte deux ou trois articles par minute, moins si le PC est occupé. L'IA peut se tromper : pour une information qui compte, ouvre l'original.\n\n**Tu peux relier les deux.** Depuis les réglages de la version Windows, associe ton téléphone sur le même Wi-Fi : l'appli affiche alors le fil de ton PC. Si le pare-feu de Windows pose la question, autorise l'accès sur les réseaux privés.\n\nX n'est pas dans les sources : il n'offre pas d'accès libre à ses messages.",
+  "summary": "Alètheia relève 105 sources : presse française et étrangère, revues scientifiques, laboratoires d'IA, comptes Bluesky et Mastodon. Tout arrive dans **un seul fil, traduit en français**, et chaque article garde son lien vers l'original.\n\nChaque nouvelle porte un tag. L'IA en a cinq, les maths et la physique sont dans *Principia*, la biologie et la médecine dans *Vivant*, l'espace dans *Cosmos*. Au départ, **les sciences et l'IA passent devant**. Tu règles ensuite le poids de chaque tag, ou tu en retires un.\n\n**Sur Android, installe et lis.** L'appli ouvre le fil en ligne : pas de compte, pas de code, pas de PC à brancher. Chaque sujet a un titre, une phrase et le lien vers l'article d'origine. Sur beaucoup d'entre eux, le bouton **En savoir plus** ouvre un court résumé écrit par l'IA, avec parfois un mot difficile expliqué. Quand un journal refuse que les IA lisent ses articles, le résumé ne se sert que de la présentation qu'il diffuse lui-même. Les comptes Bluesky et Mastodon n'y sont pas. Le fil est relevé et traduit par l'ordinateur de l'auteur : quand il est éteint, tu lis le dernier fil envoyé, et l'appli dit de quand il date. Sans réseau, elle montre le dernier fil téléchargé. La traduction est faite par une IA, qui peut se tromper.\n\n**Sur Windows, tu as ton propre fil**, relevé et traduit par ton PC, avec plus de fonctions :\n\n- **Regroupement** : quand plusieurs rédactions parlent du même fait, tu vois un seul sujet, avec toutes ses versions.\n- **Faire le point** : un résumé du sujet où chaque phrase renvoie à sa source.\n- **Peu repris** : les nouvelles importantes que les rédactions françaises suivies ont peu traitées.\n- **Tes sources** : ajoute un site, un flux ou un compte, masque ceux que tu ne veux plus.\n\nLa traduction se fait sur ton PC, sans compte ni abonnement. Au premier lancement, Alètheia te propose de télécharger son IA, Gemma 4 de Google : 5,3 Go, une seule fois. Une carte graphique avec au moins 4 Go de mémoire libre est conseillée. Sans elle, compte deux ou trois articles par minute, moins si le PC est occupé. L'IA peut se tromper : pour une information qui compte, ouvre l'original.\n\n**Tu peux relier les deux.** Depuis les réglages de la version Windows, associe ton téléphone sur le même Wi-Fi : l'appli affiche alors le fil de ton PC. Si le pare-feu de Windows pose la question, autorise l'accès sur les réseaux privés.\n\nX n'est pas dans les sources : il n'offre pas d'accès libre à ses messages.",
   "controls": "- J et K : article suivant et précédent.\n- Entrée : ouvrir. E : enregistrer. O : voir l'original.\n- / : chercher. Échap : retour.",
   "genres": [
     "Application",
@@ -23,6 +23,25 @@
   },
   "androidCert": "46d7997f55f8db3bc82181b3fc38a371ddcd4757049066c07e0e944e606c09d7",
   "versions": [
+    {
+      "version": "0.103",
+      "date": "2027-01-01",
+      "notes": "Android : un bouton « En savoir plus » ouvre un court résumé écrit par l'IA, lisible même sans réseau.\n\nWindows : l'IA se lance et se ferme mieux quand le PC est très occupé.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "aletheia/0.103/aletheia-v0.103-windows-x64.exe",
+          "size": 23479830,
+          "sha256": "af6e9f25bf795303b0e6fbc172750bbc0b7fbf53dc9f131a7acd0848ae31c15c"
+        },
+        "android": {
+          "file": "aletheia/0.103/aletheia-v0.103-android.apk",
+          "size": 87489,
+          "sha256": "15d667c82c0621dd8f087cd7d16379762c77441fb1fc1ff0f123a2f56a0fd4a0"
+        }
+      }
+    },
     {
       "version": "0.102",
       "date": "2027-01-01",
