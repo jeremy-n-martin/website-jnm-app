@@ -29,7 +29,7 @@ function asset(path) {
 // Captures montrées dans le carrousel d'une fiche (les suivantes sont ignorées).
 const MAX_SHOTS = 3;
 
-const STATIC = ['index.html', '404.html', 'CNAME', 'favicon.ico', 'profile.png', 'script.js', 'styles.css', 'icons', 'images', 'assets'];
+const STATIC = ['index.html', '404.html', 'CNAME', 'favicon.ico', 'profile.png', 'script.js', 'styles.css', 'icons', 'images', 'assets', 'aletheia'];
 
 const PLATFORMS = {
     windows: { label: 'Windows', detail: 'Windows 10 / 11 · 64 bits' },
