@@ -46,8 +46,10 @@ const lien = (u) => /^https?:\/\//i.test(u) ? u : '#';
 const simple = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’']/g, ' ');
 
 // ---------- données ----------
-window.recevoirFil = (d) => { if (d && Array.isArray(d.sujets)) neuf = d; };
-window.recevoirArticles = (d) => { if (d && d.a) articles = d.a; };
+// Espaces insécables du français : jamais un « : » ou un « ? » seul en début de ligne.
+const colle = (o) => typeof o === 'string' ? (/^https?:/.test(o) ? o : o.replace(/ (?=[:;?!»%€])/g, '\u00a0').replace(/« /g, '«\u00a0')) : Array.isArray(o) ? o.map(colle) : o && typeof o === 'object' ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, colle(v)])) : o;
+window.recevoirFil = (d) => { if (d && Array.isArray(d.sujets)) neuf = { ...d, sujets: colle(d.sujets) }; };
+window.recevoirArticles = (d) => { if (d && d.a) articles = colle(d.a); };
 function chercher(nom, delai) {
   return new Promise((fini) => {
     const s = document.createElement('script'), fin = (r) => { s.remove(); clearTimeout(t); fini(r); }, t = setTimeout(() => fin('lent'), delai);
