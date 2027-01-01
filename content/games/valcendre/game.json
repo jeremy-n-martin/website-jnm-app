@@ -23,6 +23,30 @@
   },
   "versions": [
     {
+      "version": "0.003",
+      "date": "2027-01-01",
+      "notes": "Au doigt, toutes les listes (matérias, options, collection, wiki…) défilent maintenant depuis n'importe quel point, même posé sur une carte, et ne reviennent plus en arrière toutes seules. Au village, chaque niveau de bâtiment se construit en trois travaux visibles et le prochain achat est affiché. Le Gardien de la crypte est un peu plus résistant.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "valcendre/0.003/valcendre-v0.003-windows-x64.exe",
+          "size": 232969360,
+          "sha256": "435e431923825aad62eac4e2326d524545de96a63e08f2282649ff8a67af4295"
+        },
+        "android": {
+          "file": "valcendre/0.003/valcendre-v0.003-android.apk",
+          "size": 141221418,
+          "sha256": "77d57e6544de3cbdaa52a2c4c905c240bf441a0f2b72db5277e7e07cfb66f2be"
+        },
+        "macos": {
+          "file": "valcendre/0.003/valcendre-v0.003-macos.zip",
+          "size": 172217083,
+          "sha256": "8d09d9104ca55308024547ce692e0a07c9184983633db2793b454f52945e2e15"
+        }
+      }
+    },
+    {
       "version": "0.002",
       "date": "2026-12-30",
       "notes": "Première version publique : relève Valcendre avec l'or du donjon, une équipe de quatre mercenaires à la fois. Plus de 220 musiques t'accompagnent, différentes pour chaque lieu, chaque région et chaque boss.",
