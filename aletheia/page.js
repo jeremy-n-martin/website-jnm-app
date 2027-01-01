@@ -7,7 +7,7 @@ const FIL = APPLI ? 'fil.js' : 'https://dl.jnm.app/aletheia-fil/fil.js';
 const TRACES = {
   une: 'M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z', direct: 'M13 2 4 14h7l-1 8 9-12h-7z', gardes: 'M6 3h12a1 1 0 0 1 1 1v17l-7-5-7 5V4a1 1 0 0 1 1-1z',
   cherche: 'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4', reglages: 'M4 7h9M19 7h1M4 17h1M11 17h9M16 4v6M8 14v6', sortir: 'M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5',
-  envoyer: 'M12 15V3M7.5 7.500 12 3l4.500 4.500M5 12v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7', relire: 'M20 11a8 8 0 1 0-2 6M20 5v6h-6', fil: 'M8 6h12M8 12h12M8 18h12M4 6v.01M4 12v.01M4 18v.01',
+  envoyer: 'M12 15V3M7.5 7.500 12 3l4.500 4.500M5 12v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7', plus: 'M12 3.500l1.900 5.100 5.100 1.900-5.100 1.900L12 17.500l-1.900-5.100L5 10.500l5.100-1.900zM19 16v5M16.500 18.500h5', relire: 'M20 11a8 8 0 1 0-2 6M20 5v6h-6', fil: 'M8 6h12M8 12h12M8 18h12M4 6v.01M4 12v.01M4 18v.01',
 };
 const VUES = [['une', 'À la une'], ['direct', 'En direct'], ['cherche', 'Chercher'], ['gardes', 'Enregistrés'], ['reglages', 'Réglages']];
 const IA = ['modeles', 'agents', 'recherche', 'puces', 'ia_societe'];
@@ -63,7 +63,7 @@ function liste() {
   let L = fil?.sujets || [];
   if (vue === 'cherche') {
     const M = simple(mot).split(/\s+/).filter((m) => m.length > 1);
-    return M.length ? L.filter((x) => { const t = simple([x.t, x.d, x.n, nomTag(x.g), ...(x.x || []).flatMap((a) => [a.t, a.n])].join(' ')); return M.every((m) => t.includes(m)); }).sort((a, b) => b.h - a.h) : [];
+    return M.length ? L.filter((x) => { const t = simple([x.t, x.d, x.n, nomTag(x.g), ...(x.r?.p || []), ...(x.x || []).flatMap((a) => [a.t, a.n])].join(' ')); return M.every((m) => t.includes(m)); }).sort((a, b) => b.h - a.h) : [];
   }
   L = L.filter(dansChoix);
   return vue === 'direct' ? [...L].sort((a, b) => b.h - a.h) : L.filter((x) => choix.size || note(x) > 0).sort((a, b) => note(b) - note(a));
@@ -81,11 +81,19 @@ function carte(x) {
   });
   const versions = h('ul', { class: 'versions', hidden: true }, autres.map((a) => h('li', {}, h('a', { href: lien(a.u), target: '_blank', rel: 'noopener noreferrer' }, h('b', {}, a.n), h('small', {}, ' · ' + depuis(a.h)), h('span', {}, a.t)))));
   const ouvre = autres.length > 0 && h('button', { class: 'acte', 'aria-expanded': 'false', onclick: (e) => { const b = e.currentTarget, o = versions.hidden; versions.hidden = !o; b.setAttribute('aria-expanded', String(o)); } }, ico('fil'), pl(autres.length + 1, 'rédaction'));
-  const u = lien(x.u);
+  const u = lien(x.u), r = x.r && Array.isArray(x.r.p) && x.r.p.length ? x.r : null;
+  // Le texte du bouton est arrivé avec le fil : il s'ouvre sur place, même sans réseau ni PC allumé.
+  const plus = r && h('div', { class: 'plus', hidden: true, id: 'r' + x.i }, h('ul', {}, r.p.map((p) => h('li', {}, p))),
+    r.m && h('p', { class: 'terme' }, h('b', {}, r.m[0]), ' : ' + r.m[1]),
+    h('p', { class: 'note' }, (r.de ? `Résumé écrit par une IA à partir de l'article de ${r.de}.` : 'Résumé écrit par une IA à partir des présentations publiées par les journaux.') + ' Elle peut se tromper.'),
+    h('a', { class: 'bouton clair', href: u, target: '_blank', rel: 'noopener noreferrer' }, "Lire l'article sur " + x.n, ico('sortir')));
+  const bp = r && h('button', { class: 'savoir', 'aria-expanded': 'false', 'aria-controls': 'r' + x.i }, ico('plus'), h('span', {}, 'En savoir plus'));
+  const deplier = () => { const o = plus.hidden; plus.hidden = !o; bp.setAttribute('aria-expanded', String(o)); bp.lastChild.textContent = o ? 'Réduire' : 'En savoir plus'; };
+  if (bp) bp.addEventListener('click', deplier);
   return h('article', { class: 'carte f-' + famille(x.g) }, initiales(x.n), h('div', {},
     h('p', { class: 'qui' }, h('b', {}, x.n), h('span', {}, ' · ' + depuis(x.h)), x.l && x.l !== 'fr' && h('span', { class: 'langue' }, 'Traduit ' + (LANGUES[x.l] || ''))),
-    h('h2', { class: 'titre' }, h('a', { href: u, target: '_blank', rel: 'noopener noreferrer' }, x.t)),
-    x.d && h('p', { class: 'chapeau' }, x.d),
+    h('h2', { class: 'titre' }, r ? h('button', { onclick: deplier }, x.t) : h('a', { href: u, target: '_blank', rel: 'noopener noreferrer' }, x.t)),
+    x.d && h('p', { class: 'chapeau' }, x.d), bp, plus,
     h('div', { class: 'actes' }, h('span', { class: 'marque-tag' }, nomTag(x.g)), ouvre, h('span', { class: 'pousse' }), bs,
       h('button', { class: 'acte', 'aria-label': 'Partager', title: 'Partager', onclick: () => partager(x) }, ico('envoyer')),
       h('a', { class: 'acte', href: u, target: '_blank', rel: 'noopener noreferrer', 'aria-label': "Lire l'original", title: "Lire l'original" }, ico('sortir'))), versions));
@@ -150,8 +158,8 @@ function reglages() {
     h('section', { class: 'bloc' }, h('h2', {}, 'Apparence'), apparence),
     APPLI && h('section', { class: 'bloc' }, h('h2', {}, 'Alètheia sur ton PC'), h('p', {}, APPLI.associe() ? 'Ce téléphone est associé à ton PC.' : "Facultatif. Si tu as installé la version Windows, associe ce téléphone pour lire aussi ses articles complets."), h('a', { class: 'bouton clair', href: '/index.html' }, APPLI.associe() ? 'Ouvrir le fil de mon PC' : 'Associer mon PC')),
     h('section', { class: 'bloc' }, h('h2', {}, 'À savoir'),
-      h('p', {}, "Les titres étrangers sont traduits et les phrases sont écrites par une IA. Elle peut se tromper : pour une information qui compte, ouvre l'original."),
-      h('p', {}, 'Les articles appartiennent à leurs journaux. Alètheia affiche un titre, une phrase et le lien.'),
+      h('p', {}, "Les titres étrangers sont traduits, et les phrases et les résumés sont écrits par une IA. Elle peut se tromper : pour une information qui compte, ouvre l'original."),
+      h('p', {}, 'Les articles appartiennent à leurs journaux. Alètheia affiche un titre, une phrase, parfois un court résumé, et le lien. Quand un journal refuse que les IA lisent ses articles, le résumé ne se sert que de la présentation qu\'il diffuse lui-même.'),
       h('p', {}, 'Tes tags, tes réglages et tes articles enregistrés restent sur cet appareil. Aucun compte, aucune pub, aucun suivi.'),
       h('p', {}, h('a', { class: 'souligne', href: 'https://jnm.app/jeux/ameliorations/?jeu=aletheia#proposer' }, 'Signaler une erreur ou demander un retrait')))].filter(Boolean);
 }
