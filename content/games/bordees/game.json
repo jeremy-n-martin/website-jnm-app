@@ -64,9 +64,9 @@
           "sha256": "c99377675be3b67d789cdf6f99a0ea42bac0506df7ab64ddeda332bae6ba3fac"
         },
         "macos": {
-          "file": "bordees/0.001/bordees-v0.001-macos-r2.zip",
-          "size": 261538681,
-          "sha256": "71ece71fdba847ee11492643e505701483a1c431cd1f718e04e04b8f870aab05"
+          "file": "bordees/0.001/bordees-v0.001-macos-r3.zip",
+          "size": 261538481,
+          "sha256": "8a120b2580c2fcecd451aa36719bc4d812cb63c0102c11fbae265281a0abe62c"
         }
       }
     }

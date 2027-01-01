@@ -4,6 +4,8 @@ Pourquoi : un « é » s'écrit de deux façons (NFC ou NFD). En décompressant,
 fichier « Resources/Florilège.pck » n'est alors plus celui du sceau, et macOS dit « endommagé », sans recours.
 Remède : rien que de l'ASCII à l'intérieur de l'app (exécutable et .pck), puis sceau recalculé. Le contenu du jeu ne
 change pas d'un octet, et le nom affiché (CFBundleName, nom du .app) garde ses accents.
+Second cas : des droits cochés à l'export (JIT…) sont mal encodés par Godot, et macOS 26 tue le jeu au lancement.
+Un jeu en GDScript n'en a pas besoin : la réparation les vide, comme dans les autres jeux.
 
     python macapp.py controle <zip> [...]      code 1 si une app serait refusée
     python macapp.py repare <zip> <zip neuf>   n'écrit rien s'il n'y a rien à réparer
@@ -56,6 +58,14 @@ def lire(chemin):
     return z, app, {i.filename[len(app) + 1:]: i for i in infos}
 
 
+DROITS_VIDES = b'<?xml version="1.0" encoding="UTF-8"?>\n<plist version="1.0">\n<dict>\n</dict>\n</plist>\n'
+
+
+def droits_casses(b):
+    """Vrai si les droits (bloc 7) ne sont pas vides : Godot écrit alors un DER que macOS 26 refuse."""
+    return any(t == 7 and b[p + 8:p + n] != b'1\0' for debut, _ in architectures(b) for t, p, n in (signature(b, debut) or (0, []))[1])
+
+
 def controle(chemin):
     z, app, f = lire(chemin)
     pb = []
@@ -82,6 +92,8 @@ def controle(chemin):
     hors = (exe, 'Contents/Info.plist', 'Contents/PkgInfo')
     pb += ['non scellé : ' + n for n in f if n not in hors and '/_CodeSignature/' not in n and n[9:] not in scelles]
     b = z.read(f[exe])
+    if droits_casses(b):
+        pb.append('droits mal encodés (refusés par macOS 26)')
     for debut, _ in architectures(b):
         s = signature(b, debut)
         if not s:
@@ -104,26 +116,37 @@ def controle(chemin):
 
 
 def repare(entree, sortie):
-    """Renomme en ASCII l'intérieur de l'app et recalcule le sceau. Renvoie les renommages."""
+    """Renomme en ASCII l'intérieur de l'app, vide les droits mal encodés et recalcule le sceau. Renvoie les changements."""
     z, app, f = lire(entree)
     noms = {n: ascii_(n) for n in f}
     changes = {a: b for a, b in noms.items() if a != b}
-    if not changes:
+    info = z.read(f['Contents/Info.plist'])
+    exe = 'Contents/MacOS/' + plistlib.loads(info)['CFBundleExecutable']
+    b = bytearray(z.read(f[exe]))
+    droits = droits_casses(b)
+    if not changes and not droits:
         return {}
     if len(set(noms.values())) != len(noms):
         raise SystemExit('deux fichiers auraient le même nom sans accents')
-    info = plistlib.loads(z.read(f['Contents/Info.plist']))
-    exe = 'Contents/MacOS/' + info['CFBundleExecutable']
+    info = plistlib.loads(info)
     info['CFBundleExecutable'] = ascii_(info['CFBundleExecutable'])
     info = plistlib.dumps(info)
     sceau = plistlib.loads(z.read(f['Contents/_CodeSignature/CodeResources']))
     for k in ('files', 'files2'):
         sceau[k] = {ascii_(n): v for n, v in sceau[k].items()}
     sceau = plistlib.dumps(sceau)
-    b = bytearray(z.read(f[exe]))
     for debut, _ in architectures(b):
-        for d in repertoires(b, signature(b, debut)[1]):
-            for n, source in ((1, info), (3, sceau)):
+        blocs = signature(b, debut)[1]
+        sources = [(1, info), (3, sceau)]
+        for t, p, n in blocs if droits else []:
+            if t == 5:    # même longueur : le texte vide est complété par des espaces
+                b[p + 8:p + n] = DROITS_VIDES.ljust(n - 8)
+                sources.append((5, bytes(b[p:p + n])))
+            elif t == 7:  # DER d'une liste vide, le reste du bloc est mis à zéro
+                b[p + 4:p + n] = (struct.pack('>I', 10) + b'1\0').ljust(n - 4, b'\0')
+                sources.append((7, bytes(b[p:p + 10])))
+        for d in repertoires(b, blocs):
+            for n, source in sources:
                 b[d['h'] - n * d['hs']:d['h'] - (n - 1) * d['hs']] = d['H'](source).digest()
     neufs = {'Contents/Info.plist': info, 'Contents/_CodeSignature/CodeResources': sceau, exe: bytes(b)}
     tmp = sortie + '.tmp'
@@ -144,6 +167,8 @@ def repare(entree, sortie):
         os.remove(tmp)
         raise SystemExit('réparation refusée : ' + ' | '.join(reste))
     os.replace(tmp, sortie)
+    if droits:
+        changes['droits mal encodés'] = 'droits vides'
     return changes
 
 
