@@ -103,7 +103,7 @@ window.MEDIAS = {
         h('ul', {}, x.vus.map(([n, g, note]) => h('li', {}, n, note && h('small', {}, note)))), x.p && h('p', {}, x.p), h('p', { class: 'note' }, 'Vérifié : ' + x.le + ' · ', h('a', { class: 'souligne', href: x.s, target: '_blank', rel: 'noopener noreferrer' }, 'source')))]));
       const dessin = svg('svg', { viewBox: `0 ${haut} ${W} ${H}`, width: W, height: H, role: 'group', 'aria-label': 'Propriétaires de médias, un cercle par propriétaire' });
       for (const q of P) {
-        const c = q.de.c || q.de.n, mots = c.length > 7 && c.includes(' ') ? [c.slice(0, c.indexOf(' ')), c.slice(c.indexOf(' ') + 1)] : [c], t = Math.max(8.5, Math.min(17, q.r * 3.1 / Math.max(...mots.map((m) => m.length + .6), 4)));
+        const c = q.de.c || q.de.n, mots = c.length > 7 && c.includes(' ') ? [c.slice(0, c.indexOf(' ')), c.slice(c.indexOf(' ') + 1)] : [c], t = Math.max(8.5, Math.min(17, q.r * (mots.length > 1 ? .46 : .62), q.r * 3.1 / Math.max(...mots.map((m) => m.length + .6), 4)));
         const g = svg('g', { class: 'bulle k-' + q.de.k, role: 'button', tabindex: 0, 'aria-label': `${q.de.n}, ${q.nb || q.de.nb} médias` }, svg('circle', { cx: q.x, cy: q.y, r: q.r }),
           ...mots.map((m, i) => svg('text', { x: q.x, y: q.y + t * (i - mots.length / 2 + .55), 'font-size': t }, m)), svg('text', { class: 'nb', x: q.x, y: q.y + t * (mots.length / 2 + .75), 'font-size': Math.max(9, t * .86) }, q.de.nb));
         const voir = () => { const f = fiches.get(q.de); f.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); f.focus({ preventScroll: true }); };
