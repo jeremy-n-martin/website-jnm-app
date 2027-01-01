@@ -25,7 +25,7 @@
     {
       "version": "0.002",
       "date": "2026-12-29",
-      "notes": "Tout est redessiné : navires, capitaines, cartes et carte marine. Tu choisis ta carte en secret, puis les deux se révèlent. Nouveaux : leçon jouable, 24 cartes à collectionner, rencontres en mer et figures de proue. En réseau, mettez à jour les deux appareils.",
+      "notes": "Tout est redessiné : navires, capitaines, cartes et carte marine. Tu choisis ta carte en secret, puis les deux se révèlent. Nouveaux : leçon jouable, 24 cartes à collectionner, rencontres en mer et figures de proue. En réseau, mettez à jour les deux appareils.\n\nMac : paquet réparé le 1er janvier 2027. Si ton Mac affichait « endommagé », télécharge le jeu à nouveau.",
       "milestone": false,
       "available": true,
       "files": {
@@ -40,9 +40,9 @@
           "sha256": "e24fca7770777d348ee7f0936a7a5544a120762731b78be059680f919b8703b2"
         },
         "macos": {
-          "file": "bordees/0.002/bordees-v0.002-macos.zip",
-          "size": 273888105,
-          "sha256": "eaf71259be2257f663469cc2dde291d65af4a19481d84706343e19ec6eb3eb3d"
+          "file": "bordees/0.002/bordees-v0.002-macos-r2.zip",
+          "size": 273888085,
+          "sha256": "816c2593b8fb826b5a350dd6e626ea3e399945e71781fdd44c227543463abfc7"
         }
       }
     },
@@ -64,9 +64,9 @@
           "sha256": "c99377675be3b67d789cdf6f99a0ea42bac0506df7ab64ddeda332bae6ba3fac"
         },
         "macos": {
-          "file": "bordees/0.001/bordees-v0.001-macos.zip",
-          "size": 261538686,
-          "sha256": "5a9df2dffe21c2a5c7655a49bf159e613eac25a78553905d04a75970c9720d11"
+          "file": "bordees/0.001/bordees-v0.001-macos-r2.zip",
+          "size": 261538681,
+          "sha256": "71ece71fdba847ee11492643e505701483a1c431cd1f718e04e04b8f870aab05"
         }
       }
     }

@@ -25,7 +25,7 @@
     {
       "version": "0.005",
       "date": "2026-12-30",
-      "notes": "Première version en ligne : 48 énigmes en six mondes, des défis qui changent chaque jour, un tutoriel en sept chapitres, un mode libre où tu bâtis ton donjon, et 220 musiques qui suivent ta partie.",
+      "notes": "Première version en ligne : 48 énigmes en six mondes, des défis qui changent chaque jour, un tutoriel en sept chapitres, un mode libre où tu bâtis ton donjon, et 220 musiques qui suivent ta partie.\n\nMac : paquet réparé le 1er janvier 2027. Si ton Mac affichait « endommagé », télécharge le jeu à nouveau.",
       "milestone": false,
       "available": true,
       "files": {
@@ -40,9 +40,9 @@
           "sha256": "8999f5da49835c401d43d00b5592a519c947b0399f2ef06f9f4c7c9261744ca7"
         },
         "macos": {
-          "file": "trefonds/0.005/trefonds-v0.005-macos.zip",
-          "size": 157765419,
-          "sha256": "eca333e8f3f8bcb0d9cf3ed8b0540fcb741e4c58d787c5a3f050931544cb8acf"
+          "file": "trefonds/0.005/trefonds-v0.005-macos-r2.zip",
+          "size": 157765406,
+          "sha256": "1f88286c28b48f76e6ab4d9189a0269580af37263a6b93201ade7c2ee0a122e5"
         }
       }
     }

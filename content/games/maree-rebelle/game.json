@@ -25,7 +25,7 @@
     {
       "version": "0.004",
       "date": "2026-12-30",
-      "notes": "Première version en ligne : 25 niveaux, six leçons, la Traversée et plus de 220 musiques qui suivent ta partie. Pousse les navires, retourne les forts et rallie les équipages à bout.",
+      "notes": "Première version en ligne : 25 niveaux, six leçons, la Traversée et plus de 220 musiques qui suivent ta partie. Pousse les navires, retourne les forts et rallie les équipages à bout.\n\nMac : paquet réparé le 1er janvier 2027. Si ton Mac affichait « endommagé », télécharge le jeu à nouveau.",
       "milestone": false,
       "available": true,
       "files": {
@@ -40,9 +40,9 @@
           "sha256": "46f1813de28db4351a28e6386e4fe151e26515b2c0b65ee71ef6231c0db8329c"
         },
         "macos": {
-          "file": "maree-rebelle/0.004/maree-rebelle-v0.004-macos.zip",
-          "size": 154485184,
-          "sha256": "2947cd17d18e68533c6b22ae211c23333b5242d38349b93da78604d9ee53a38e"
+          "file": "maree-rebelle/0.004/maree-rebelle-v0.004-macos-r2.zip",
+          "size": 154485176,
+          "sha256": "d7c4c21ddb7a23594a9979d277f263b5b20bf380fca8affd86c6feeb03415f33"
         }
       }
     }

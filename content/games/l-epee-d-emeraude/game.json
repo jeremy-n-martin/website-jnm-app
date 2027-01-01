@@ -25,7 +25,7 @@
     {
       "version": "1.000",
       "date": "2026-12-30",
-      "notes": "Première version : pars avec Elian explorer un village, une forêt et leurs donjons, au son de plus de 200 musiques.",
+      "notes": "Première version : pars avec Elian explorer un village, une forêt et leurs donjons, au son de plus de 200 musiques.\n\nMac : paquet réparé le 1er janvier 2027. Si ton Mac affichait « endommagé », télécharge le jeu à nouveau.",
       "milestone": false,
       "available": true,
       "files": {
@@ -40,9 +40,9 @@
           "sha256": "8196064d2f4a1d3852366f27e45f5c58172db78dd21927486ecbb29c92b9d3b0"
         },
         "macos": {
-          "file": "l-epee-d-emeraude/1.000/l-epee-d-emeraude-v1.000-macos.zip",
-          "size": 156177858,
-          "sha256": "88fd8ce4c3ce23953d18af9af0ccdf32d3f2c8fc863eb085c5fdd546b1bea57a"
+          "file": "l-epee-d-emeraude/1.000/l-epee-d-emeraude-v1.000-macos-r2.zip",
+          "size": 156177841,
+          "sha256": "fe1c08cd1043b1366dbda9c61f19ff29a2ecf4b741e6d9d2cca7441304540ba6"
         }
       }
     }

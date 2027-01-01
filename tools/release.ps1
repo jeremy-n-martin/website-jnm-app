@@ -460,11 +460,15 @@ function Invoke-Build {
             }
             'macos' {
                 if ($main.Extension -ne '.zip') { Fail "macos : attendu un .zip, reçu $($main.Name)" }
-                $zip = [IO.Compression.ZipFile]::OpenRead($main.FullName)
-                try {
-                    if (-not ($zip.Entries | Where-Object FullName -match '\.app/Contents/MacOS/')) { Fail 'macos : le zip ne contient pas de .app' }
-                    if (-not ($zip.Entries | Where-Object FullName -match '\.app/Contents/_CodeSignature/CodeResources$')) { Fail 'macos : app non signée, elle ne s''ouvrira pas sur un Mac Apple Silicon. Lance « doctor ».' }
-                } finally { $zip.Dispose() }
+                # Un accent dans l'app (Resources/Florilège.pck) casse le sceau à la décompression sur Mac : « endommagé ».
+                # macapp.py passe l'intérieur en ASCII, recalcule le sceau, puis contrôle la signature octet par octet.
+                $macapp = Join-Path $PSScriptRoot 'macapp.py'
+                $fixed = Join-Path $stage "$slug-macos-fixed.zip"
+                & python $macapp repare $main.FullName $fixed | ForEach-Object { Info $_ }
+                if ($LASTEXITCODE -ne 0) { Fail 'macos : réparation des noms accentués impossible. Rien n''est publié.' }
+                if (Test-Path $fixed) { Move-Item $fixed $main.FullName -Force }
+                & python $macapp controle $main.FullName | ForEach-Object { Info $_ }
+                if ($LASTEXITCODE -ne 0) { Fail 'macos : un Mac refuserait cette app (« endommagée »). Lance « doctor », puis recommence.' }
                 $name = "$slug-v$ver-macos.zip"; Move-Item $main.FullName (Join-Path $stage $name)
             }
         }

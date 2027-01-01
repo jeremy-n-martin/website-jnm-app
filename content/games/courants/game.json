@@ -51,7 +51,7 @@
       "date": "2026-10-28",
       "notes": "",
       "milestone": false,
-      "available": true,
+      "available": false,
       "files": {
         "macos": {
           "file": "courants/0.004/courants-v0.004-macos.zip",

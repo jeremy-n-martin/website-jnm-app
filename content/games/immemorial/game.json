@@ -30,7 +30,7 @@
     {
       "version": "0.003",
       "date": "2026-12-30",
-      "notes": "Le jeu s'appelle maintenant Immémorial. Un nouvel écran titre t'accueille : le Gardien de pierre veille sur sa gemme. Tes parties sont conservées.",
+      "notes": "Le jeu s'appelle maintenant Immémorial. Un nouvel écran titre t'accueille : le Gardien de pierre veille sur sa gemme. Tes parties sont conservées.\n\nMac : paquet réparé le 1er janvier 2027. Si ton Mac affichait « endommagé », télécharge le jeu à nouveau.",
       "milestone": false,
       "available": true,
       "files": {
@@ -45,9 +45,9 @@
           "sha256": "3f2fefe9a85fa90b1cb5ba4a86c7057a9ff7e53c5797bbb212b42538e8259bd6"
         },
         "macos": {
-          "file": "immemorial/0.003/immemorial-v0.003-macos.zip",
-          "size": 162539089,
-          "sha256": "5677fe3f7e89277ee7ba5a8867e88936d7dedbc9e753a9f4d367d00a9a748487"
+          "file": "immemorial/0.003/immemorial-v0.003-macos-r2.zip",
+          "size": 162539078,
+          "sha256": "36fd1eab1fb95a2098c2da3a1b234fe55a8b24727b814a4dd5e601b40390c067"
         }
       }
     }

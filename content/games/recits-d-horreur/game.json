@@ -25,7 +25,7 @@
     {
       "version": "0.007",
       "date": "2026-12-30",
-      "notes": "Première version publique : huit livres-jeux d'horreur, 13 fins chacun, et 218 musiques avec de vrais silences entre elles. Réservé aux adultes. Tu joues au clavier, à la souris, à la manette ou au doigt.",
+      "notes": "Première version publique : huit livres-jeux d'horreur, 13 fins chacun, et 218 musiques avec de vrais silences entre elles. Réservé aux adultes. Tu joues au clavier, à la souris, à la manette ou au doigt.\n\nMac : paquet réparé le 1er janvier 2027. Si ton Mac affichait « endommagé », télécharge le jeu à nouveau.",
       "milestone": false,
       "available": true,
       "files": {
@@ -40,9 +40,9 @@
           "sha256": "6a6da0b28bf3261ecfae43cbaf54546dc8148e1c3195a4057d8544acb362a479"
         },
         "macos": {
-          "file": "recits-d-horreur/0.007/recits-d-horreur-v0.007-macos.zip",
-          "size": 241634086,
-          "sha256": "8e332b69e00297d6a8affb306c438872196da332eb641915e15723c84c6d481b"
+          "file": "recits-d-horreur/0.007/recits-d-horreur-v0.007-macos-r2.zip",
+          "size": 241634070,
+          "sha256": "543a4dca0fa7720068e285033f4eba0c1624bcc3ddfa812bab339614b7cc033f"
         }
       }
     }

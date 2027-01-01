@@ -25,7 +25,7 @@
     {
       "version": "0.002",
       "date": "2026-12-29",
-      "notes": "Chaque scène, chaque chef et chaque écran a maintenant ses musiques : 231 morceaux t'accompagnent, et tu peux les couper dans les réglages.",
+      "notes": "Chaque scène, chaque chef et chaque écran a maintenant ses musiques : 231 morceaux t'accompagnent, et tu peux les couper dans les réglages.\n\nMac : paquet réparé le 1er janvier 2027. Si ton Mac affichait « endommagé », télécharge le jeu à nouveau.",
       "milestone": false,
       "available": true,
       "files": {
@@ -35,9 +35,9 @@
           "sha256": "3a5432911aa931a3e1cd38947f6bf40888355733ba48f9db700a167307eb6b2d"
         },
         "macos": {
-          "file": "en-decoudre/0.002/en-decoudre-v0.002-macos.zip",
-          "size": 160745309,
-          "sha256": "57361957d54350852d60e2bd0e5071800b13ba76ad336b135abaf5d8908a0a67"
+          "file": "en-decoudre/0.002/en-decoudre-v0.002-macos-r2.zip",
+          "size": 160745291,
+          "sha256": "8af7444af352bb31db51bb770b58607a47876bff34f555489319174292c62a9c"
         }
       }
     },
@@ -54,9 +54,9 @@
           "sha256": "902478a0cd73f340a25b156109a7a62c45ed6ffe0c42948f853f032a1ab3552d"
         },
         "macos": {
-          "file": "en-decoudre/0.001/en-decoudre-v0.001-macos.zip",
-          "size": 72821179,
-          "sha256": "46e0b69ed845473f430fe2b97ec9a2d61f9db59441798a437ce73d7744734412"
+          "file": "en-decoudre/0.001/en-decoudre-v0.001-macos-r2.zip",
+          "size": 72821162,
+          "sha256": "46209a5749b12bed9d8fb3375714d04441a63a95dc7ff98a34e5ad170876c8cf"
         }
       }
     }

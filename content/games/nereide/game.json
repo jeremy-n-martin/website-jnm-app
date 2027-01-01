@@ -29,7 +29,7 @@
     {
       "version": "0.003",
       "date": "2026-12-30",
-      "notes": "Le jeu s'appelle maintenant Néréide, avec un nouveau logo sur l'écran titre. Tes parties sauvegardées restent en place.",
+      "notes": "Le jeu s'appelle maintenant Néréide, avec un nouveau logo sur l'écran titre. Tes parties sauvegardées restent en place.\n\nMac : paquet réparé le 1er janvier 2027. Si ton Mac affichait « endommagé », télécharge le jeu à nouveau.",
       "milestone": false,
       "available": true,
       "files": {
@@ -44,9 +44,9 @@
           "sha256": "843fd7a2a739579c37ba244a25b6404c884be34ad935d72922e391858b337f99"
         },
         "macos": {
-          "file": "nereide/0.003/nereide-v0.003-macos.zip",
-          "size": 201446774,
-          "sha256": "5aaea163b9d876217f06881871d6f4635e8a585349766fcddca9a8ca04cfc98c"
+          "file": "nereide/0.003/nereide-v0.003-macos-r2.zip",
+          "size": 201446769,
+          "sha256": "cd9c6ff408c5daacda77ff192952a1f49fa138bae3f71bf0f1a7b942e0b88498"
         }
       }
     }

@@ -25,7 +25,7 @@
     {
       "version": "2.0.40",
       "date": "2026-12-29",
-      "notes": "209 musiques : chaque ciel et chaque seigneur du Concile a les siennes, et tu règles le volume de la musique et des sons.",
+      "notes": "209 musiques : chaque ciel et chaque seigneur du Concile a les siennes, et tu règles le volume de la musique et des sons.\n\nMac : paquet réparé le 1er janvier 2027. Si ton Mac affichait « endommagé », télécharge le jeu à nouveau.",
       "milestone": false,
       "available": true,
       "files": {
@@ -40,9 +40,9 @@
           "sha256": "23f5c5f3d55e64ab78fcf9e679824a5342de5fdc648fef3fdf7cadf67e7e95af"
         },
         "macos": {
-          "file": "necropoles/2.0.40/necropoles-v2.0.40-macos.zip",
-          "size": 154548245,
-          "sha256": "7295be98219bea757197fd8c532d5ccd063cb4a017ee8fcbef01f6422a3b5afa"
+          "file": "necropoles/2.0.40/necropoles-v2.0.40-macos-r2.zip",
+          "size": 154548226,
+          "sha256": "16c22013367c23cd0897bf18f7abe54d55a99000570b217116504a761da031bc"
         }
       }
     },
@@ -64,9 +64,9 @@
           "sha256": "28af7e84b307a1531d5e0f9843a9d54992c9b7bb53415775d5eeb98b1925079f"
         },
         "macos": {
-          "file": "necropoles/2.0.39/necropoles-v2.0.39-macos.zip",
-          "size": 60995871,
-          "sha256": "45b809d1e8f6c49cba5ed8613446a8b55f0d7ba8d0c79a1b8e0af3f6f8c923b3"
+          "file": "necropoles/2.0.39/necropoles-v2.0.39-macos-r2.zip",
+          "size": 60995858,
+          "sha256": "fd747e3035e16e8d5f89d4518f0655284a6a7d99bdf0304a8e3cafe3f7eec76b"
         }
       }
     }

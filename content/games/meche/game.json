@@ -25,7 +25,7 @@
     {
       "version": "0.32.11",
       "date": "2026-12-29",
-      "notes": "Plus de 200 nouvelles musiques calmes : chaque chapitre, la Salle du jour et l'atelier ont les leurs, et tu ne réentends pas un morceau avant d'avoir fait le tour.",
+      "notes": "Plus de 200 nouvelles musiques calmes : chaque chapitre, la Salle du jour et l'atelier ont les leurs, et tu ne réentends pas un morceau avant d'avoir fait le tour.\n\nMac : paquet réparé le 1er janvier 2027. Si ton Mac affichait « endommagé », télécharge le jeu à nouveau.",
       "milestone": false,
       "available": true,
       "files": {
@@ -40,9 +40,9 @@
           "sha256": "ecc68a8d2fdb267301e18180352755c23786be1ce7e3dede842dbd872f952c14"
         },
         "macos": {
-          "file": "meche/0.32.11/meche-v0.32.11-macos.zip",
-          "size": 179884320,
-          "sha256": "017587677adec7e4bb9816cd2785f9b5de274fd411f85f540f5628f03d668edf"
+          "file": "meche/0.32.11/meche-v0.32.11-macos-r2.zip",
+          "size": 179884312,
+          "sha256": "21c3f3092ee06f2d31db409d8199e98ab90612d81738f208089e95b3707eeeb8"
         }
       }
     },
@@ -64,9 +64,9 @@
           "sha256": "0eb6a411d3cce4f608afb1d14c48389d87947843986a48aa54595cd50a55cf79"
         },
         "macos": {
-          "file": "meche/0.32.10/meche-v0.32.10-macos.zip",
-          "size": 73719740,
-          "sha256": "dd03eb95dc25d09f706618629f0937f5b1503e82034fdc66e0293f109ae36d10"
+          "file": "meche/0.32.10/meche-v0.32.10-macos-r2.zip",
+          "size": 73719729,
+          "sha256": "51357a625a72b52ba37fe35b9b62d9af5a17e6280377464d4630f3985b3f296c"
         }
       }
     }

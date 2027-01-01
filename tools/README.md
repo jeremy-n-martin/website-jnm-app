@@ -115,8 +115,11 @@ vers un fichier absent) mais gardent leur ligne de changelog. Coût indicatif : 
   **Sauvegarder `~/.jnm` ailleurs** (clé USB, coffre de mots de passe) : sans la clé, plus aucune mise à jour.
 - **Windows** : `doctor` écrit l'éditeur (`publisher`), le nom et la description dans le .exe ; `build` les vérifie.
   Pas de signature de code (payante) : la fiche explique comment passer SmartScreen.
-- **macOS** : signature ad hoc obligatoire (sans elle, « app endommagée » sur Apple Silicon) ; `build` refuse un zip
-  non signé. Pas de notarisation (payante) : la fiche explique « Ouvrir quand même ».
+- **macOS** : signature ad hoc obligatoire, et **aucun accent à l'intérieur de l'app** : en décompressant, le Mac change
+  l'écriture du « é », le sceau ne correspond plus et l'app est dite « endommagée » (18 paquets touchés le 1/1/2027).
+  `build` passe chaque zip par `tools/macapp.py`, qui renomme l'exécutable et le .pck en ASCII, recalcule le sceau et
+  contrôle la signature. Le nom affiché garde ses accents. À la main : `python tools/macapp.py controle <zip>`.
+  Pas de notarisation (payante) : la fiche explique « Ouvrir quand même ».
 - **VirusTotal** (facultatif) : avec `VT_API_KEY=…` dans `~/.jnm/virustotal.env` (compte gratuit), `publish` envoie
   chaque fichier et la fiche affiche un lien d'analyse. Un échec n'empêche jamais la publication.
 - Faux positif de l'antivirus Windows : le déclarer sur https://www.microsoft.com/wdsi/filesubmission.

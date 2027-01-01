@@ -30,7 +30,7 @@
     {
       "version": "1.402",
       "date": "2026-12-30",
-      "notes": "« Haie d'honneur » devient « Florilège » : nouveau logo enluminé de fleurs, nouvelle icône, et ton paquet de course s'appelle maintenant ton florilège. Tes parties sont conservées.",
+      "notes": "« Haie d'honneur » devient « Florilège » : nouveau logo enluminé de fleurs, nouvelle icône, et ton paquet de course s'appelle maintenant ton florilège. Tes parties sont conservées.\n\nMac : paquet réparé le 1er janvier 2027. Si ton Mac affichait « endommagé », télécharge le jeu à nouveau.",
       "milestone": false,
       "available": true,
       "files": {
@@ -45,9 +45,9 @@
           "sha256": "32ad2c5d7b4e6f798b7afd5e2406cdc0f4b8af8f9488f390347f8d75d0f2a7e9"
         },
         "macos": {
-          "file": "florilege/1.402/florilege-v1.402-macos.zip",
-          "size": 153066768,
-          "sha256": "e6422c2df110d956364d5728fa2db4f2a4d9d91e0982b7495fdf3eca597928f7"
+          "file": "florilege/1.402/florilege-v1.402-macos-r2.zip",
+          "size": 153066763,
+          "sha256": "820db12d2c8d518b2de396881203b8018e4ae968ea2515cee5d1664542971b67"
         }
       }
     }

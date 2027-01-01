@@ -25,7 +25,7 @@
     {
       "version": "0.002",
       "date": "2026-12-29",
-      "notes": "220 musiques t'accompagnent : chaque rivale a les siennes, et le ton monte quand le duel se joue.",
+      "notes": "220 musiques t'accompagnent : chaque rivale a les siennes, et le ton monte quand le duel se joue.\n\nMac : paquet réparé le 1er janvier 2027. Si ton Mac affichait « endommagé », télécharge le jeu à nouveau.",
       "milestone": false,
       "available": true,
       "files": {
@@ -40,9 +40,9 @@
           "sha256": "12516454180034465ac6262b4c6ecb4290bcd45b84739637cd4887e5d4ba813c"
         },
         "macos": {
-          "file": "sorcieres-des-marais/0.002/sorcieres-des-marais-v0.002-macos.zip",
-          "size": 180952650,
-          "sha256": "1f47557c7823993cafe5a60c8f7373f09f087aa91a1ecd190ddbf8c9825ec7b4"
+          "file": "sorcieres-des-marais/0.002/sorcieres-des-marais-v0.002-macos-r2.zip",
+          "size": 180952643,
+          "sha256": "a810993dade25595189f55fa371f6ae3e4954afaf6842ea68d670b492d7a68c7"
         }
       }
     },
@@ -64,9 +64,9 @@
           "sha256": "4721fed27069b79e01aef55a165cb37e54aefb1374d08ec1a59848add06cf544"
         },
         "macos": {
-          "file": "sorcieres-des-marais/0.001/sorcieres-des-marais-v0.001-macos.zip",
-          "size": 74381143,
-          "sha256": "f6970a3451c76bfd0ea8964911d78ecaf823582e1cdab7485d954ec00ebde658"
+          "file": "sorcieres-des-marais/0.001/sorcieres-des-marais-v0.001-macos-r2.zip",
+          "size": 74381129,
+          "sha256": "fd222d2f4b2676fb40228242582f47168528ad603bf2c12e83e0923d7c22c22c"
         }
       }
     }
