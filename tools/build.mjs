@@ -75,6 +75,7 @@ function md(text = '') {
 }
 
 function humanSize(bytes) {
+    if (bytes < 1e6) return `${Math.round(bytes / 1024)} Ko`;
     if (!bytes) return '';
     const mb = bytes / 1024 / 1024;
     return mb >= 1000 ? `${(mb / 1024).toFixed(1).replace('.', ',')} Go` : `${Math.round(mb)} Mo`;
@@ -228,17 +229,20 @@ ${games.map(card).join('\n')}
 
 // Guides pas à pas, un par plateforme, avec les libellés exacts des avertissements.
 const steps = (items, after = '') => `<ol>${items.map((s) => `<li>${s}</li>`).join('')}</ol>${after}`;
+// « type: "application" » dans game.json : un logiciel avec installateur, pas un jeu.
+const estAppli = (g) => g.type === 'application';
 const INSTALL = {
     windows: (g) => steps([
         'Si le navigateur prévient que le fichier « n’est pas souvent téléchargé », choisis <strong>Conserver</strong> (dans Edge : <strong>…</strong> → <strong>Conserver</strong>, puis <strong>Afficher plus</strong> → <strong>Conserver quand même</strong>).',
         'Lance le fichier <code>.exe</code>. Si Windows affiche « Windows a protégé votre ordinateur », clique sur <strong>Informations complémentaires</strong>, puis sur <strong>Exécuter quand même</strong>.',
-        'C’est tout : rien à installer, le jeu s’ouvre directement. Tu peux ranger le fichier où tu veux.',
+        estAppli(g) ? 'L’installateur s’occupe du reste, sans mot de passe administrateur. Le programme se retrouve dans le menu Démarrer et se désinstalle depuis les paramètres de Windows.'
+            : 'C’est tout : rien à installer, le jeu s’ouvre directement. Tu peux ranger le fichier où tu veux.',
     ]),
     android: (g) => steps([
         'Télécharge le fichier <code>.apk</code> depuis ton téléphone. Si le navigateur dit que ce type de fichier peut être dangereux, choisis <strong>Télécharger quand même</strong>.',
         'Ouvre le fichier. La première fois, Android demande l’autorisation d’installer depuis cette source : touche <strong>Paramètres</strong>, active <strong>Autoriser cette source</strong>, puis reviens en arrière.',
         'Touche <strong>Installer</strong>. Si Play Protect signale une application inconnue, touche <strong>Plus de détails</strong>, puis <strong>Installer quand même</strong>.',
-        'Les versions suivantes s’installent par-dessus, sans perdre ta progression.',
+        `Les versions suivantes s’installent par-dessus, sans perdre ${estAppli(g) ? 'tes réglages' : 'ta progression'}.`,
     ]),
     macos: (g) => steps([
         'Ouvre le <code>.zip</code> téléchargé (il se décompresse tout seul), puis glisse l’app dans <strong>Applications</strong>.',
@@ -248,12 +252,13 @@ const INSTALL = {
     ], `<p class="muted">Si macOS dit que l’app est « endommagée », ouvre le Terminal et lance : <code>xattr -cr "/Applications/${esc(g.title)}.app"</code></p>`),
 };
 
-const INSTALL_WHY = 'Windows, macOS et Android se méfient de tout ce qui ne vient pas de leur boutique ou d’un éditeur qui paie leur certification. Ces avertissements ne veulent pas dire que le jeu est dangereux : chaque fichier est publié avec son empreinte SHA-256, qui permet de vérifier qu’il n’a pas été modifié.';
+const installWhy = (g) => `Windows, macOS et Android se méfient de tout ce qui ne vient pas de leur boutique ou d’un éditeur qui paie leur certification. Ces avertissements ne veulent pas dire que ${estAppli(g) ? 'l’appli est dangereuse' : 'le jeu est dangereux'} : chaque fichier est publié avec son empreinte SHA-256, qui permet de vérifier qu’il n’a pas été modifié.`;
 
-function downloadRow(p, f, primary = false) {
+function downloadRow(p, f, primary = false, g = {}) {
+    const detail = p === 'android' && g.androidMin ? `APK · Android ${g.androidMin}+` : PLATFORMS[p].detail;
     return `<a class="dl${primary ? ' dl-primary' : ''}" href="${esc(fileUrl(f))}" data-platform="${p}" download>
                     <span class="dl-icon">${ICONS[p]}</span>
-                    <span class="dl-text"><strong>${PLATFORMS[p].label}</strong><small>${PLATFORMS[p].detail} · ${humanSize(f.size)}</small></span>
+                    <span class="dl-text"><strong>${PLATFORMS[p].label}</strong><small>${detail} · ${humanSize(f.size)}</small></span>
                     <span class="dl-arrow">${ICONS.download}</span>
                 </a>`;
 }
@@ -317,7 +322,7 @@ function gamePage(g) {
             </section>
             <section class="install">
                 <h2>Installer</h2>
-                <p class="install-why">${INSTALL_WHY}${scanned ? ' Chaque fichier est aussi analysé par VirusTotal (lien sous les empreintes).' : ''}</p>
+                <p class="install-why">${installWhy(g)}${scanned ? ' Chaque fichier est aussi analysé par VirusTotal (lien sous les empreintes).' : ''}</p>
                 ${g.platforms.map((p) => `<details${p === g.platforms[0] ? ' open' : ''} data-platform="${p}"><summary>${ICONS[p]}${PLATFORMS[p].label}</summary>${INSTALL[p](g)}</details>`).join('\n                ')}
                 <details><summary>Empreintes SHA-256${scanned ? ' et analyses' : ''} (v${esc(v.version)})</summary><ul class="sums">${checksums}</ul></details>
             </section>
@@ -329,7 +334,7 @@ function gamePage(g) {
                 ${g.tagline ? `<p class="tagline">${esc(g.tagline)}</p>` : ''}
                 ${g.genres.length ? `<div class="tags">${g.genres.map((x) => `<span>${esc(x)}</span>`).join('')}</div>` : ''}
                 <div class="downloads" data-downloads>
-                ${g.platforms.map((p, i) => downloadRow(p, v.files[p], i === 0)).join('\n                ')}
+                ${g.platforms.map((p, i) => downloadRow(p, v.files[p], i === 0, g)).join('\n                ')}
                 </div>
                 <p class="free">Gratuit · sans pub · sans compte</p>
                 <div class="facts">
@@ -338,7 +343,7 @@ function gamePage(g) {
             </aside>
             <div class="game-extra">
             ${g.controls ? `<section class="prose controls">
-                <h2>Comment jouer</h2>
+                <h2>${estAppli(g) ? 'Raccourcis' : 'Comment jouer'}</h2>
                 ${md(g.controls)}
             </section>` : ''}
             ${FEEDBACK_API ? `<section class="improve" data-improve data-api="${esc(FEEDBACK_API)}" data-game="${g.slug}">
@@ -366,7 +371,7 @@ function gamePage(g) {
     const image = g.media.cover ? `/jeux/${g.slug}/${g.media.cover}` : shots[0] ? `/jeux/${g.slug}/${shots[0]}` : undefined;
     return layout({
         title: `${g.title} · Jeux · Jeremy N. Martin`,
-        description: g.tagline ?? `${g.title}, jeu gratuit pour ${g.platforms.map((p) => PLATFORMS[p].label).join(', ')}.`,
+        description: g.tagline ?? `${g.title}, ${estAppli(g) ? 'appli gratuite' : 'jeu gratuit'} pour ${g.platforms.map((p) => PLATFORMS[p].label).join(', ')}.`,
         path: `/jeux/${g.slug}/`,
         image,
         body,

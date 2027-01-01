@@ -432,7 +432,9 @@ function Invoke-Build {
 
         $produced = @(Get-ChildItem $tmp -File)
         $main = $produced | Sort-Object Length -Descending | Select-Object -First 1
-        if ($main.Length -lt 512KB) { Fail "$p : fichier suspect ($($main.Name), $($main.Length) octets)" }
+        # Un jeu pèse toujours plus ; un APK déjà prêt d'une petite appli sans moteur peut tenir en quelques dizaines de Ko.
+        $minimum = if ($useExisting -and $p -eq 'android') { 32KB } else { 512KB }
+        if ($main.Length -lt $minimum) { Fail "$p : fichier suspect ($($main.Name), $($main.Length) octets)" }
 
         switch ($p) {
             'windows' {
