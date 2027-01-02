@@ -24,6 +24,25 @@
   "androidCert": "46d7997f55f8db3bc82181b3fc38a371ddcd4757049066c07e0e944e606c09d7",
   "versions": [
     {
+      "version": "0.104",
+      "date": "2027-01-02",
+      "notes": "Du neuf à chaque ouverture : les nouvelles arrivées depuis ta dernière visite sont en haut, avec un tag « Nouveau », et ce que tu as déjà vu descend. Articles complets lisibles sans réseau, versions gratuites devant et articles payants signalés. Carte des propriétaires de médias, quatre thèmes et nouveau logo.",
+      "milestone": false,
+      "available": true,
+      "files": {
+        "windows": {
+          "file": "aletheia/0.104/aletheia-v0.104-windows-x64.exe",
+          "size": 23609040,
+          "sha256": "1d71cdb287ef49c252912df622a4cf70a60b16a4078a45d6ebb2be5afa8b59cb"
+        },
+        "android": {
+          "file": "aletheia/0.104/aletheia-v0.104-android.apk",
+          "size": 124635,
+          "sha256": "731173c101ca9dbd040a02b10f45ee102e3803851f55c30aa0a4b2ac75e7bb4b"
+        }
+      }
+    },
+    {
       "version": "0.103",
       "date": "2027-01-01",
       "notes": "Android : un bouton « En savoir plus » ouvre un court résumé écrit par l'IA, lisible même sans réseau.\n\nWindows : l'IA se lance et se ferme mieux quand le PC est très occupé.",
@@ -66,7 +85,7 @@
       "date": "2027-01-01",
       "notes": "Première version publique : le fil en français, l'IA qui s'installe depuis l'appli, et la lecture sur Android.",
       "milestone": false,
-      "available": true,
+      "available": false,
       "files": {
         "windows": {
           "file": "aletheia/0.101/aletheia-v0.101-windows-x64.exe",
