@@ -284,8 +284,16 @@ function aller() {
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 addEventListener('hashchange', aller);
 // Retour après un moment : c'est une nouvelle visite, le fil repart du haut. Un article ouvert ne bouge pas.
-let vuLe = Date.now();
-document.addEventListener('visibilitychange', async () => { if (document.hidden) { vuLe = Date.now(); return ecrireVus(); } if (Date.now() - vuLe > PAUSE * 1000) { ouvrirVisite(); hauteur = 0; await charger(); if (vue !== 'lire') { montrees = 30; rendre(); scrollTo(0, 0); } } });
+// L'appli Android appelle elle-même quitter et reprendre : son afficheur ne signale pas toujours qu'il a été caché.
+let parti = 0;
+function quitter() { parti = parti || Date.now(); ecrireVus(); }
+async function reprendre() {
+  const absence = parti && Date.now() - parti; parti = 0; if (absence < PAUSE * 1000) return;
+  const voir = () => { if (vue !== 'lire') { montrees = 30; rendre(); scrollTo(0, 0); } };
+  ouvrirVisite(); hauteur = 0; if (fil) voir();                 // d'abord ce qu'on a, sans attendre le réseau
+  const avant = fil?.fait; await charger(); if (fil?.fait !== avant) voir();
+}
+document.addEventListener('visibilitychange', () => document.hidden ? quitter() : reprendre());
 addEventListener('pagehide', ecrireVus);
 if (!APPLI && 'serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 ouvrirVisite(); aller(); charger().then(rendre);
